@@ -1,0 +1,171 @@
+/* Bài 08 - Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" */
+
+/* Cuộn mượt khi bấm liên kết neo (#tinh-yeu, #top...) */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background: #eef3f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+}
+
+.trang {
+    max-width: 1040px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+/* Tiêu đề trang: chữ xanh, có gạch chân màu */
+.dau-trang {
+    padding: 14px 22px;
+    border-bottom: 3px solid #1668C1;
+}
+
+.dau-trang h1 {
+    margin: 0;
+    font-size: 26px;
+    color: #1668C1;
+}
+
+/* Bố cục chính: menu dọc 210px bên trái, nội dung chiếm phần còn lại */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+/* Menu dọc */
+.menu {
+    padding: 16px;
+    background: #f7fafd;
+    border-right: 1px solid #e3ebf3;
+}
+
+.menu h2 {
+    margin: 0 0 8px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #888888;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    display: block;
+    padding: 5px 0;
+    font-size: 16px;
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* Vùng nội dung chính */
+main {
+    padding: 22px;
+}
+
+.chuyen-muc {
+    scroll-margin-top: 12px;        /* chừa khoảng trống phía trên khi nhảy tới bằng liên kết neo */
+}
+
+/* Thanh tiêu đề chuyên mục: nền xanh, chữ trắng, bo góc nhẹ */
+.thanh-cm {
+    margin: 6px 0 12px;
+    padding: 6px 12px;
+    background: #1668C1;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: normal;
+    border-radius: 3px;
+}
+
+/* Mỗi bài viết: chữ bên trái (1fr), ảnh minh họa 140px bên phải */
+.bai {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 20px;
+    align-items: start;
+    padding: 12px 0;
+    border-bottom: 1px dashed #dbe4ee;   /* đường kẻ mảnh ngăn cách các bài */
+}
+
+.bai h3 {
+    margin: 0 0 4px;
+    font-size: 15px;
+    color: #1668C1;
+}
+
+.bai p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+}
+
+.bai img {
+    display: block;
+    width: 140px;
+    border-radius: 6px;
+}
+
+.dang-cap-nhat {
+    margin: 0;
+    padding: 12px 0;
+    font-size: 13.5px;
+    font-style: italic;
+    color: #666666;
+    border-bottom: 1px dashed #dbe4ee;
+}
+
+/* Liên kết "Về đầu trang": căn phải ở cuối mỗi chuyên mục */
+.ve-dau {
+    margin: 8px 0 12px;
+    font-size: 13px;
+    text-align: right;
+}
+
+.ve-dau a {
+    color: #1668C1;
+}
+
+/* Màn hình nhỏ: menu chuyển lên trên, nằm ngang */
+@media (max-width: 760px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        border-right: 0;
+        border-bottom: 1px solid #e3ebf3;
+    }
+
+    .menu ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 16px;
+    }
+
+    main {
+        padding: 16px;
+    }
+
+    .bai {
+        grid-template-columns: 1fr 100px;
+        gap: 12px;
+    }
+
+    .bai img {
+        width: 100px;
+    }
+}

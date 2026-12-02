@@ -1,0 +1,94 @@
+/* Bài 06 - Bảng danh sách "Các món ngon Hà Nội" */
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background: #FAF3E0;            /* nền kem ấm */
+    font-family: Georgia, "Times New Roman", serif;
+    color: #111111;
+}
+
+.trang {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 0 22px;
+    font-size: 26px;
+    line-height: 1.15;
+    color: #E65100;
+    text-align: center;
+}
+
+/* Bố cục 2 cột: cột ảnh 220px, cột bảng chiếm phần còn lại */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;             /* ảnh và bảng cùng bám mép trên */
+}
+
+.cot-anh img {
+    display: block;
+    width: 100%;
+}
+
+/* Bảng dữ liệu: gộp viền các ô thành một đường kẻ duy nhất */
+table {
+    width: 100%;
+    background: #FFFFFF;
+    border-collapse: collapse;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    line-height: 1.2;
+}
+
+/* Hàng tiêu đề: nền cam, chữ trắng in đậm */
+thead tr {
+    background: #E65100;            /* tô cả hàng để không lộ khe trắng giữa hai ô khi phóng to */
+}
+
+thead th {
+    padding: 9px 12px;
+    background: #E65100;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-align: left;
+}
+
+tbody td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #E0D6C2;   /* đường kẻ ngang mảnh ngăn cách các dòng */
+}
+
+/* Cột STT: rộng 60px, căn giữa */
+thead th:first-child,
+tbody td:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+/* Tô nền xen kẽ: dòng lẻ trắng, dòng chẵn kem nhạt */
+tbody tr:nth-child(odd) {
+    background: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+    background: #FDF8EF;
+}
+
+/* Màn hình nhỏ: ảnh lên trên, bảng xuống dưới */
+@media (max-width: 600px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-anh img {
+        width: 160px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}

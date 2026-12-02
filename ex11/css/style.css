@@ -1,0 +1,72 @@
+/* Bài 11 - Thư viện ảnh danh thắng Việt Nam (figure / figcaption) */
+
+/* Giao diện nền tối, chữ sáng */
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.thu-vien {
+    max-width: 1000px;
+    margin: 0 auto;                 /* căn giữa khung thư viện */
+}
+
+.thu-vien h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    text-align: center;
+}
+
+/* Mô tả phụ: màu xám xanh */
+.mo-ta {
+    margin: 0 0 26px;
+    font-size: 14px;
+    color: #94a3b8;
+    text-align: center;
+}
+
+/* Lưới ảnh: 3 cột bằng nhau, cách nhau 18px */
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* Khung từng ảnh */
+figure {
+    margin: 0;                      /* xóa lề 40px mặc định của thẻ figure */
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;               /* cắt ảnh theo góc bo của khung */
+}
+
+/* Ảnh: cùng cao 170px, cắt vừa khung nên không bị méo */
+figure img {
+    display: block;                 /* xóa khe hở dưới đáy ảnh */
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+figcaption {
+    padding: 10px 14px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+/* Máy tính bảng: 2 cột */
+@media (max-width: 800px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Điện thoại: 1 cột */
+@media (max-width: 500px) {
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+}
