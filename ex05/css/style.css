@@ -1,0 +1,92 @@
+/* Bài 05 - Trang giới thiệu Công ty Hoa tươi Nhân Ái */
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background: #FFFFFF;
+    /* Times New Roman có đủ chữ tiếng Việt; Georgia trên Windows thiếu ấ, ế, ố… nên bị tách dấu */
+    font-family: "Times New Roman", Times, serif;
+    color: #111111;
+}
+
+.trang {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề công ty: hồng đậm, căn giữa */
+h1 {
+    margin: 0 0 22px;
+    font-size: 26px;
+    line-height: 1.15;
+    color: #C2185B;
+    text-align: center;
+}
+
+/* Lưới 2 cột: cột ảnh cố định 220px, cột nội dung chiếm phần còn lại (1fr) */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+
+.cot-trai img {
+    display: block;
+    width: 100%;                    /* ảnh giãn vừa đúng bề rộng cột trái */
+}
+
+/* Nhãn tiêu đề mục: nền hồng, chữ đen đậm, chỉ rộng vừa chữ nhờ inline-block */
+.nhan-muc {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 10px;
+    background: #FFC0CB;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.ds-vuong,
+.ds-tron {
+    margin: 12px 0 18px;
+    padding-left: 22px;
+    line-height: 1.9;
+}
+
+/* Mục 1: ký hiệu đầu dòng hình vuông đặc */
+.ds-vuong {
+    list-style-type: square;
+}
+
+/* Mục 2: ký hiệu đầu dòng hình tròn rỗng */
+.ds-tron {
+    list-style-type: circle;
+}
+
+/* Dòng bản quyền: xanh dương, gạch chân, căn giữa cột phải */
+.ban-quyen {
+    text-align: center;
+}
+
+.ban-quyen a {
+    color: #0000EE;
+    text-decoration: underline;
+}
+
+/* Màn hình nhỏ: 2 cột xếp chồng thành 1 cột, ảnh thu về 220px và nằm giữa */
+@media (max-width: 600px) {
+    .bo-cuc-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai img {
+        width: 220px;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
