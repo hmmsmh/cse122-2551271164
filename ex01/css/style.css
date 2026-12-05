@@ -1,0 +1,74 @@
+/* Bài 01 - Trang thơ "Bốn mùa" */
+
+body {
+    margin: 0;
+    padding: 28px 16px;
+    background: #FFFFFF;
+    /* Times New Roman có đủ chữ tiếng Việt; Georgia trên Windows thiếu ấ, ế, ố… nên bị tách dấu */
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Khung bài thơ: nền vàng nhạt, có viền xám, căn giữa trang */
+.khung-tho {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 26px;
+    background: #FFFDE7;
+    border: 1px solid #9E9E9E;
+    text-align: center;             /* căn giữa tiêu đề và mọi câu thơ */
+}
+
+/* Tiêu đề: chữ đỏ in đậm trên dải nền hồng */
+.khung-tho h1 {
+    margin: 0 0 24px;
+    padding: 8px;
+    background: #FFD9E6;
+    color: #D40000;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Ba khổ thơ: in nghiêng */
+.khung-tho p {
+    margin: 0;
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+/* Khổ 1 và khổ 3: xanh dương */
+.kho-xanh {
+    color: #0033CC;
+}
+
+/* Khổ 2: đỏ */
+.kho-do {
+    color: #D40000;
+}
+
+/* Đường ngăn khổ: nét xanh, rộng 55%, tự căn giữa nhờ margin auto */
+.khung-tho hr {
+    width: 55%;
+    margin: 20px auto;
+    border: 0;
+    border-top: 1px solid #0033CC;
+}
+
+/* Màn hình nhỏ: thu lề và cỡ chữ, đường kẻ dài hơn */
+@media (max-width: 600px) {
+    .khung-tho {
+        padding: 16px;
+    }
+
+    .khung-tho h1 {
+        font-size: 24px;
+    }
+
+    .khung-tho p {
+        font-size: 16px;
+    }
+
+    .khung-tho hr {
+        width: 70%;
+    }
+}
