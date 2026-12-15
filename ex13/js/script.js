@@ -1,0 +1,58 @@
+/* Bài 13 - Đồng hồ số điện tử thời gian thực (setInterval) */
+'use strict';
+
+// ===== Lấy 6 ảnh chữ số và dòng lời chào =====
+const hourTens = document.getElementById('gio-chuc');
+const hourUnits = document.getElementById('gio-don-vi');
+const minuteTens = document.getElementById('phut-chuc');
+const minuteUnits = document.getElementById('phut-don-vi');
+const secondTens = document.getElementById('giay-chuc');
+const secondUnits = document.getElementById('giay-don-vi');
+
+const greeting = document.getElementById('loi-chao');
+
+// Tải sẵn 10 ảnh chữ số để lúc đổi số không bị chớp
+for (let digit = 0; digit <= 9; digit++) {
+    new Image().src = `images/0${digit}.gif`;
+}
+
+// Hiện một chữ số (0-9) bằng ảnh tương ứng: 0 là 00.gif, 1 là 01.gif, ..., 9 là 09.gif
+function showDigit(image, digit) {
+    const file = `images/0${digit}.gif`;
+
+    // Chỉ đổi ảnh khi chữ số thật sự thay đổi
+    if (image.getAttribute('src') !== file) {
+        image.src = file;
+        image.alt = digit;
+    }
+}
+
+// Đổi một số từ 0 đến 59 thành 2 ảnh: hàng chục và hàng đơn vị
+function showNumber(n, tensImage, unitsImage) {
+    showDigit(tensImage, Math.floor(n / 10));   // chữ số hàng chục
+    showDigit(unitsImage, n % 10);              // chữ số hàng đơn vị
+}
+
+// Lời chào theo giờ hệ thống
+function showGreeting(hour) {
+    if (hour < 12) {
+        greeting.textContent = 'Chào buổi sáng';       // trước 12h
+    } else if (hour < 18) {
+        greeting.textContent = 'Chào buổi chiều';      // 12h - 17h
+    } else {
+        greeting.textContent = 'Chào buổi tối';        // từ 18h trở đi
+    }
+}
+
+// ===== Cập nhật đồng hồ theo giờ : phút : giây hiện tại =====
+function capNhat() {
+    const now = new Date();
+
+    showNumber(now.getHours(), hourTens, hourUnits);
+    showNumber(now.getMinutes(), minuteTens, minuteUnits);
+    showNumber(now.getSeconds(), secondTens, secondUnits);
+    showGreeting(now.getHours());
+}
+
+capNhat();                      // hiện giờ ngay khi mở trang
+setInterval(capNhat, 1000);     // sau đó cứ mỗi giây đồng hồ tự nhảy một lần
