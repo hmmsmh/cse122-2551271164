@@ -1,0 +1,167 @@
+/* Bài 21 - Bố cục cổng thông tin 4 vùng với CSS Grid Areas */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-red: #C62828;           /* nền banner, đầu dải màu của menu, tiêu đề nội dung */
+    --color-dark-red: #8E0000;      /* cuối dải màu của menu */
+    --color-yellow: #FFE082;        /* hộp menu con */
+    --color-white: #FFFFFF;         /* nền vùng nội dung, chữ trên nền đỏ */
+    --color-line: #e0e0e0;          /* viền phần nội dung */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Bản đồ vùng: hàng trên là banner chạy suốt 3 cột, hàng dưới là menu - main - qc ===== */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 200px 1fr 160px;
+    grid-template-rows: auto 1fr;           /* hàng dưới chiếm hết chiều cao còn lại */
+    grid-template-areas:
+        "banner banner banner"
+        "menu   main   qc";
+    min-height: 100vh;
+}
+
+/* ===== Vùng 1 - Banner: nền đỏ #C62828 kết hợp ảnh nền Nen_banner.jpg ===== */
+.banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background-color: var(--color-red);
+    /* Lớp trên: dải màu đỏ mờ dần sang phải, che mép trái của ảnh để không lộ đường nối.
+       Lớp dưới: ảnh Nen_banner.jpg đặt sát mép phải, cao bằng banner */
+    background-image:
+        linear-gradient(to left, rgba(198, 40, 40, 0) 520px, var(--color-red) 760px),
+        url("../images/Nen_banner.jpg");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: auto 100%;
+    background-blend-mode: normal, multiply;    /* ảnh hòa với nền đỏ nên cả banner giữ tông đỏ */
+}
+
+.banner img {
+    width: 64px;
+    height: 64px;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 22px;
+    color: var(--color-white);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Vùng 2 - Menu dọc rộng 200px: nền chuyển sắc đỏ #C62828 → #8E0000 ===== */
+.menu {
+    grid-area: menu;
+    padding-top: 10px;
+    background: linear-gradient(to bottom, var(--color-red), var(--color-dark-red));
+}
+
+.menu a {
+    display: block;                 /* mỗi liên kết chiếm trọn một dòng của menu */
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 14px;
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ===== Vùng 3 - Nội dung chính: nền #FFFFFF ===== */
+.main {
+    grid-area: main;
+    padding: 22px 24px;
+    background-color: var(--color-white);
+}
+
+.main h2 {
+    margin: 0 0 14px;
+    font-size: 24px;
+    color: var(--color-red);
+}
+
+/* Hộp vàng #FFE082 chứa menu con: các mục xếp trên một hàng, vẫn giữ dấu chấm đầu dòng */
+.menu-con {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    margin: 0;
+    padding: 11px 16px 11px 36px;
+    background-color: var(--color-yellow);
+    border-radius: 6px;
+}
+
+/* Phần nội dung: nền trắng, viền #e0e0e0 */
+.noi-dung {
+    margin-top: 20px;
+    padding: 14px 16px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-line);
+    border-radius: 6px;
+}
+
+.center {
+    text-align: center;
+}
+
+/* ===== Vùng 4 - Cột quảng cáo rộng 160px: 2 ảnh xếp dọc ===== */
+.qc {
+    grid-area: qc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 12px;
+    background-color: var(--color-white);
+}
+
+.qc img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--color-line);
+    border-radius: 6px;
+}
+
+/* Màn hình vừa: chữ trong ảnh nền sẽ đè lên tiêu đề, nên banner chỉ giữ màu đỏ */
+@media (max-width: 1100px) {
+    .banner {
+        background-image: none;
+    }
+}
+
+/* ===== Thiết bị di động: gộp 4 vùng về 1 cột, xếp lần lượt từ trên xuống ===== */
+@media (max-width: 768px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner h1 {
+        font-size: 18px;
+    }
+
+    .menu {
+        padding-top: 0;
+    }
+
+    /* 2 ảnh quảng cáo nằm cạnh nhau cho đỡ tốn chiều cao */
+    .qc {
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-start;
+    }
+}
