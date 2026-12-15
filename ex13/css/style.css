@@ -1,0 +1,68 @@
+/* Bài 13 - Đồng hồ số điện tử thời gian thực (setInterval) */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-clock: #000000;         /* nền khung đồng hồ */
+    --color-red: #c62828;           /* chữ lời chào */
+    --color-white: #FFFFFF;         /* nền lời chào */
+    --color-page: #f2f2f2;          /* nền trang */
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page);
+    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;             /* đưa khung chính ra giữa trang */
+}
+
+/* Khung chính: rộng vừa bằng khung đồng hồ */
+.khung-bai {
+    display: inline-block;
+    margin: 40px 16px;
+}
+
+/* ===== Khung đồng hồ: nền đen #000000, các ảnh xếp thành một hàng ===== */
+.dong-ho {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 10px 14px;
+    background-color: var(--color-clock);
+    border-radius: 6px;
+}
+
+/* Ảnh chữ số và dấu hai chấm: cao 52px, rộng tự co theo tỉ lệ ảnh gốc */
+.dong-ho img {
+    width: auto;
+    height: 52px;
+    image-rendering: pixelated;     /* ảnh gốc chỉ 16 x 21 px, phóng to vẫn giữ nét từng điểm ảnh */
+}
+
+/* Dấu hai chấm nhấp nháy: nửa giây hiện, nửa giây ẩn */
+.hai-cham {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* ===== Lời chào: chữ đỏ #c62828 trên nền trắng #FFFFFF ===== */
+.chao {
+    margin: 20px 14px 0;
+    padding: 8px 12px;
+    background-color: var(--color-white);
+    border-radius: 6px;
+    font-size: 22px;
+    color: var(--color-red);
+}
+
+/* Màn hình hẹp: thu nhỏ chữ số để đồng hồ không tràn ngang */
+@media (max-width: 420px) {
+    .dong-ho img {
+        height: 36px;
+    }
+}
