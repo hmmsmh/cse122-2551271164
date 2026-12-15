@@ -1,0 +1,115 @@
+/* Bài 18 - Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-orange: #E65100;        /* tiêu đề chính, chữ cái đầu rơi */
+    --color-green: #2E7D32;         /* viền và tiêu đề hộp phụ */
+    --color-green-bg: #f4fbf4;      /* nền hộp phụ */
+    --color-page: #fffdf7;          /* nền trang */
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page);
+    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Khung trang: rộng tối đa 860px, nằm giữa màn hình */
+.page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+/* ===== Tiêu đề chính 2 dòng: chữ #E65100, dòng trên cỡ 30px in đậm ===== */
+h1 {
+    margin: 0 0 12px;
+    font-size: 30px;
+    line-height: 1.2;
+    color: var(--color-orange);
+}
+
+/* Dòng dưới: xuống dòng riêng, cỡ nhỏ hơn, nét thường */
+h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+/* ===== Khung bài báo: 2 cột tỉ lệ 2fr 1fr, cách nhau 24px ===== */
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+.cot-bai p {
+    margin: 0 0 12px;
+    text-align: justify;            /* chữ căn đều hai bên như trên báo */
+}
+
+/* Drop Cap: chỉ chữ cái đầu của đoạn văn đầu tiên được phóng to, màu #E65100, cỡ 3rem */
+.cot-bai p:first-of-type::first-letter {
+    float: left;                    /* chữ cái nằm bên trái, 2 dòng đầu chạy vòng bên phải */
+    margin-right: 8px;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1;
+    color: var(--color-orange);
+}
+
+/* Ảnh ở cột phải: rộng vừa cột, bo góc 8px */
+.cot-bai img {
+    align-self: start;              /* ảnh nằm sát mép trên của cột, không bị kéo dãn */
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* ===== Hộp phụ "Hương vị miền Nam": viền 2px solid #2E7D32, nền #f4fbf4 ===== */
+aside {
+    margin-top: 24px;
+    padding: 16px 20px;
+    background-color: var(--color-green-bg);
+    border: 2px solid var(--color-green);
+    border-radius: 6px;
+}
+
+/* Tiêu đề hộp: chữ xanh, in nghiêng */
+aside h2 {
+    margin: 0 0 10px;
+    font-size: 17px;
+    font-style: italic;
+    line-height: normal;
+    color: var(--color-green);
+}
+
+/* Danh sách 7 đặc sản chia thành 2 cột */
+aside ul {
+    columns: 2;
+    column-gap: 32px;
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.9;
+}
+
+/* Máy tính bảng và điện thoại: bài báo còn 1 cột, ảnh nằm dưới chữ */
+@media (max-width: 640px) {
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-bai img {
+        max-width: 360px;
+    }
+}
+
+/* Điện thoại: danh sách còn 1 cột */
+@media (max-width: 480px) {
+    aside ul {
+        columns: 1;
+    }
+}
