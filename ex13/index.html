@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 13 - Đồng hồ số điện tử thời gian thực: chữ số là ảnh GIF, tự nhảy mỗi giây bằng setInterval, kèm lời chào theo giờ.">
+    <title>Bài 13 - Đồng hồ số điện tử thời gian thực</title>
+    <!-- Biểu tượng trên thẻ trình duyệt: hình đồng hồ, nhúng thẳng bằng SVG nên không cần thêm tệp ảnh -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⏰</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Khung chính của bài -->
+    <main class="khung-bai">
+
+        <!-- Khung đồng hồ nền đen: hh:mm:ss gồm 6 ảnh chữ số và 2 ảnh dấu hai chấm -->
+        <div class="dong-ho" id="dong-ho">
+            <img id="gio-chuc" src="images/00.gif" alt="0" width="16" height="21">
+            <img id="gio-don-vi" src="images/00.gif" alt="0" width="16" height="21">
+            <img class="hai-cham" src="images/haicham.gif" alt=":" width="16" height="21">
+            <img id="phut-chuc" src="images/00.gif" alt="0" width="16" height="21">
+            <img id="phut-don-vi" src="images/00.gif" alt="0" width="16" height="21">
+            <img class="hai-cham" src="images/haicham.gif" alt=":" width="16" height="21">
+            <img id="giay-chuc" src="images/00.gif" alt="0" width="16" height="21">
+            <img id="giay-don-vi" src="images/00.gif" alt="0" width="16" height="21">
+        </div>
+
+        <!-- Lời chào theo buổi: JavaScript tự đổi theo giờ của máy tính -->
+        <p class="chao" id="loi-chao">Chào buổi sáng</p>
+
+    </main>
+
+    <!-- JavaScript nạp ở cuối trang, khi các thẻ phía trên đã có sẵn -->
+    <script src="js/script.js"></script>
+</body>
+</html>
