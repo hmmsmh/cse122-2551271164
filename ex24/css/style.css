@@ -1,0 +1,160 @@
+/* Bài 24 - Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) - chỉ dùng CSS thuần */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-indigo: #4f46e5;                        /* viền gói nổi bật, nút Đăng ký ngay */
+    --color-indigo-shadow: rgba(79, 70, 229, 0.22); /* bóng của gói nổi bật */
+    --color-page: #eef2ff;                          /* nền trang, nền nhãn gói */
+    --color-tag-text: #4338ca;                      /* chữ nhãn gói */
+    --color-card: #FFFFFF;                          /* nền thẻ gói */
+    --color-line: #e2e8f0;                          /* viền thẻ gói */
+    --color-title: #1e293b;                         /* tiêu đề, giá */
+    --color-text: #334155;                          /* tên gói, quyền lợi */
+    --color-muted: #64748b;                         /* mô tả, đơn vị giá */
+    --color-button: #f1f5f9;                        /* nền nút thường */
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-text);
+}
+
+/* Khung trang: rộng tối đa 928px, nằm giữa màn hình */
+.page {
+    max-width: 928px;
+    margin: 0 auto;
+    padding: 32px 16px 48px;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    color: var(--color-title);
+}
+
+.intro {
+    margin: 0 0 28px;
+    font-size: 14px;
+    color: var(--color-muted);
+}
+
+/* ===== Lưới 3 cột bằng nhau; mặc định các thẻ trong một hàng tự cao bằng nhau ===== */
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* ===== Thẻ gói: Flexbox dọc để đẩy nút xuống đáy thẻ ===== */
+.plan {
+    display: flex;
+    flex-direction: column;
+    padding: 24px 20px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-line);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Rê chuột: thẻ nhích lên, bóng đậm hơn */
+.plan:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+}
+
+/* ===== Gói nổi bật ở giữa: viền chàm 2px, nhấc cao 10px, đổ bóng màu ===== */
+.plan.hot {
+    border: 2px solid var(--color-indigo);
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px var(--color-indigo-shadow);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+}
+
+/* Nhãn gói: viên thuốc bo tròn, nằm giữa thẻ */
+.tag {
+    align-self: center;
+    padding: 3px 14px;
+    background-color: var(--color-page);
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--color-tag-text);
+}
+
+.plan h2 {
+    margin: 10px 0 4px;
+    font-size: 17px;
+}
+
+/* Giá: số cỡ lớn in đậm, đơn vị nhỏ và nhạt hơn */
+.price {
+    margin: 0 0 16px;
+    font-size: 34px;
+    font-weight: bold;
+    color: var(--color-title);
+}
+
+.price span {
+    font-size: 13px;
+    font-weight: normal;
+    color: var(--color-muted);
+}
+
+/* Danh sách quyền lợi chiếm hết chiều cao còn lại (flex: 1) nên nút của cả ba thẻ đều nằm sát đáy */
+.features {
+    flex: 1;
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* Nút của gói thường */
+.btn {
+    width: 100%;
+    padding: 11px;
+    background-color: var(--color-button);
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--color-title);
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.btn:hover {
+    filter: brightness(0.95);
+}
+
+/* Nút "Đăng ký ngay" của gói nổi bật: nền tím chàm #4f46e5, chữ trắng */
+.plan.hot .btn {
+    background-color: var(--color-indigo);
+    color: #FFFFFF;
+}
+
+/* ===== Màn hình hẹp (≤ 768px): lưới còn 1 cột và bỏ translateY của gói Pro ===== */
+@media (max-width: 768px) {
+    .plans {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+}
