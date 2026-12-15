@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 17 - Biểu mẫu Đăng ký tài khoản: JavaScript kiểm tra họ tên, email, mật khẩu và báo hợp lệ hoặc báo lỗi ngay dưới từng ô.">
+    <title>Bài 17 - Kiểm tra dữ liệu biểu mẫu bằng JavaScript</title>
+    <!-- Biểu tượng trên thẻ trình duyệt: nhúng thẳng bằng SVG nên không cần thêm tệp ảnh -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main>
+        <!-- Khung biểu mẫu. novalidate: tắt bong bóng báo lỗi có sẵn của trình duyệt để JavaScript tự kiểm tra -->
+        <form class="the-dk" novalidate>
+            <h1>Đăng ký tài khoản</h1>
+            <p class="intro">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+            <!-- Mỗi trường gồm: nhãn, ô nhập và dòng thông báo <div class="tb"> nằm ngay dưới ô -->
+            <div class="field">
+                <label for="full-name">Họ và tên</label>
+                <input type="text" id="full-name" name="full-name" autocomplete="name" aria-describedby="full-name-message">
+                <div class="tb" id="full-name-message" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-message">
+                <div class="tb" id="email-message" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+                <label for="password">Mật khẩu</label>
+                <input type="password" id="password" name="password" autocomplete="new-password" aria-describedby="password-message">
+                <div class="tb" id="password-message" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+                <label for="confirm-password">Xác nhận mật khẩu</label>
+                <input type="password" id="confirm-password" name="confirm-password" autocomplete="new-password" aria-describedby="confirm-password-message">
+                <div class="tb" id="confirm-password-message" aria-live="polite"></div>
+            </div>
+
+            <button type="submit">Đăng ký</button>
+
+            <!-- Chỉ hiện khi cả 4 trường đều hợp lệ -->
+            <p class="tb ok success" id="success-message" role="status" hidden>✓ Đăng ký thành công! Cả 4 trường đều hợp lệ.</p>
+        </form>
+    </main>
+
+    <!-- JavaScript nạp ở cuối trang, khi các thẻ phía trên đã có sẵn -->
+    <script src="js/script.js"></script>
+</body>
+</html>
