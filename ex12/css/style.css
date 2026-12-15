@@ -1,0 +1,121 @@
+/* Bài 12 - Ứng dụng In lịch tờ theo Ngày - Tháng - Năm */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-red: #C62828;                       /* chữ Năm, số ngày, lời chào */
+    --color-blue: #1565C0;                      /* chữ Tháng, chữ Thứ, viền biểu mẫu */
+    --color-white: #FFFFFF;                     /* nền tờ lịch, chữ trên nút */
+    --color-card: rgba(255, 255, 255, 0.94);    /* nền khung chính */
+    --color-line: #ccc;                         /* viền tờ lịch */
+    --color-input-line: #BDBDBD;                /* viền ô nhập */
+    --color-button: #546E7A;                    /* nền nút In lịch */
+    --color-button-hover: #455A64;              /* nền nút khi rê chuột */
+}
+
+/* Nền trang: ảnh Nen.gif lặp kín màn hình */
+body {
+    margin: 0;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Khung chính: rộng 420px, nền rgba(255,255,255,0.94), bo góc 10px, đổ bóng */
+.khung-bai {
+    width: 420px;
+    margin: 40px auto;                          /* căn giữa khung theo chiều ngang */
+    padding: 22px;
+    background-color: var(--color-card);
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    text-align: center;                         /* mọi dòng chữ trong khung đều căn giữa */
+}
+
+/* ===== Tờ lịch bloc: viền 1px solid #ccc, nền #FFFFFF ===== */
+.to-lich {
+    padding: 16px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-line);
+    border-radius: 8px;
+}
+
+/* Dòng 1 - Năm: chữ đỏ #C62828, cỡ nhỏ 14px */
+.nam {
+    font-size: 14px;
+    color: var(--color-red);
+}
+
+/* Dòng 2 và dòng 4 - Tháng, Thứ: chữ xanh #1565C0, cỡ 18px */
+.thang,
+.thu {
+    font-size: 18px;
+    color: var(--color-blue);
+}
+
+/* Dòng 3 - Số ngày: chữ đỏ #C62828, cỡ rất lớn 52px, in đậm */
+.ngay {
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    color: var(--color-red);
+}
+
+/* ===== Dòng lời chào: in nghiêng, chữ đỏ #C62828, cỡ 17px ===== */
+.chao {
+    margin: 16px 0;
+    font-size: 17px;
+    font-style: italic;
+    color: var(--color-red);
+}
+
+/* ===== Biểu mẫu tra cứu: viền 2px solid #1565C0, bo góc 8px, xếp hàng ngang bằng Flexbox ===== */
+#form-lich {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    border: 2px solid var(--color-blue);
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+/* Ô nhập số: hẹp, số nằm giữa ô */
+#form-lich input {
+    width: 60px;
+    padding: 5px 4px;
+    border: 1px solid var(--color-input-line);
+    border-radius: 4px;
+    font: inherit;                              /* dùng chung phông với biểu mẫu */
+    text-align: center;
+}
+
+/* Nút In lịch: nền xám xanh, chữ trắng */
+#form-lich button {
+    padding: 6px 14px;
+    background-color: var(--color-button);
+    border: none;
+    border-radius: 4px;
+    color: var(--color-white);
+    font: inherit;
+    cursor: pointer;
+}
+
+#form-lich button:hover {
+    background-color: var(--color-button-hover);
+}
+
+/* Màn hình hẹp hơn khung: khung co theo màn hình, biểu mẫu được phép xuống dòng */
+@media (max-width: 480px) {
+    .khung-bai {
+        width: auto;
+        margin: 16px;
+        padding: 16px;
+    }
+
+    #form-lich {
+        flex-wrap: wrap;
+    }
+}
