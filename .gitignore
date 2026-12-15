@@ -1,0 +1,24 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Node tooling (only if a dev server is installed locally)
+node_modules/
+npm-debug.log*
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Archives and screen recordings must stay out of the repository
+*.zip
+*.rar
+*.mp4
+*.mkv
