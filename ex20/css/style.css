@@ -1,0 +1,154 @@
+/* Bài 20 - Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-page: #101418;          /* nền trang */
+    --color-frame: #1c2226;         /* nền khung trưng bày */
+    --color-button: #232b30;        /* nền nút thường */
+    --color-button-line: #3a444b;   /* viền nút thường */
+    --color-active: #0d6efd;        /* nút đang chọn */
+    --color-text: #e9ecef;          /* chữ trên nút */
+    --color-white: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background-color: var(--color-page);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Khung trưng bày ảnh ở giữa: nền tối #1c2226, bo góc 12px ===== */
+.khung-anh {
+    max-width: 400px;               /* vừa bằng chiều rộng ảnh gốc */
+    margin: 0 auto;
+    padding: 18px;
+    background-color: var(--color-frame);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.khung-anh img {
+    display: block;
+    width: 100%;
+    height: auto;
+    /* đổi hiệu ứng thì ảnh chuyển từ từ trong 0.4 giây chứ không giật */
+    transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+/* Dòng chữ nghệ thuật: in nghiêng, màu vàng ánh kim chuyển sắc */
+.chu-anh-kim {
+    display: inline-block;          /* dải màu chỉ trải vừa đúng chiều dài dòng chữ */
+    margin: 14px 0 0;
+    font-size: 28px;
+    font-style: italic;
+    color: #d4af37;                 /* màu dự phòng khi trình duyệt không hỗ trợ background-clip: text */
+    background-image: linear-gradient(90deg, #f6e27a, #d4af37, #b8860b);
+    -webkit-background-clip: text;
+    background-clip: text;          /* chỉ giữ nền bên trong nét chữ */
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== 13 hiệu ứng: mỗi hiệu ứng là một lớp gắn vào thẻ <img> ===== */
+
+/* Nhóm filter */
+.khung-anh img.gray {
+    filter: grayscale(1);                                   /* ảnh đen trắng */
+}
+
+.khung-anh img.xray {
+    filter: grayscale(1) invert(1);                         /* đen trắng rồi đảo màu: giống phim X-quang */
+}
+
+.khung-anh img.invert {
+    filter: invert(1);                                      /* đảo màu (âm bản) */
+}
+
+.khung-anh img.glow {
+    filter: drop-shadow(0 0 12px #ffd54f);                  /* quầng sáng vàng tỏa đều quanh bông hoa */
+}
+
+.khung-anh img.shadow {
+    filter: drop-shadow(5px 5px 3px #9e9e9e);               /* bóng xám nhẹ lệch xuống dưới bên phải */
+}
+
+.khung-anh img.bold-shadow {
+    filter: drop-shadow(9px 9px 0 #bdbdbd);                 /* bóng đậm, sắc cạnh, lệch xa hơn */
+}
+
+.khung-anh img.drop-shadow {
+    filter: drop-shadow(10px 10px 8px #0d6efd);             /* bóng đổ màu xanh, nhòe mềm */
+}
+
+.khung-anh img.blur {
+    filter: blur(3px);                                      /* làm mờ */
+}
+
+.khung-anh img.wave {
+    filter: url("#song");                                   /* bộ lọc SVG gợn sóng khai báo trong index.html */
+}
+
+/* Mask và Alpha: đề gợi ý chung một công thức opacity(.4) - ảnh chỉ còn đậm 40%, lộ nền tối phía sau */
+.khung-anh img.mask,
+.khung-anh img.alpha {
+    filter: opacity(0.4);
+}
+
+/* Nhóm transform */
+.khung-anh img.flip-h {
+    transform: scaleX(-1);                                  /* lật ngang */
+}
+
+.khung-anh img.flip-v {
+    transform: scaleY(-1);                                  /* lật dọc */
+}
+
+/* ===== Thanh điều khiển 13 nút, tự xuống dòng và căn giữa ===== */
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 780px;
+    margin: 24px auto 0;
+}
+
+.thanh-nut button {
+    padding: 7px 14px;
+    background-color: var(--color-button);
+    border: 1px solid var(--color-button-line);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--color-text);
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.thanh-nut button:hover {
+    border-color: var(--color-active);
+}
+
+/* Nút đang được chọn sáng màu xanh #0d6efd */
+.thanh-nut button.active {
+    background-color: var(--color-active);
+    border-color: var(--color-active);
+    color: var(--color-white);
+}
+
+/* Thẻ svg chứa bộ lọc không được chiếm chỗ trong bố cục */
+.svg-filters {
+    position: absolute;
+}
+
+/* Điện thoại: nút nhỏ lại để mỗi hàng chứa được nhiều nút hơn */
+@media (max-width: 480px) {
+    .thanh-nut {
+        gap: 8px;
+    }
+
+    .thanh-nut button {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
