@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 16 - Ứng dụng Danh sách việc cần làm (To-do List): thêm, xoá, đánh dấu hoàn thành và tự đếm số việc còn lại bằng JavaScript.">
+    <title>Bài 16 - Danh sách việc cần làm (To-do List)</title>
+    <!-- Biểu tượng trên thẻ trình duyệt: nhúng thẳng bằng SVG nên không cần thêm tệp ảnh -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✅</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main>
+        <!-- Khung ứng dụng -->
+        <article class="ung-dung">
+
+            <!-- Phần đầu: tiêu đề và mô tả phụ -->
+            <header>
+                <h1>Danh sách việc cần làm</h1>
+                <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+            </header>
+
+            <!-- Thanh nhập công việc mới: dùng <form> nên bấm nút Thêm hay nhấn Enter đều được -->
+            <form class="thanh-nhap">
+                <input type="text" id="new-task" name="task" value="Hoàn thành bài tập Lập trình Web" placeholder="Nhập việc cần làm..." aria-label="Tên việc cần làm" autocomplete="off" required>
+                <button type="submit">Thêm</button>
+            </form>
+
+            <!-- Danh sách công việc: JavaScript dựng từng dòng <li> gồm ô đánh dấu, tên việc và nút Xoá -->
+            <ul id="task-list"></ul>
+
+            <!-- Chân danh sách: dòng thống kê do JavaScript tự cập nhật -->
+            <footer class="chan-trang">Còn 2 việc chưa hoàn thành</footer>
+
+        </article>
+    </main>
+
+    <!-- JavaScript nạp ở cuối trang, khi các thẻ phía trên đã có sẵn -->
+    <script src="js/script.js"></script>
+</body>
+</html>
