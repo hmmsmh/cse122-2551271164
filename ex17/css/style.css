@@ -1,0 +1,134 @@
+/* Bài 17 - Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-page: #fff7ed;          /* nền trang: kem cam */
+    --color-card: #FFFFFF;          /* nền khung biểu mẫu */
+    --color-card-line: #fed7aa;     /* viền khung biểu mẫu */
+    --color-orange: #c2410c;        /* tiêu đề, nền nút Đăng ký */
+    --color-error: #dc2626;         /* viền ô lỗi, chữ báo lỗi */
+    --color-error-bg: #fef2f2;      /* nền ô lỗi */
+    --color-ok: #16a34a;            /* viền ô đúng, chữ báo hợp lệ */
+    --color-ok-bg: #ffffff;         /* nền ô đúng */
+    --color-input-line: #d1d5db;    /* viền ô chưa kiểm tra */
+    --color-label: #374151;
+    --color-muted: #6b7280;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Khung biểu mẫu: rộng 560px, viền #fed7aa, bo góc 12px, nền #FFFFFF ===== */
+.the-dk {
+    box-sizing: border-box;
+    width: 560px;
+    max-width: calc(100% - 32px);   /* màn hình hẹp: khung co lại, chừa lề hai bên */
+    margin: 24px auto;
+    padding: 24px 26px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-card-line);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.the-dk h1 {
+    margin: 0 0 2px;
+    font-size: 19px;
+    color: var(--color-orange);
+}
+
+.intro {
+    margin: 0 0 18px;
+    font-size: 13px;
+    color: var(--color-muted);
+}
+
+/* ===== Một trường: nhãn - ô nhập - dòng thông báo ===== */
+.field {
+    margin-bottom: 14px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--color-label);
+}
+
+.field input {
+    box-sizing: border-box;         /* rộng 100% đã gồm cả viền và phần đệm nên không tràn khỏi khung */
+    width: 100%;
+    padding: 9px 11px;
+    border: 2px solid var(--color-input-line);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.field input:focus {
+    outline: 2px solid var(--color-card-line);
+    outline-offset: 1px;
+}
+
+/* Ô nhập trạng thái lỗi: viền 2px solid #dc2626, nền #fef2f2 */
+input.loi {
+    border: 2px solid var(--color-error);
+    background-color: var(--color-error-bg);
+}
+
+/* Ô nhập trạng thái đúng: viền 2px solid #16a34a, nền #ffffff */
+input.ok {
+    border: 2px solid var(--color-ok);
+    background-color: var(--color-ok-bg);
+}
+
+/* Dòng thông báo dưới ô: luôn giữ chỗ một dòng để biểu mẫu không giật khi hiện chữ */
+.tb {
+    min-height: 14px;
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 14px;
+}
+
+.tb.loi {
+    color: var(--color-error);      /* ✗ lý do lỗi */
+}
+
+.tb.ok {
+    color: var(--color-ok);         /* ✓ Hợp lệ */
+}
+
+/* ===== Nút Đăng ký: nền #c2410c, chữ #FFFFFF, rộng 100%, bo góc 8px ===== */
+.the-dk button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    background-color: var(--color-orange);
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.the-dk button:hover {
+    filter: brightness(1.1);
+}
+
+/* Dòng báo đăng ký thành công nằm dưới nút */
+.success {
+    margin: 12px 0 0;
+    text-align: center;
+}
+
+/* Điện thoại: thu hẹp phần đệm của khung */
+@media (max-width: 480px) {
+    .the-dk {
+        padding: 20px 16px;
+    }
+}
