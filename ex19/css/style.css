@@ -1,0 +1,79 @@
+/* Bài 19 - Trang địa danh "Mũi Né - Huyền bí và quyến rũ" */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-gold: #C9A227;          /* tiêu đề: vàng đồng */
+    --color-orange: #E07B00;        /* viền nét đứt của khung nội dung */
+    --color-red: #C62828;           /* từ khóa địa danh */
+    --color-white: #FFFFFF;         /* nền trang */
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-white);
+    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
+    font-family: "Times New Roman", Times, serif;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* ===== Bố cục 2 cột: ảnh trái 300px, chữ phải chiếm phần còn lại ===== */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 20px;
+    align-items: start;             /* ảnh và cột chữ cùng bám mép trên */
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+/* Cột trái: ảnh đồi cát bo góc 8px và có bóng đổ */
+.bo-cuc img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Tiêu đề: màu vàng đồng #C9A227, cỡ 28px, bóng đổ kép tạo cảm giác nổi khối ===== */
+h1 {
+    margin: 0 0 14px;
+    font-size: 28px;
+    line-height: 1.2;
+    color: var(--color-gold);
+    /* lớp 1: viền sáng sát chữ; lớp 2: bóng mờ lệch xuống dưới bên phải */
+    text-shadow: 1px 1px 0 var(--color-white), 3px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Khung nội dung: viền 2px dashed #E07B00, bo góc 8px ===== */
+.khung-noi-dung {
+    padding: 18px 20px;
+    border: 2px dashed var(--color-orange);
+    border-radius: 8px;
+}
+
+.khung-noi-dung p {
+    margin: 0 0 12px;
+    text-align: justify;            /* chữ căn đều hai bên */
+}
+
+.khung-noi-dung p:last-child {
+    margin-bottom: 0;
+}
+
+/* Từ khóa địa danh: chữ đỏ #C62828, in đậm */
+.khung-noi-dung strong {
+    color: var(--color-red);
+}
+
+/* Máy tính bảng và điện thoại: xếp thành 1 cột, ảnh nằm trên */
+@media (max-width: 640px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .bo-cuc img {
+        max-width: 300px;
+    }
+}
