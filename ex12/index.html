@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 12 - Ứng dụng In lịch tờ: nhập ngày, tháng, năm để xem thứ trong tuần và lời chào theo buổi.">
+    <title>Bài 12 - In lịch tờ theo Ngày - Tháng - Năm</title>
+    <!-- Biểu tượng trên thẻ trình duyệt: hình tờ lịch, nhúng thẳng bằng SVG nên không cần thêm tệp ảnh -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📅</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Khung chính của bài -->
+    <main class="khung-bai">
+
+        <!-- Tờ lịch bloc: 4 dòng Năm, Tháng, Ngày, Thứ. JavaScript ghi kết quả vào đây -->
+        <div class="to-lich" id="ket-qua">
+            <div class="nam">2026</div>
+            <div class="thang">Tháng 12</div>
+            <div class="ngay">24</div>
+            <div class="thu">Thứ Năm</div>
+        </div>
+
+        <!-- Lời chào theo buổi: JavaScript tự đổi theo giờ của máy tính -->
+        <p class="chao" id="loi-chao">Chào buổi sáng!</p>
+
+        <!-- Biểu mẫu tra cứu: 3 ô nhập số và nút In lịch -->
+        <form id="form-lich">
+            <label>Ngày <input type="number" id="day" name="day" min="1" max="31" value="24" required></label>
+            <label>Tháng <input type="number" id="month" name="month" min="1" max="12" value="12" required></label>
+            <label>Năm <input type="number" id="year" name="year" min="1000" max="9999" value="2026" required></label>
+            <button type="submit">In lịch</button>
+        </form>
+
+    </main>
+
+    <!-- JavaScript nạp ở cuối trang, khi các thẻ phía trên đã có sẵn -->
+    <script src="js/script.js"></script>
+</body>
+</html>
