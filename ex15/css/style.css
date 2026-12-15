@@ -1,0 +1,128 @@
+/* Bài 15 - Ứng dụng Máy tính bỏ túi đơn giản (Calculator) */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-page: #1e293b;          /* nền trang */
+    --color-body: #111827;          /* vỏ máy tính */
+    --color-screen: #022c22;        /* nền màn hình: xanh rêu tối */
+    --color-screen-text: #4ade80;   /* chữ màn hình: xanh lá sáng */
+    --color-number: #25313f;        /* nút số và dấu chấm */
+    --color-number-text: #e5e7eb;
+    --color-operator: #0d6efd;      /* nút phép tính */
+    --color-clear: #dc2626;         /* nút C */
+    --color-equals: #16a34a;        /* nút = */
+    --color-white: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Đặt máy tính vào giữa màn hình */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px 16px;
+    box-sizing: border-box;
+}
+
+/* ===== Vỏ máy tính: rộng 320px, nền #111827, bo góc 16px, đổ bóng sâu ===== */
+.may-tinh {
+    box-sizing: border-box;         /* 320px đã gồm cả phần đệm */
+    width: 320px;
+    max-width: 100%;
+    padding: 16px;
+    background-color: var(--color-body);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Màn hình: nền #022c22, chữ #4ade80, phông monospace, căn phải ===== */
+.man-hinh {
+    margin-bottom: 12px;
+    padding: 11px 16px 10px;
+    background-color: var(--color-screen);
+    border-radius: 10px;
+    font-family: Consolas, "Courier New", monospace;
+    color: var(--color-screen-text);
+    text-align: right;
+    overflow-wrap: anywhere;        /* biểu thức quá dài thì tự xuống dòng, không tràn ra ngoài */
+}
+
+/* Dòng trên: biểu thức đang nhập, chữ nhỏ và mờ hơn */
+.phep-tinh {
+    min-height: 18px;               /* chưa nhập gì vẫn giữ chỗ để màn hình không giật */
+    font-size: 13px;
+    line-height: 18px;
+    opacity: 0.75;
+}
+
+/* Dòng dưới: kết quả cỡ lớn 34px */
+.ket-qua {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+/* ===== Bàn phím: lưới 4 cột bằng nhau ===== */
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+/* Kiểu chung của mọi nút */
+.nut {
+    padding: 13px 0;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.nut:hover {
+    filter: brightness(1.15);       /* rê chuột: nút sáng lên một chút */
+}
+
+.nut:active {
+    transform: scale(0.96);         /* bấm xuống: nút lún nhẹ */
+}
+
+/* Nút số 0-9 và dấu chấm: nền xám xanh #25313f */
+.nut-so {
+    background-color: var(--color-number);
+    color: var(--color-number-text);
+}
+
+/* Nút số 0 kéo dài 2 cột */
+.nut-0 {
+    grid-column: span 2;
+}
+
+/* Nút phép tính + − × ÷ % ( ): nền xanh dương #0d6efd */
+.nut-phep-tinh {
+    background-color: var(--color-operator);
+}
+
+/* Ký hiệu trên các nút màu được in đậm cho dễ nhìn */
+.nut-phep-tinh,
+.nut-xoa,
+.nut-bang {
+    font-weight: bold;
+}
+
+/* Nút C xóa sạch màn hình: nền đỏ #dc2626 */
+.nut-xoa {
+    background-color: var(--color-clear);
+}
+
+/* Nút = tính kết quả: nền xanh lá #16a34a */
+.nut-bang {
+    background-color: var(--color-equals);
+}
