@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 15 - Máy tính bỏ túi đơn giản: màn hình 2 dòng, bàn phím lưới 4 cột x 5 hàng, tính biểu thức bằng JavaScript không dùng eval.">
+    <title>Bài 15 - Máy tính bỏ túi đơn giản (Calculator)</title>
+    <!-- Biểu tượng trên thẻ trình duyệt: nhúng thẳng bằng SVG nên không cần thêm tệp ảnh -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧮</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main>
+        <!-- Vỏ máy tính -->
+        <div class="may-tinh">
+
+            <!-- Màn hình 2 dòng: dòng trên là biểu thức đang nhập, dòng dưới là kết quả -->
+            <div class="man-hinh">
+                <div class="phep-tinh"></div>
+                <div class="ket-qua">0</div>
+            </div>
+
+            <!-- Bàn phím lưới 4 cột x 5 hàng; data-key là ký hiệu JavaScript nhận được khi bấm nút -->
+            <div class="ban-phim">
+                <button type="button" class="nut nut-xoa" data-key="C">C</button>
+                <button type="button" class="nut nut-phep-tinh" data-key="()">( )</button>
+                <button type="button" class="nut nut-phep-tinh" data-key="%">%</button>
+                <button type="button" class="nut nut-phep-tinh" data-key="÷">÷</button>
+
+                <button type="button" class="nut nut-so" data-key="7">7</button>
+                <button type="button" class="nut nut-so" data-key="8">8</button>
+                <button type="button" class="nut nut-so" data-key="9">9</button>
+                <button type="button" class="nut nut-phep-tinh" data-key="×">×</button>
+
+                <button type="button" class="nut nut-so" data-key="4">4</button>
+                <button type="button" class="nut nut-so" data-key="5">5</button>
+                <button type="button" class="nut nut-so" data-key="6">6</button>
+                <button type="button" class="nut nut-phep-tinh" data-key="−">−</button>
+
+                <button type="button" class="nut nut-so" data-key="1">1</button>
+                <button type="button" class="nut nut-so" data-key="2">2</button>
+                <button type="button" class="nut nut-so" data-key="3">3</button>
+                <button type="button" class="nut nut-phep-tinh" data-key="+">+</button>
+
+                <button type="button" class="nut nut-so nut-0" data-key="0">0</button>
+                <button type="button" class="nut nut-so" data-key=".">.</button>
+                <button type="button" class="nut nut-bang" data-key="=">=</button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- JavaScript nạp ở cuối trang, khi các thẻ phía trên đã có sẵn -->
+    <script src="js/script.js"></script>
+</body>
+</html>
