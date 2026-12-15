@@ -1,0 +1,176 @@
+/* Bài 16 - Ứng dụng Quản lý danh sách việc cần làm (To-do List) */
+
+/* Bảng màu dùng chung cho cả trang */
+:root {
+    --color-purple: #6d28d9;        /* nền tiêu đề, nút Thêm, ô đánh dấu đã xong */
+    --color-purple-light: #a78bfa;  /* viền ô đánh dấu */
+    --color-line: #ede9fe;          /* đường kẻ giữa các dòng */
+    --color-input-line: #d6d1e7;    /* viền ô nhập */
+    --color-white: #FFFFFF;
+    --color-page: #f6f7fb;          /* nền trang */
+    --color-done: #9ca3af;          /* chữ của việc đã hoàn thành */
+    --color-delete-bg: #fde2e2;     /* nền nút Xoá */
+    --color-delete-text: #b91c1c;   /* chữ nút Xoá */
+    --color-muted: #6b7280;         /* chữ dòng thống kê */
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+/* ===== Khung ứng dụng: rộng 600px, nền #FFFFFF, bo góc 12px ===== */
+.ung-dung {
+    box-sizing: border-box;
+    width: 600px;
+    max-width: calc(100% - 32px);   /* màn hình hẹp: khung co lại, chừa lề hai bên */
+    margin: 24px auto;
+    overflow: hidden;               /* cắt nền tím của tiêu đề theo góc bo */
+    background-color: var(--color-white);
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Thanh tiêu đề: nền #6d28d9, chữ #FFFFFF ===== */
+header {
+    padding: 18px 24px;
+    background-color: var(--color-purple);
+    color: var(--color-white);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+header p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* ===== Thanh nhập liệu: ô nhập chiếm hết chỗ trống, nút Thêm nằm bên phải ===== */
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--color-line);
+}
+
+.thanh-nhap input {
+    flex: 1;
+    min-width: 0;                   /* cho phép ô nhập co lại trên màn hình hẹp */
+    padding: 11px 14px;
+    border: 1px solid var(--color-input-line);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.thanh-nhap input:focus {
+    border-color: var(--color-purple);
+    outline: 2px solid var(--color-line);
+}
+
+.thanh-nhap button {
+    padding: 0 20px;
+    background-color: var(--color-purple);
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.thanh-nhap button:hover {
+    filter: brightness(1.12);
+}
+
+/* ===== Danh sách công việc ===== */
+#task-list {
+    margin: 0;
+    padding: 8px 24px;
+    list-style: none;
+}
+
+/* Mỗi mục công việc: ô đánh dấu - tên việc - nút Xoá, viền dưới 1px dashed #ede9fe */
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px dashed var(--color-line);
+    cursor: pointer;                /* bấm vào cả dòng để đổi trạng thái */
+}
+
+/* Ô đánh dấu vuông bo góc */
+.o-kiem {
+    flex: none;
+    box-sizing: border-box;         /* 22px đã gồm cả viền */
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    background-color: var(--color-white);
+    border: 2px solid var(--color-purple-light);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Tên việc chiếm phần giữa, đẩy nút Xoá sang phải */
+.ten-viec {
+    flex: 1;
+    overflow-wrap: anywhere;        /* tên quá dài thì xuống dòng, không làm vỡ khung */
+}
+
+/* Việc đã hoàn thành: ô vuông tô tím #6d28d9, chữ gạch ngang và chuyển xám #9ca3af */
+li.done .o-kiem {
+    background-color: var(--color-purple);
+    border-color: var(--color-purple);
+}
+
+li.done .ten-viec {
+    text-decoration: line-through;
+    color: var(--color-done);
+}
+
+/* Nút Xoá: nền #fde2e2, chữ #b91c1c */
+.nut-xoa {
+    flex: none;
+    padding: 5px 12px;
+    background-color: var(--color-delete-bg);
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--color-delete-text);
+    cursor: pointer;
+}
+
+.nut-xoa:hover {
+    filter: brightness(0.95);
+}
+
+/* ===== Chân danh sách: dòng thống kê ===== */
+.chan-trang {
+    padding: 24px 24px 18px;
+    font-size: 13px;
+    color: var(--color-muted);
+}
+
+/* Điện thoại: thu hẹp phần đệm hai bên */
+@media (max-width: 480px) {
+    header,
+    .thanh-nhap {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #task-list {
+        padding: 8px 16px;
+    }
+
+    .chan-trang {
+        padding: 20px 16px 16px;
+    }
+}
