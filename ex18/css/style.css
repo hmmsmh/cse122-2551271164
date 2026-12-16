@@ -25,7 +25,7 @@ body {
     padding: 32px 16px;
 }
 
-/* ===== Tiêu đề chính 2 dòng: chữ #E65100, dòng trên cỡ 30px in đậm ===== */
+/* Tiêu đề chính 2 dòng: chữ #E65100, dòng trên cỡ 30px in đậm */
 h1 {
     margin: 0 0 12px;
     font-size: 30px;
@@ -40,7 +40,7 @@ h1 span {
     font-weight: 400;
 }
 
-/* ===== Khung bài báo: 2 cột tỉ lệ 2fr 1fr, cách nhau 24px ===== */
+/* Khung bài báo: 2 cột tỉ lệ 2fr 1fr, cách nhau 24px */
 .cot-bai {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -70,7 +70,7 @@ h1 span {
     border-radius: 8px;
 }
 
-/* ===== Hộp phụ "Hương vị miền Nam": viền 2px solid #2E7D32, nền #f4fbf4 ===== */
+/* Hộp phụ "Hương vị miền Nam": viền 2px solid #2E7D32, nền #f4fbf4 */
 aside {
     margin-top: 24px;
     padding: 16px 20px;
@@ -115,7 +115,7 @@ aside ul {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
