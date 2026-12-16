@@ -23,7 +23,7 @@ body {
     grid-template-areas:
         "banner banner banner"
         "menu   main   ads";
-    min-height: 100vh;
+    min-height: 100dvh;
 }
 
 /* Vùng 1 - Banner: nền đỏ kết hợp ảnh nền */
