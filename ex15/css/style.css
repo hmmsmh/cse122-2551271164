@@ -154,3 +154,14 @@ main {
         box-shadow: 0 0 0 1px var(--color-white);
     }
 }
+
+/* Bản in: bỏ nền và bóng */
+@media print {
+    body {
+        background: none;
+    }
+
+    .may-tinh {
+        box-shadow: none;
+    }
+}
