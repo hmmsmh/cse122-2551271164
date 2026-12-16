@@ -171,3 +171,10 @@ body {
     outline: 3px solid var(--color-blue);
     outline-offset: 2px;
 }
+
+/* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
+@media (prefers-reduced-motion: reduce) {
+    .to-lich.cap-nhat {
+        animation: none;
+    }
+}
