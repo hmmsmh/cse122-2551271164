@@ -148,6 +148,19 @@ h1 {
     color: #FFFFFF;
 }
 
+/* Nút của gói vừa được chọn */
+.btn[aria-pressed="true"] {
+    box-shadow: 0 0 0 3px var(--color-indigo-shadow);
+}
+
+/* Dòng xác nhận gói đã chọn */
+.status {
+    margin: 24px 0 0;
+    font-size: 14px;
+    text-align: center;
+    color: var(--color-title);
+}
+
 /* ≤ 768px: 1 cột, bỏ translateY của gói Pro */
 @media (max-width: 768px) {
     .plans {
