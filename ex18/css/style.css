@@ -113,3 +113,14 @@ aside ul {
         columns: 1;
     }
 }
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-orange: #ff8a3d;
+        --color-green: #66bb6a;
+        --color-green-bg: #16241a;
+        --color-page: #17140f;
+    }
+}
