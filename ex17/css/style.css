@@ -174,3 +174,18 @@ input.ok {
         --color-muted: CanvasText;
     }
 }
+
+/* Bản in: bỏ nền, bóng và nút gửi */
+@media print {
+    body {
+        background: none;
+    }
+
+    .the-dk {
+        box-shadow: none;
+    }
+
+    .the-dk button {
+        display: none;
+    }
+}
