@@ -1,8 +1,8 @@
 /* Bài 15 - Máy tính bỏ túi đơn giản (Calculator) */
 'use strict';
 
-const expressionLine = document.querySelector('.phep-tinh');
-const resultLine = document.querySelector('.ket-qua');
+const expressionLine = document.querySelector('.expression');
+const resultLine = document.querySelector('.result');
 const keypad = document.querySelector('.keypad');
 
 // Trạng thái: biểu thức đang nhập (expr), dòng kết quả, vừa bấm "=" hay chưa
