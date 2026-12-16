@@ -1,6 +1,6 @@
-/* Bài 24 - Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) - chỉ dùng CSS thuần */
+/* Bài 24 - Bảng giá dịch vụ 3 gói (CSS thuần) */
 
-/* Bảng màu dùng chung cho cả trang */
+/* Bảng màu */
 :root {
     --color-indigo: #4f46e5;
     --color-indigo-shadow: rgba(79, 70, 229, 0.22);
@@ -21,7 +21,7 @@ body {
     color: var(--color-text);
 }
 
-/* Khung trang: rộng tối đa 928px, nằm giữa màn hình */
+/* Khung trang */
 .page {
     max-width: 928px;
     margin: 0 auto;
@@ -44,14 +44,14 @@ h1 {
     color: var(--color-muted);
 }
 
-/* ===== Lưới 3 cột bằng nhau; mặc định các thẻ trong một hàng tự cao bằng nhau ===== */
+/* Lưới 3 cột bằng nhau */
 .plans {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-/* ===== Thẻ gói: Flexbox dọc để đẩy nút xuống đáy thẻ ===== */
+/* Thẻ gói: Flexbox dọc đẩy nút xuống đáy */
 .plan {
     display: flex;
     flex-direction: column;
@@ -64,13 +64,13 @@ h1 {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Rê chuột: thẻ nhích lên, bóng đậm hơn */
+/* Rê chuột: thẻ nhích lên */
 .plan:hover {
     transform: translateY(-4px);
     box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
 }
 
-/* ===== Gói nổi bật ở giữa: viền chàm 2px, nhấc cao 10px, đổ bóng màu ===== */
+/* Gói nổi bật: viền 2px, nhấc cao 10px */
 .plan.hot {
     border: 2px solid var(--color-indigo);
     transform: translateY(-10px);
@@ -81,7 +81,7 @@ h1 {
     transform: translateY(-14px);
 }
 
-/* Nhãn gói: viên thuốc bo tròn, nằm giữa thẻ */
+/* Nhãn gói */
 .tag {
     align-self: center;
     padding: 3px 14px;
@@ -98,7 +98,7 @@ h1 {
     font-size: 17px;
 }
 
-/* Giá: số cỡ lớn in đậm, đơn vị nhỏ và nhạt hơn */
+/* Giá */
 .price {
     margin: 0 0 16px;
     font-size: 34px;
@@ -112,7 +112,7 @@ h1 {
     color: var(--color-muted);
 }
 
-/* Danh sách quyền lợi chiếm hết chiều cao còn lại (flex: 1) nên nút của cả ba thẻ đều nằm sát đáy */
+/* Quyền lợi: flex 1 để các nút thẳng hàng ở đáy */
 .features {
     flex: 1;
     margin: 0 0 20px;
@@ -122,7 +122,7 @@ h1 {
     line-height: 2;
 }
 
-/* Nút của gói thường */
+/* Nút gói thường */
 .btn {
     width: 100%;
     padding: 11px;
@@ -141,13 +141,13 @@ h1 {
     filter: brightness(0.95);
 }
 
-/* Nút "Đăng ký ngay" của gói nổi bật: nền tím chàm #4f46e5, chữ trắng */
+/* Nút gói nổi bật */
 .plan.hot .btn {
     background-color: var(--color-indigo);
     color: #FFFFFF;
 }
 
-/* ===== Màn hình hẹp (≤ 768px): lưới còn 1 cột và bỏ translateY của gói Pro ===== */
+/* ≤ 768px: 1 cột, bỏ translateY của gói Pro */
 @media (max-width: 768px) {
     .plans {
         grid-template-columns: 1fr;
@@ -159,7 +159,7 @@ h1 {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối theo cài đặt của máy */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
