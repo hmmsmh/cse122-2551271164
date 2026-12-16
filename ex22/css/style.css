@@ -148,3 +148,14 @@ code {
         display: none;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+.cong-gat {
+    touch-action: manipulation;
+}
