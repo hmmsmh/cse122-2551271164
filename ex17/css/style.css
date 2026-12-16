@@ -21,7 +21,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* ===== Khung biểu mẫu: rộng 560px, viền #fed7aa, bo góc 12px, nền #FFFFFF ===== */
+/* Khung biểu mẫu: rộng 560px, viền #fed7aa, bo góc 12px, nền #FFFFFF */
 .the-dk {
     box-sizing: border-box;
     width: 560px;
@@ -46,7 +46,7 @@ body {
     color: var(--color-muted);
 }
 
-/* ===== Một trường: nhãn - ô nhập - dòng thông báo ===== */
+/* Một trường: nhãn - ô nhập - dòng thông báo */
 .field {
     margin-bottom: 14px;
 }
@@ -102,7 +102,7 @@ input.ok {
     color: var(--color-ok);
 }
 
-/* ===== Nút Đăng ký: nền #c2410c, chữ #FFFFFF, rộng 100%, bo góc 8px ===== */
+/* Nút Đăng ký: nền #c2410c, chữ #FFFFFF, rộng 100%, bo góc 8px */
 .the-dk button {
     width: 100%;
     margin-top: 6px;

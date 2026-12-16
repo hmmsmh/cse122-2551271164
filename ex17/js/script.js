@@ -11,7 +11,7 @@ const successMessage = document.getElementById('success-message');
 // Email hợp lệ: phần tên, ký tự @, rồi tên miền có dấu chấm (ví dụ an.nv@tlu.edu.vn)
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-// ===== Luật kiểm tra: mỗi hàm trả về lý do lỗi, hợp lệ thì trả về chuỗi rỗng =====
+// Luật kiểm tra: mỗi hàm trả về lý do lỗi, hợp lệ thì trả về chuỗi rỗng
 
 // 1. Họ và tên: không được để trống, tối thiểu 2 ký tự
 function checkName() {
@@ -74,7 +74,7 @@ const fields = [
     { input: confirmInput, check: checkConfirm }
 ];
 
-// ===== Phản hồi trực quan: đổi viền ô nhập và dòng thông báo dưới ô =====
+// Phản hồi trực quan: đổi viền ô nhập và dòng thông báo dưới ô
 
 // Kiểm tra một trường rồi hiện kết quả; trả về true nếu trường đó hợp lệ
 function validateField(field) {
@@ -94,7 +94,7 @@ function validateField(field) {
     return isValid;
 }
 
-// ===== Gắn sự kiện =====
+// Gắn sự kiện
 
 // Bấm nút Đăng ký: kiểm tra cả 4 trường
 form.addEventListener('submit', (event) => {
