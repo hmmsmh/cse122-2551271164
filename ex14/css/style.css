@@ -157,3 +157,9 @@ header h1 {
         break-inside: avoid;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #2E7D32;
+    color: #ffffff;
+}
