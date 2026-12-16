@@ -40,7 +40,7 @@ header h1 {
 }
 
 /* Đoạn dẫn nhập: chữ #1b5e20, in nghiêng, viền dưới #e0e6df */
-.dan-nhap {
+.intro {
     padding: 14px 24px;
     border-bottom: 1px solid var(--color-line);
     font-style: italic;
@@ -48,7 +48,7 @@ header h1 {
 }
 
 /* Lưới 6 kỳ quan: 3 cột bằng nhau, cách nhau 18px */
-.luoi-ky-quan {
+.wonders {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
@@ -56,12 +56,12 @@ header h1 {
 }
 
 /* Khi JavaScript bị tắt: dòng thông báo trải hết bề ngang lưới */
-.luoi-ky-quan noscript {
+.wonders noscript {
     grid-column: 1 / -1;
 }
 
 /* Mỗi thẻ kỳ quan: viền 1px solid #e0e6df, bo góc 8px */
-.the {
+.card {
     overflow: hidden;
     border: 1px solid var(--color-line);
     border-radius: 8px;
@@ -69,7 +69,7 @@ header h1 {
 }
 
 /* Ảnh cao 150px, cắt vừa khung nên không bị méo; viền đáy 3px solid #2E7D32 */
-.the img {
+.card img {
     display: block;
     width: 100%;
     height: 150px;
@@ -78,14 +78,14 @@ header h1 {
 }
 
 /* Tên kỳ quan có đánh số 1. đến 6. */
-.the h2 {
+.card h2 {
     margin: 12px 14px 0;
     font-size: 16px;
     color: var(--color-dark-green);
 }
 
 /* Đoạn mô tả */
-.the p {
+.card p {
     margin: 0 14px 12px;
     font-size: 13px;
     color: var(--color-text);
@@ -93,7 +93,7 @@ header h1 {
 
 /* Máy tính bảng: 2 cột */
 @media (max-width: 768px) {
-    .luoi-ky-quan {
+    .wonders {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -104,7 +104,7 @@ header h1 {
         font-size: 20px;
     }
 
-    .luoi-ky-quan {
+    .wonders {
         grid-template-columns: 1fr;
         padding: 16px;
     }
@@ -154,7 +154,7 @@ header h1 {
         box-shadow: none;
     }
 
-    .the {
+    .card {
         break-inside: avoid;
     }
 }
