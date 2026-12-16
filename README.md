@@ -1,13 +1,13 @@
 # CSE122 – Bài tập thực hành Phát triển ứng dụng Web cơ bản
 
-24 trang web tĩnh viết bằng HTML5, CSS3 và JavaScript thuần, mỗi bài một thư mục `exNN` (môn CSE122, Trường Đại học Thủy lợi). Từ Bài 12, mỗi trang đều co giãn theo màn hình, có chế độ tối tự động và dùng được bằng bàn phím.
+24 trang web tĩnh viết bằng HTML5, CSS3 và JavaScript thuần, mỗi bài một thư mục `exNN` (môn CSE122, Trường Đại học Thủy lợi). Từ Bài 12, mỗi trang co giãn theo màn hình, có chế độ tối tự động và dùng được bằng bàn phím.
 
 ## Tác giả
 
 - **Họ và tên:** Vũ Gia Huy
 - **MSSV:** 2551271164
 - **Email:** 2551271164@e.tlu.edu.vn
-- **GitHub:** [hmmsmh](https://github.com/hmmsmh)
+- **GitHub:** <https://github.com/hmmsmh/cse122-2551271164>
 - **Demo:** <https://hmmsmh.github.io/cse122-2551271164/>
 
 ## Cài đặt & Chạy thử
@@ -22,7 +22,7 @@ Không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột p
 
 ## Cách sử dụng
 
-Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. Ví dụ Bài 12: nhập Ngày, Tháng, Năm rồi bấm **In lịch**, tờ lịch đổi ngay mà không tải lại trang.
+Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. Từ `ex12`, mỗi thư mục có `README.md` riêng: kỹ thuật, cách dùng, đoạn mã và ảnh chụp. Ví dụ Bài 12: nhập Ngày, Tháng, Năm rồi bấm **In lịch**.
 
 ```js
 // ex12/js/script.js
@@ -33,20 +33,22 @@ const date = new Date(year, month - 1, day);
 
 ```text
 cse122-2551271164/
-├── exNN/          # index.html, css/style.css, js/script.js, images/
+├── exNN/          # index.html, css/, js/, images/, README.md
 ├── docs/          # ảnh chụp exNN-preview.jpg
 ├── package.json   # npm start
+├── .gitignore
 └── README.md
 ```
 
 ## Ảnh chụp giao diện
 
-| | | | | | |
-|-|-|-|-|-|-|
-| ![ex01](docs/ex01-preview.jpg) | ![ex02](docs/ex02-preview.jpg) | ![ex03](docs/ex03-preview.jpg) | ![ex04](docs/ex04-preview.jpg) | ![ex05](docs/ex05-preview.jpg) | ![ex06](docs/ex06-preview.jpg) |
-| ![ex07](docs/ex07-preview.jpg) | ![ex08](docs/ex08-preview.jpg) | ![ex09](docs/ex09-preview.jpg) | ![ex10](docs/ex10-preview.jpg) | ![ex11](docs/ex11-preview.jpg) | ![ex12](docs/ex12-preview.jpg) |
-| ![ex13](docs/ex13-preview.jpg) | ![ex14](docs/ex14-preview.jpg) | ![ex15](docs/ex15-preview.jpg) | ![ex16](docs/ex16-preview.jpg) | ![ex17](docs/ex17-preview.jpg) | ![ex18](docs/ex18-preview.jpg) |
-| ![ex19](docs/ex19-preview.jpg) | ![ex20](docs/ex20-preview.jpg) | ![ex21](docs/ex21-preview.jpg) | ![ex22](docs/ex22-preview.jpg) | ![ex23](docs/ex23-preview.jpg) | ![ex24](docs/ex24-preview.jpg) |
+| | | | | |
+|-|-|-|-|-|
+| ![ex12](docs/ex12-preview.jpg) | ![ex13](docs/ex13-preview.jpg) | ![ex14](docs/ex14-preview.jpg) | ![ex15](docs/ex15-preview.jpg) | ![ex16](docs/ex16-preview.jpg) |
+| ![ex17](docs/ex17-preview.jpg) | ![ex18](docs/ex18-preview.jpg) | ![ex19](docs/ex19-preview.jpg) | ![ex20](docs/ex20-preview.jpg) | ![ex21](docs/ex21-preview.jpg) |
+| ![ex22](docs/ex22-preview.jpg) | ![ex23](docs/ex23-preview.jpg) | ![ex24](docs/ex24-preview.jpg) |  |  |
+
+Ảnh Bài 01–11 nằm trong `docs/`.
 
 ## Danh sách bài tập
 
@@ -69,10 +71,10 @@ cse122-2551271164/
 | 15 | [Máy tính](https://hmmsmh.github.io/cse122-2551271164/ex15/) | Bấm nút hoặc gõ phím |
 | 16 | [To-do List](https://hmmsmh.github.io/cse122-2551271164/ex16/) | Thêm, đánh dấu, xoá việc |
 | 17 | [Kiểm tra biểu mẫu](https://hmmsmh.github.io/cse122-2551271164/ex17/) | Gõ để xem báo lỗi |
-| 18 | [Bông điên điển](https://hmmsmh.github.io/cse122-2551271164/ex18/) | Grid `2fr 1fr` |
-| 19 | [Mũi Né](https://hmmsmh.github.io/cse122-2551271164/ex19/) | `text-shadow` |
+| 18 | [Bông điên điển](https://hmmsmh.github.io/cse122-2551271164/ex18/) | Bấm tiêu đề hộp để thu gọn |
+| 19 | [Mũi Né](https://hmmsmh.github.io/cse122-2551271164/ex19/) | Bấm ảnh để phóng to |
 | 20 | [Hiệu ứng ảnh](https://hmmsmh.github.io/cse122-2551271164/ex20/) | Bấm 13 nút `filter` |
-| 21 | [Grid Areas](https://hmmsmh.github.io/cse122-2551271164/ex21/) | `grid-template-areas` |
+| 21 | [Grid Areas](https://hmmsmh.github.io/cse122-2551271164/ex21/) | Phím mũi tên trong menu |
 | 22 | [Sáng / Tối](https://hmmsmh.github.io/cse122-2551271164/ex22/) | Bấm công tắc |
 | 23 | [Hover Zoom](https://hmmsmh.github.io/cse122-2551271164/ex23/) | Rê chuột lên ảnh |
-| 24 | [Bảng giá](https://hmmsmh.github.io/cse122-2551271164/ex24/) | Grid 3 gói |
+| 24 | [Bảng giá](https://hmmsmh.github.io/cse122-2551271164/ex24/) | Bấm nút để chọn gói |
