@@ -59,6 +59,7 @@ body {
     border-radius: 16px;
     cursor: pointer;
     transition: background-color 0.3s ease;
+    touch-action: manipulation;
 }
 
 /* Chấm tròn trắng: nằm bên trái ở chế độ Sáng */
@@ -153,9 +154,4 @@ code {
 ::selection {
     background-color: #2563eb;
     color: #ffffff;
-}
-
-/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
-.cong-gat {
-    touch-action: manipulation;
 }
