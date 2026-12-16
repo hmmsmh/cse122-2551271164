@@ -52,54 +52,54 @@ body {
 /* 13 hiệu ứng: mỗi hiệu ứng là một lớp gắn vào thẻ <img> */
 
 /* Nhóm filter */
-.frame img.gray {
+.frame .gray {
     filter: grayscale(1);
 }
 
-.frame img.xray {
+.frame .xray {
     filter: grayscale(1) invert(1);
 }
 
-.frame img.invert {
+.frame .invert {
     filter: invert(1);
 }
 
-.frame img.glow {
+.frame .glow {
     filter: drop-shadow(0 0 12px #ffd54f);
 }
 
-.frame img.shadow {
+.frame .shadow {
     filter: drop-shadow(5px 5px 3px #9e9e9e);
 }
 
-.frame img.bold-shadow {
+.frame .bold-shadow {
     filter: drop-shadow(9px 9px 0 #bdbdbd);
 }
 
-.frame img.drop-shadow {
+.frame .drop-shadow {
     filter: drop-shadow(10px 10px 8px #0d6efd);
 }
 
-.frame img.blur {
+.frame .blur {
     filter: blur(3px);
 }
 
-.frame img.wave {
+.frame .wave {
     filter: url("#wave");
 }
 
 /* Mask và Alpha: đề gợi ý chung một công thức opacity(.4) - ảnh chỉ còn đậm 40%, lộ nền tối phía sau */
-.frame img.mask,
-.frame img.alpha {
+.frame .mask,
+.frame .alpha {
     filter: opacity(0.4);
 }
 
 /* Nhóm transform */
-.frame img.flip-h {
+.frame .flip-h {
     transform: scaleX(-1);
 }
 
-.frame img.flip-v {
+.frame .flip-v {
     transform: scaleY(-1);
 }
 
