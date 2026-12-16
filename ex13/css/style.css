@@ -94,3 +94,11 @@ body {
         animation: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    .dong-ho,
+    .chao {
+        outline: 2px solid CanvasText;
+    }
+}
