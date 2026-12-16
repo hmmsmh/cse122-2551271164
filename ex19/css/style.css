@@ -18,7 +18,7 @@ body {
     touch-action: manipulation;
 }
 
-/* ===== Bố cục 2 cột: ảnh trái 300px, chữ phải chiếm phần còn lại ===== */
+/* Bố cục 2 cột: ảnh trái 300px, chữ phải chiếm phần còn lại */
 .layout {
     display: grid;
     grid-template-columns: 300px 1fr;
@@ -37,7 +37,7 @@ body {
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
 }
 
-/* ===== Tiêu đề: màu vàng đồng #C9A227, cỡ 28px, bóng đổ kép tạo cảm giác nổi khối ===== */
+/* Tiêu đề: màu vàng đồng #C9A227, cỡ 28px, bóng đổ kép tạo cảm giác nổi khối */
 h1 {
     margin: 0 0 14px;
     font-size: 28px;
@@ -47,7 +47,7 @@ h1 {
     text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px rgba(0, 0, 0, 0.3);
 }
 
-/* ===== Khung nội dung: viền 2px dashed #E07B00, bo góc 8px ===== */
+/* Khung nội dung: viền 2px dashed #E07B00, bo góc 8px */
 .content-box {
     padding: 18px 20px;
     border: 2px dashed var(--color-orange);
@@ -79,7 +79,7 @@ h1 {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
