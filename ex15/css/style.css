@@ -126,3 +126,11 @@ main {
 .nut-bang {
     background-color: var(--color-equals);
 }
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-page: #0b1120;
+    }
+}
