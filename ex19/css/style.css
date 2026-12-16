@@ -43,6 +43,28 @@ figure {
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
 }
 
+/* Nút bọc ảnh: bỏ kiểu mặc định của nút, con trỏ báo ảnh phóng to được */
+.zoom {
+    all: unset;
+    display: block;
+    cursor: zoom-in;
+}
+
+/* Trạng thái xem ảnh lớn: ảnh chiếm cả hàng và hiện ở kích thước gốc */
+.enlarged {
+    grid-column: 1 / -1;
+}
+
+.enlarged .zoom {
+    cursor: zoom-out;
+}
+
+.layout .enlarged img {
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
 /* Tiêu đề: màu vàng đồng #C9A227, cỡ 28px, bóng đổ kép tạo cảm giác nổi khối */
 h1 {
     margin: 0 0 14px;

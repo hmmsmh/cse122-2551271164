@@ -19,7 +19,10 @@
 
         <!-- Cột trái: ảnh đồi cát -->
         <figure>
-            <img src="images/muine.jpg" alt="Đồi cát Mũi Né" width="500" height="325" decoding="async">
+            <!-- Nút bọc ảnh: JavaScript bấm vào sẽ phóng to hoặc thu nhỏ ảnh -->
+            <button type="button" class="zoom" aria-pressed="false" aria-label="Phóng to ảnh đồi cát Mũi Né">
+                <img src="images/muine.jpg" alt="Đồi cát Mũi Né" width="500" height="325" decoding="async">
+            </button>
         </figure>
 
         <!-- Cột phải: tiêu đề và khung nội dung -->
@@ -35,5 +38,7 @@
 
     </main>
 
+    <!-- JavaScript nạp ở cuối trang, khi các thẻ phía trên đã có sẵn -->
+    <script src="js/script.js" defer></script>
 </body>
 </html>
