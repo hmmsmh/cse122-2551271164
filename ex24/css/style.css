@@ -173,3 +173,9 @@ h1 {
         --color-button: #334155;
     }
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--color-indigo);
+    outline-offset: 2px;
+}
