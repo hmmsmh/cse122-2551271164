@@ -119,3 +119,14 @@ code {
     outline: 3px solid var(--nhan);
     outline-offset: 2px;
 }
+
+/* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .the,
+    .the h2,
+    .cong-gat,
+    .cong-gat::after {
+        transition: none;
+    }
+}
