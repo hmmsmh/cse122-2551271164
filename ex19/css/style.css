@@ -29,8 +29,14 @@ body {
     padding: 32px 16px;
 }
 
+/* Thẻ figure bọc ảnh: bỏ lề mặc định của trình duyệt */
+figure {
+    margin: 0;
+}
+
 /* Cột trái: ảnh đồi cát bo góc 8px và có bóng đổ */
 .layout img {
+    display: block;
     width: 100%;
     height: auto;
     border-radius: 8px;
