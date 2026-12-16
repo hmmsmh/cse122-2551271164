@@ -140,3 +140,10 @@ main {
     outline: 3px solid var(--color-screen-text);
     outline-offset: 2px;
 }
+
+/* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
+@media (prefers-reduced-motion: reduce) {
+    .nut:active {
+        transform: none;
+    }
+}
