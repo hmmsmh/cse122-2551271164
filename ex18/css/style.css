@@ -93,6 +93,12 @@ aside h2 {
     color: var(--color-green);
 }
 
+/* Nút do JavaScript đặt vào tiêu đề hộp: giữ nguyên dáng chữ của tiêu đề */
+aside h2 button {
+    all: unset;
+    cursor: pointer;
+}
+
 /* Danh sách 7 đặc sản chia thành 2 cột */
 aside ul {
     columns: 2;
