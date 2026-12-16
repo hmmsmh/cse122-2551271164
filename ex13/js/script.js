@@ -1,7 +1,7 @@
 /* Bài 13 - Đồng hồ số điện tử thời gian thực (setInterval) */
 'use strict';
 
-// ===== Lấy 6 ảnh chữ số và dòng lời chào =====
+// Lấy 6 ảnh chữ số và dòng lời chào
 const hourTens = document.getElementById('hour-tens');
 const hourUnits = document.getElementById('hour-units');
 const minuteTens = document.getElementById('minute-tens');
@@ -44,7 +44,7 @@ function showGreeting(hour) {
     }
 }
 
-// ===== Cập nhật đồng hồ theo giờ : phút : giây hiện tại =====
+// Cập nhật đồng hồ theo giờ : phút : giây hiện tại
 function capNhat() {
     const now = new Date();
 

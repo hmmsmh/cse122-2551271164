@@ -23,7 +23,7 @@ body {
     margin: 40px 16px;
 }
 
-/* ===== Khung đồng hồ: nền đen #000000, các ảnh xếp thành một hàng ===== */
+/* Khung đồng hồ: nền đen #000000, các ảnh xếp thành một hàng */
 .clock {
     display: flex;
     align-items: center;
@@ -51,7 +51,7 @@ body {
     }
 }
 
-/* ===== Lời chào: chữ đỏ #c62828 trên nền trắng #FFFFFF ===== */
+/* Lời chào: chữ đỏ #c62828 trên nền trắng #FFFFFF */
 .greeting {
     margin: 20px 14px 0;
     padding: 8px 12px;
@@ -68,7 +68,7 @@ body {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
