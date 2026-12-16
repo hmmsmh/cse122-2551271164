@@ -31,22 +31,28 @@ function showGreeting() {
     }
 }
 
+// ===== Ngày có thật hay không =====
+// Ngày không có thật (ví dụ 31/2) thì Date tự nhảy sang tháng sau nên ba giá trị không còn khớp
+function isValidDate(day, month, year) {
+    const date = new Date(year, month - 1, day);
+    return date.getFullYear() === year && date.getMonth() === month - 1 && date.getDate() === day;
+}
+
 // ===== In tờ lịch theo 3 số đang có trong biểu mẫu =====
 function printCalendar() {
     const day = Number(dayInput.value);
     const month = Number(monthInput.value);
     const year = Number(yearInput.value);
 
-    // Tháng trong Date đếm từ 0 (tháng 1 là 0) nên phải trừ 1
-    const date = new Date(year, month - 1, day);
-
-    // Ngày không có thật (ví dụ 31/2) thì Date tự nhảy sang tháng sau:
-    // khi đó báo lỗi ngay tại ô Ngày và giữ nguyên tờ lịch cũ
-    if (date.getMonth() !== month - 1) {
+    // Ngày không có thật: báo lỗi ngay tại ô Ngày và giữ nguyên tờ lịch cũ
+    if (!isValidDate(day, month, year)) {
         dayInput.setCustomValidity(`Tháng ${month} năm ${year} không có ngày ${day}.`);
         dayInput.reportValidity();
         return;
     }
+
+    // Tháng trong Date đếm từ 0 (tháng 1 là 0) nên phải trừ 1
+    const date = new Date(year, month - 1, day);
 
     yearLine.textContent = year;
     monthLine.textContent = `Tháng ${month}`;
