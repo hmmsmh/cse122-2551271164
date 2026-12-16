@@ -7,7 +7,7 @@
     --color-dark-green: #1b5e20;
     --color-line: #e0e6df;
     --color-text: #333333;
-    --color-white: #FFFFFF;
+    --color-surface: #FFFFFF;
     --color-page: #f5f7f4;
 }
 
@@ -21,7 +21,7 @@ body {
 .page {
     max-width: 1000px;
     margin: 0 auto;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
@@ -106,5 +106,17 @@ header h1 {
     .luoi-ky-quan {
         grid-template-columns: 1fr;
         padding: 16px;
+    }
+}
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-dark-green: #a5d6a7;
+        --color-line: #334033;
+        --color-text: #d7ddd7;
+        --color-surface: #1a1f1a;
+        --color-page: #101410;
     }
 }
