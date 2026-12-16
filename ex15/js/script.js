@@ -3,7 +3,7 @@
 
 const expressionLine = document.querySelector('.phep-tinh');
 const resultLine = document.querySelector('.ket-qua');
-const keypad = document.querySelector('.ban-phim');
+const keypad = document.querySelector('.keypad');
 
 // Trạng thái: biểu thức đang nhập (expr), dòng kết quả, vừa bấm "=" hay chưa
 let expr = '';

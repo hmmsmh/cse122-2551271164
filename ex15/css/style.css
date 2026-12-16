@@ -69,14 +69,14 @@ main {
 }
 
 /* ===== Bàn phím: lưới 4 cột bằng nhau ===== */
-.ban-phim {
+.keypad {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 8px;
 }
 
 /* Kiểu chung của mọi nút */
-.nut {
+.key {
     padding: 13px 0;
     border: none;
     border-radius: 8px;
@@ -87,39 +87,39 @@ main {
     touch-action: manipulation;
 }
 
-.nut:hover {
+.key:hover {
     filter: brightness(1.15);
 }
 
-.nut:active {
+.key:active {
     transform: scale(0.96);
 }
 
 /* Nút số 0-9 và dấu chấm: nền xám xanh #25313f */
-.nut-so {
+.key-number {
     background-color: var(--color-number);
     color: var(--color-number-text);
 }
 
 /* Nút số 0 kéo dài 2 cột */
-.nut-0 {
+.key-zero {
     grid-column: span 2;
 }
 
 /* Nút phép tính + − × ÷ % ( ): nền xanh dương #0d6efd */
-.nut-phep-tinh {
+.key-operator {
     background-color: var(--color-operator);
     font-weight: bold;
 }
 
 /* Nút C xóa sạch màn hình: nền đỏ #dc2626 */
-.nut-xoa {
+.key-clear {
     background-color: var(--color-clear);
     font-weight: bold;
 }
 
 /* Nút = tính kết quả: nền xanh lá #16a34a */
-.nut-bang {
+.key-equals {
     background-color: var(--color-equals);
     font-weight: bold;
 }
@@ -140,14 +140,14 @@ main {
 
 /* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
 @media (prefers-reduced-motion: reduce) {
-    .nut:active {
+    .key:active {
         transform: none;
     }
 }
 
 /* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
 @media (prefers-contrast: more) {
-    .nut {
+    .key {
         box-shadow: 0 0 0 1px var(--color-white);
     }
 }
