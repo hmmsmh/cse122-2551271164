@@ -13,7 +13,7 @@ let justEvaluated = false;
 // Phím trên bàn phím máy tính → ký hiệu của nút
 const KEYBOARD_KEYS = { '*': '×', '/': '÷', '-': '−', ',': '.', '(': '()', ')': '()', Enter: '=', Escape: 'C', c: 'C' };
 
-// ===== Tính biểu thức bằng cách tự phân tích, không dùng eval =====
+// Tính biểu thức bằng cách tự phân tích, không dùng eval
 let tokens = [];    // số, phép tính, ngoặc, %
 let pos = 0;        // phần tử đang đọc
 
@@ -65,7 +65,7 @@ function formatResult(value) {
     return Number.isFinite(value) ? String(Number(value.toFixed(10))).replace('-', '−') : 'Lỗi';
 }
 
-// ===== Thêm một phím vào biểu thức =====
+// Thêm một phím vào biểu thức
 function press(key) {
     const afterValue = /[\d.)%]$/.test(expr);
     const times = /[)%]$/.test(expr) ? ' × ' : '';   // gõ số sau ")" hoặc "%": phép nhân
@@ -90,7 +90,7 @@ function press(key) {
     }
 }
 
-// ===== Xử lý một phím, cập nhật màn hình =====
+// Xử lý một phím, cập nhật màn hình
 function handleKey(key) {
     if (key === 'C') {
         expr = '';
