@@ -142,3 +142,18 @@ header h1 {
         --color-text: CanvasText;
     }
 }
+
+/* Bản in: bỏ nền, không cắt đôi thẻ */
+@media print {
+    body {
+        background: none;
+    }
+
+    .page {
+        box-shadow: none;
+    }
+
+    .the {
+        break-inside: avoid;
+    }
+}
