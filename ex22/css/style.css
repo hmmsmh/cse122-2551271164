@@ -141,3 +141,10 @@ code {
         opacity: 1;
     }
 }
+
+/* Bản in: bỏ nút gạt */
+@media print {
+    .cong-gat {
+        display: none;
+    }
+}
