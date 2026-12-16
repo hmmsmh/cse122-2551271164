@@ -1,0 +1,67 @@
+# Bài 22 – Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+
+Nút gạt chuyển cả trang giữa chế độ Sáng và Tối bằng cách bật hoặc tắt một class trên `<body>`. Bài thuộc môn CSE122 – Phát triển ứng dụng Web cơ bản, Trường Đại học Thủy lợi.
+
+Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex22/>
+
+## Kỹ thuật chính
+
+- 5 biến màu khai báo trong `:root` và ghi đè trong `.dark`.
+- Nút gạt 64 × 32px là `<button role="switch">`; chấm tròn trượt bằng `transform: translateX(32px)`.
+- `classList.toggle('dark', isDark)`; trang bắt đầu ở chế độ Tối nếu máy đang dùng giao diện tối (`matchMedia`).
+- `transition` 0.3s cho màu nền, chữ và viền.
+
+## Cấu trúc thư mục
+
+```text
+ex22/
+├── index.html
+├── css/style.css
+├── js/script.js
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/hmmsmh/cse122-2551271164.git
+cd cse122-2551271164
+npm start
+```
+
+Mở `localhost:3000/ex22/` trên trình duyệt, hoặc mở `ex22/index.html` bằng Live Server của VS Code.
+
+## Cách sử dụng
+
+1. Bấm nút gạt để đổi chế độ; dòng ghi chú cuối trang báo chế độ đang bật.
+2. Dùng bàn phím: nhấn Tab tới nút gạt rồi nhấn phím cách.
+
+Đoạn mã tiêu biểu, trích từ `js/script.js`:
+
+```js
+function setTheme(isDark) {
+    document.body.classList.toggle('dark', isDark);
+
+    // Báo trạng thái bật / tắt cho trình đọc màn hình và đổi dòng ghi chú cuối trang
+    toggle.setAttribute('aria-checked', isDark);
+    note.textContent = `Đây là giao diện ở chế độ ${isDark ? 'TỐI' : 'SÁNG'} (đang bật).`;
+}
+```
+
+## Ảnh chụp giao diện
+
+![Giao diện Bài 22](../docs/ex22-preview.jpg)
+
+## Đã kiểm tra
+
+- [x] Màu sắc, kích thước và bố cục theo đúng đặc tả của đề.
+- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Có chế độ tối, tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
+
+## Tác giả
+
+- **Họ và tên:** Vũ Gia Huy
+- **MSSV:** 2551271164
+- **Email:** 2551271164@e.tlu.edu.vn
+- **Repository:** <https://github.com/hmmsmh/cse122-2551271164>
