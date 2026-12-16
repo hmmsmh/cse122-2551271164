@@ -16,7 +16,7 @@
 
     <main>
         <!-- Khung ứng dụng -->
-        <article class="ung-dung">
+        <article class="app">
 
             <!-- Phần đầu: tiêu đề và mô tả phụ -->
             <header>
@@ -25,7 +25,7 @@
             </header>
 
             <!-- Thanh nhập công việc mới: dùng <form> nên bấm nút Thêm hay nhấn Enter đều được -->
-            <form class="thanh-nhap">
+            <form class="add-form">
                 <input type="text" id="new-task" name="task" value="Hoàn thành bài tập Lập trình Web" placeholder="Nhập việc cần làm..." aria-label="Tên việc cần làm" autocomplete="off" required>
                 <button type="submit">Thêm</button>
             </form>
@@ -34,7 +34,7 @@
             <ul id="task-list" aria-label="Danh sách việc"></ul>
 
             <!-- Chân danh sách: dòng thống kê do JavaScript tự cập nhật -->
-            <footer class="chan-trang" aria-live="polite">Còn 2 việc chưa hoàn thành</footer>
+            <footer class="counter" aria-live="polite">Còn 2 việc chưa hoàn thành</footer>
 
         </article>
     </main>

@@ -23,7 +23,7 @@ body {
 }
 
 /* Khung ứng dụng 600px */
-.ung-dung {
+.app {
     box-sizing: border-box;
     width: 600px;
     max-width: calc(100% - 32px);
@@ -53,14 +53,14 @@ header p {
 }
 
 /* Thanh nhập liệu */
-.thanh-nhap {
+.add-form {
     display: flex;
     gap: 10px;
     padding: 18px 24px;
     border-bottom: 1px solid var(--color-line);
 }
 
-.thanh-nhap input {
+.add-form input {
     flex: 1;
     min-width: 0;
     padding: 11px 14px;
@@ -69,12 +69,12 @@ header p {
     font: inherit;
 }
 
-.thanh-nhap input:focus {
+.add-form input:focus {
     border-color: var(--color-purple);
     outline: 2px solid var(--color-line);
 }
 
-.thanh-nhap button {
+.add-form button {
     padding: 0 20px;
     background-color: var(--color-purple);
     border: none;
@@ -84,7 +84,7 @@ header p {
     cursor: pointer;
 }
 
-.thanh-nhap button:hover {
+.add-form button:hover {
     filter: brightness(1.12);
 }
 
@@ -107,7 +107,7 @@ li {
 }
 
 /* Ô đánh dấu */
-.o-kiem {
+.checkbox {
     flex: none;
     box-sizing: border-box;
     width: 22px;
@@ -120,24 +120,24 @@ li {
 }
 
 /* Tên việc */
-.ten-viec {
+.task-name {
     flex: 1;
     overflow-wrap: anywhere;
 }
 
 /* Việc đã hoàn thành */
-li.done .o-kiem {
+li.done .checkbox {
     background-color: var(--color-purple);
     border-color: var(--color-purple);
 }
 
-li.done .ten-viec {
+li.done .task-name {
     text-decoration: line-through;
     color: var(--color-done);
 }
 
 /* Nút Xoá */
-.nut-xoa {
+.delete-button {
     flex: none;
     padding: 5px 12px;
     background-color: var(--color-delete-bg);
@@ -149,12 +149,12 @@ li.done .ten-viec {
     cursor: pointer;
 }
 
-.nut-xoa:hover {
+.delete-button:hover {
     filter: brightness(0.95);
 }
 
 /* Dòng thống kê */
-.chan-trang {
+.counter {
     padding: 24px 24px 18px;
     font-size: 13px;
     color: var(--color-muted);
@@ -163,7 +163,7 @@ li.done .ten-viec {
 /* Điện thoại */
 @media (max-width: 480px) {
     header,
-    .thanh-nhap {
+    .add-form {
         padding-left: 16px;
         padding-right: 16px;
     }
@@ -172,7 +172,7 @@ li.done .ten-viec {
         padding: 8px 16px;
     }
 
-    .chan-trang {
+    .counter {
         padding: 20px 16px 16px;
     }
 }
@@ -222,12 +222,12 @@ li.done .ten-viec {
         background: none;
     }
 
-    .ung-dung {
+    .app {
         box-shadow: none;
     }
 
-    .thanh-nhap,
-    .nut-xoa {
+    .add-form,
+    .delete-button {
         display: none;
     }
 }
