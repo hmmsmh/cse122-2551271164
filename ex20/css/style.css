@@ -182,3 +182,10 @@ body {
         --color-text: #ffffff;
     }
 }
+
+/* Bản in: chỉ in ảnh, bỏ thanh nút */
+@media print {
+    .thanh-nut {
+        display: none;
+    }
+}
