@@ -50,7 +50,27 @@
         </filter>
     </svg>
 
-    <!-- JavaScript nạp ở cuối trang, khi các thẻ phía trên đã có sẵn -->
-    <script src="js/script.js" defer></script>
+    <!-- Đề không khai báo thư mục js/ cho bài này nên mã nằm ngay trong trang; type="module" chạy sau khi trang dựng xong và luôn ở strict mode -->
+    <script type="module">
+        const image = document.querySelector('.khung-anh img');
+        const toolbar = document.querySelector('.thanh-nut');
+
+        // Một trình lắng nghe chung: bấm nút nào thì nút đó sáng lên và ảnh nhận hiệu ứng của nút đó
+        toolbar.addEventListener('click', (event) => {
+            const button = event.target.closest('button');
+            if (!button) {
+                return;
+            }
+
+            const current = toolbar.querySelector('.active');
+            current.classList.remove('active');
+            current.setAttribute('aria-pressed', 'false');
+            button.classList.add('active');
+            button.setAttribute('aria-pressed', 'true');
+
+            // Mỗi hiệu ứng là một lớp CSS (gray, xray, ...) lấy từ thuộc tính data-effect của nút
+            image.className = button.dataset.effect;
+        });
+    </script>
 </body>
 </html>
