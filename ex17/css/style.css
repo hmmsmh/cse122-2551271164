@@ -189,3 +189,15 @@ input.ok {
         display: none;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #c2410c;
+    color: #ffffff;
+}
+
+/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+button,
+input {
+    touch-action: manipulation;
+}
