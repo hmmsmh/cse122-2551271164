@@ -18,13 +18,13 @@ body {
 }
 
 /* Khung chính: rộng vừa bằng khung đồng hồ */
-.khung-bai {
+.page {
     display: inline-block;
     margin: 40px 16px;
 }
 
 /* ===== Khung đồng hồ: nền đen #000000, các ảnh xếp thành một hàng ===== */
-.dong-ho {
+.clock {
     display: flex;
     align-items: center;
     gap: 4px;
@@ -34,14 +34,14 @@ body {
 }
 
 /* Ảnh chữ số và dấu hai chấm: cao 52px, rộng tự co theo tỉ lệ ảnh gốc */
-.dong-ho img {
+.clock img {
     width: auto;
     height: 52px;
     image-rendering: pixelated;
 }
 
 /* Dấu hai chấm nhấp nháy: nửa giây hiện, nửa giây ẩn */
-.hai-cham {
+.colon {
     animation: blink 1s step-end infinite;
 }
 
@@ -52,7 +52,7 @@ body {
 }
 
 /* ===== Lời chào: chữ đỏ #c62828 trên nền trắng #FFFFFF ===== */
-.chao {
+.greeting {
     margin: 20px 14px 0;
     padding: 8px 12px;
     background-color: var(--color-surface);
@@ -63,7 +63,7 @@ body {
 
 /* Màn hình hẹp: thu nhỏ chữ số để đồng hồ không tràn ngang */
 @media (max-width: 420px) {
-    .dong-ho img {
+    .clock img {
         height: 36px;
     }
 }
@@ -78,7 +78,7 @@ body {
     }
 
     /* Khung đồng hồ đen cần một đường viền mảnh để tách khỏi nền tối */
-    .dong-ho {
+    .clock {
         box-shadow: 0 0 0 1px #3a3a3a;
     }
 }
@@ -91,15 +91,15 @@ body {
 
 /* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
 @media (prefers-reduced-motion: reduce) {
-    .hai-cham {
+    .colon {
         animation: none;
     }
 }
 
 /* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
 @media (prefers-contrast: more) {
-    .dong-ho,
-    .chao {
+    .clock,
+    .greeting {
         outline: 2px solid CanvasText;
     }
 }
@@ -110,7 +110,7 @@ body {
         background: none;
     }
 
-    .hai-cham {
+    .colon {
         animation: none;
     }
 }

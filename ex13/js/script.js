@@ -2,14 +2,14 @@
 'use strict';
 
 // ===== Lấy 6 ảnh chữ số và dòng lời chào =====
-const hourTens = document.getElementById('gio-chuc');
-const hourUnits = document.getElementById('gio-don-vi');
-const minuteTens = document.getElementById('phut-chuc');
-const minuteUnits = document.getElementById('phut-don-vi');
-const secondTens = document.getElementById('giay-chuc');
-const secondUnits = document.getElementById('giay-don-vi');
+const hourTens = document.getElementById('hour-tens');
+const hourUnits = document.getElementById('hour-units');
+const minuteTens = document.getElementById('minute-tens');
+const minuteUnits = document.getElementById('minute-units');
+const secondTens = document.getElementById('second-tens');
+const secondUnits = document.getElementById('second-units');
 
-const greeting = document.getElementById('loi-chao');
+const greeting = document.getElementById('greeting');
 
 // Tải sẵn 10 ảnh chữ số để lúc đổi số không bị chớp
 for (let digit = 0; digit <= 9; digit++) {
