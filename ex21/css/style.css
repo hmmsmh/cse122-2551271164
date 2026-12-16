@@ -70,6 +70,7 @@ body {
     font-size: 14px;
     color: var(--color-white);
     text-decoration: none;
+    touch-action: manipulation;
 }
 
 .menu a:hover {
@@ -221,9 +222,4 @@ body {
 ::selection {
     background-color: #C62828;
     color: #ffffff;
-}
-
-/* Chạm nhanh không phóng to trang */
-.menu a {
-    touch-action: manipulation;
 }
