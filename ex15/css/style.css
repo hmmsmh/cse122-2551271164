@@ -2,15 +2,15 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-page: #1e293b;          /* nền trang */
-    --color-body: #111827;          /* vỏ máy tính */
-    --color-screen: #022c22;        /* nền màn hình: xanh rêu tối */
-    --color-screen-text: #4ade80;   /* chữ màn hình: xanh lá sáng */
-    --color-number: #25313f;        /* nút số và dấu chấm */
+    --color-page: #1e293b;
+    --color-body: #111827;
+    --color-screen: #022c22;
+    --color-screen-text: #4ade80;
+    --color-number: #25313f;
     --color-number-text: #e5e7eb;
-    --color-operator: #0d6efd;      /* nút phép tính */
-    --color-clear: #dc2626;         /* nút C */
-    --color-equals: #16a34a;        /* nút = */
+    --color-operator: #0d6efd;
+    --color-clear: #dc2626;
+    --color-equals: #16a34a;
     --color-white: #FFFFFF;
 }
 
@@ -32,7 +32,7 @@ main {
 
 /* ===== Vỏ máy tính: rộng 320px, nền #111827, bo góc 16px, đổ bóng sâu ===== */
 .may-tinh {
-    box-sizing: border-box;         /* 320px đã gồm cả phần đệm */
+    box-sizing: border-box;
     width: 320px;
     max-width: 100%;
     padding: 16px;
@@ -50,12 +50,12 @@ main {
     font-family: Consolas, "Courier New", monospace;
     color: var(--color-screen-text);
     text-align: right;
-    overflow-wrap: anywhere;        /* biểu thức quá dài thì tự xuống dòng, không tràn ra ngoài */
+    overflow-wrap: anywhere;
 }
 
 /* Dòng trên: biểu thức đang nhập, chữ nhỏ và mờ hơn */
 .phep-tinh {
-    min-height: 18px;               /* chưa nhập gì vẫn giữ chỗ để màn hình không giật */
+    min-height: 18px;
     font-size: 13px;
     line-height: 18px;
     opacity: 0.75;
@@ -87,11 +87,11 @@ main {
 }
 
 .nut:hover {
-    filter: brightness(1.15);       /* rê chuột: nút sáng lên một chút */
+    filter: brightness(1.15);
 }
 
 .nut:active {
-    transform: scale(0.96);         /* bấm xuống: nút lún nhẹ */
+    transform: scale(0.96);
 }
 
 /* Nút số 0-9 và dấu chấm: nền xám xanh #25313f */
