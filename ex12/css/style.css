@@ -165,3 +165,9 @@ body {
         background-image: linear-gradient(rgba(2, 6, 23, 0.82), rgba(2, 6, 23, 0.82)), url("../images/Nen.gif");
     }
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--color-blue);
+    outline-offset: 2px;
+}
