@@ -1,6 +1,6 @@
-/* Bài 16 - Ứng dụng Quản lý danh sách việc cần làm (To-do List) */
+/* Bài 16 - Danh sách việc cần làm (To-do List) */
 
-/* Bảng màu dùng chung cho cả trang */
+/* Bảng màu */
 :root {
     --color-purple: #6d28d9;
     --color-purple-light: #a78bfa;
@@ -22,7 +22,7 @@ body {
     font-size: 14px;
 }
 
-/* ===== Khung ứng dụng: rộng 600px, nền #FFFFFF, bo góc 12px ===== */
+/* Khung ứng dụng 600px */
 .ung-dung {
     box-sizing: border-box;
     width: 600px;
@@ -34,7 +34,7 @@ body {
     box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
 }
 
-/* ===== Thanh tiêu đề: nền #6d28d9, chữ #FFFFFF ===== */
+/* Thanh tiêu đề */
 header {
     padding: 18px 24px;
     background-color: var(--color-purple);
@@ -52,7 +52,7 @@ header p {
     opacity: 0.9;
 }
 
-/* ===== Thanh nhập liệu: ô nhập chiếm hết chỗ trống, nút Thêm nằm bên phải ===== */
+/* Thanh nhập liệu */
 .thanh-nhap {
     display: flex;
     gap: 10px;
@@ -88,14 +88,14 @@ header p {
     filter: brightness(1.12);
 }
 
-/* ===== Danh sách công việc ===== */
+/* Danh sách công việc */
 #task-list {
     margin: 0;
     padding: 8px 24px;
     list-style: none;
 }
 
-/* Mỗi mục công việc: ô đánh dấu - tên việc - nút Xoá, viền dưới 1px dashed #ede9fe */
+/* Một mục: ô đánh dấu - tên việc - nút Xoá */
 li {
     display: flex;
     align-items: center;
@@ -105,7 +105,7 @@ li {
     cursor: pointer;
 }
 
-/* Ô đánh dấu vuông bo góc */
+/* Ô đánh dấu */
 .o-kiem {
     flex: none;
     box-sizing: border-box;
@@ -118,13 +118,13 @@ li {
     cursor: pointer;
 }
 
-/* Tên việc chiếm phần giữa, đẩy nút Xoá sang phải */
+/* Tên việc */
 .ten-viec {
     flex: 1;
     overflow-wrap: anywhere;
 }
 
-/* Việc đã hoàn thành: ô vuông tô tím #6d28d9, chữ gạch ngang và chuyển xám #9ca3af */
+/* Việc đã hoàn thành */
 li.done .o-kiem {
     background-color: var(--color-purple);
     border-color: var(--color-purple);
@@ -135,7 +135,7 @@ li.done .ten-viec {
     color: var(--color-done);
 }
 
-/* Nút Xoá: nền #fde2e2, chữ #b91c1c */
+/* Nút Xoá */
 .nut-xoa {
     flex: none;
     padding: 5px 12px;
@@ -152,14 +152,14 @@ li.done .ten-viec {
     filter: brightness(0.95);
 }
 
-/* ===== Chân danh sách: dòng thống kê ===== */
+/* Dòng thống kê */
 .chan-trang {
     padding: 24px 24px 18px;
     font-size: 13px;
     color: var(--color-muted);
 }
 
-/* Điện thoại: thu hẹp phần đệm hai bên */
+/* Điện thoại */
 @media (max-width: 480px) {
     header,
     .thanh-nhap {
@@ -176,7 +176,7 @@ li.done .ten-viec {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối theo cài đặt của máy */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
