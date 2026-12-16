@@ -2,15 +2,15 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-page: #fff7ed;          /* nền trang: kem cam */
-    --color-card: #FFFFFF;          /* nền khung biểu mẫu */
-    --color-card-line: #fed7aa;     /* viền khung biểu mẫu */
-    --color-orange: #c2410c;        /* tiêu đề, nền nút Đăng ký */
-    --color-error: #dc2626;         /* viền ô lỗi, chữ báo lỗi */
-    --color-error-bg: #fef2f2;      /* nền ô lỗi */
-    --color-ok: #16a34a;            /* viền ô đúng, chữ báo hợp lệ */
-    --color-ok-bg: #ffffff;         /* nền ô đúng */
-    --color-input-line: #d1d5db;    /* viền ô chưa kiểm tra */
+    --color-page: #fff7ed;
+    --color-card: #FFFFFF;
+    --color-card-line: #fed7aa;
+    --color-orange: #c2410c;
+    --color-error: #dc2626;
+    --color-error-bg: #fef2f2;
+    --color-ok: #16a34a;
+    --color-ok-bg: #ffffff;
+    --color-input-line: #d1d5db;
     --color-label: #374151;
     --color-muted: #6b7280;
 }
@@ -25,7 +25,7 @@ body {
 .the-dk {
     box-sizing: border-box;
     width: 560px;
-    max-width: calc(100% - 32px);   /* màn hình hẹp: khung co lại, chừa lề hai bên */
+    max-width: calc(100% - 32px);
     margin: 24px auto;
     padding: 24px 26px;
     background-color: var(--color-card);
@@ -60,7 +60,7 @@ body {
 }
 
 .field input {
-    box-sizing: border-box;         /* rộng 100% đã gồm cả viền và phần đệm nên không tràn khỏi khung */
+    box-sizing: border-box;
     width: 100%;
     padding: 9px 11px;
     border: 2px solid var(--color-input-line);
@@ -95,11 +95,11 @@ input.ok {
 }
 
 .tb.loi {
-    color: var(--color-error);      /* ✗ lý do lỗi */
+    color: var(--color-error);
 }
 
 .tb.ok {
-    color: var(--color-ok);         /* ✓ Hợp lệ */
+    color: var(--color-ok);
 }
 
 /* ===== Nút Đăng ký: nền #c2410c, chữ #FFFFFF, rộng 100%, bo góc 8px ===== */
