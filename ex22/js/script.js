@@ -2,7 +2,7 @@
 'use strict';
 
 const toggle = document.querySelector('.cong-gat');
-const note = document.querySelector('.ghi-chu');
+const note = document.querySelector('.note');
 
 // Đặt chế độ: thêm class "toi" cho <body> khi isDark là true, bỏ đi khi là false
 function setTheme(isDark) {

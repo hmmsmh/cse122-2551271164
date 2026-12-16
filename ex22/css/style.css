@@ -27,7 +27,7 @@ body {
 }
 
 /* Khung trang: rộng tối đa 900px, nằm giữa màn hình */
-.khung-bai {
+.page {
     max-width: 900px;
     margin: 0 auto;
     padding: 28px 16px;
@@ -81,7 +81,7 @@ body.toi .cong-gat::after {
 }
 
 /* ===== Thẻ thông tin: nền var(--the), viền var(--vien), bo góc 10px ===== */
-.the {
+.card {
     margin-bottom: 16px;
     padding: 18px;
     background-color: var(--the);
@@ -90,14 +90,14 @@ body.toi .cong-gat::after {
     transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
-.the h2 {
+.card h2 {
     margin: 0 0 8px;
     font-size: 16px;
     color: var(--nhan);
     transition: color 0.3s ease;
 }
 
-.the p {
+.card p {
     margin: 0;
     font-size: 15px;
     line-height: 1.5;
@@ -109,7 +109,7 @@ code {
 }
 
 /* Dòng ghi chú cuối trang: cùng màu chữ nhưng nhạt hơn */
-.ghi-chu {
+.note {
     margin: 14px 0 0;
     font-size: 13px;
     opacity: 0.7;
@@ -124,8 +124,8 @@ code {
 /* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
 @media (prefers-reduced-motion: reduce) {
     body,
-    .the,
-    .the h2,
+    .card,
+    .card h2,
     .cong-gat,
     .cong-gat::after {
         transition: none;
@@ -134,11 +134,11 @@ code {
 
 /* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
 @media (prefers-contrast: more) {
-    .the {
+    .card {
         border-width: 2px;
     }
 
-    .ghi-chu {
+    .note {
         opacity: 1;
     }
 }
