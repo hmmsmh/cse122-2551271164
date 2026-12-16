@@ -142,6 +142,16 @@ body {
     position: absolute;
 }
 
+/* Tiêu đề trang chỉ dành cho trình đọc màn hình, không hiện trên giao diện */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 /* Điện thoại: nút nhỏ lại để mỗi hàng chứa được nhiều nút hơn */
 @media (max-width: 480px) {
     .toolbar {
