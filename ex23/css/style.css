@@ -37,14 +37,14 @@ h1 {
     color: var(--color-muted);
 }
 
-/* ===== Lưới ảnh 3 cột, cách nhau 16px ===== */
+/* Lưới ảnh 3 cột, cách nhau 16px */
 .gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
 }
 
-/* ===== Mỗi ô ảnh: bo góc 12px, đổ bóng mềm ===== */
+/* Mỗi ô ảnh: bo góc 12px, đổ bóng mềm */
 .o-anh {
     position: relative;
     margin: 0;
@@ -68,7 +68,7 @@ h1 {
     transform: scale(1.12);
 }
 
-/* ===== Lớp phủ tên địa danh: bám đáy ô ảnh, nền chuyển sắc từ trong suốt sang đen mờ ===== */
+/* Lớp phủ tên địa danh: bám đáy ô ảnh, nền chuyển sắc từ trong suốt sang đen mờ */
 .lop-phu {
     position: absolute;
     left: 0;
@@ -98,7 +98,7 @@ h1 {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
