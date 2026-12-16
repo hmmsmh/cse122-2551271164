@@ -204,3 +204,15 @@ body {
         border-bottom-color: #ffffff;
     }
 }
+
+/* Bản in: chỉ in banner và nội dung chính */
+@media print {
+    .bo-cuc {
+        display: block;
+    }
+
+    .menu,
+    .qc {
+        display: none;
+    }
+}
