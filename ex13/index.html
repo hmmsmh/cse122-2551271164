@@ -17,7 +17,7 @@
     <main class="khung-bai">
 
         <!-- Khung đồng hồ nền đen: hh:mm:ss gồm 6 ảnh chữ số và 2 ảnh dấu hai chấm -->
-        <div class="dong-ho" id="dong-ho">
+        <div class="dong-ho" id="dong-ho" role="timer" aria-label="Giờ hiện tại">
             <img id="gio-chuc" src="images/00.gif" alt="0" width="16" height="21" decoding="async">
             <img id="gio-don-vi" src="images/00.gif" alt="0" width="16" height="21" decoding="async">
             <img class="hai-cham" src="images/haicham.gif" alt=":" width="16" height="21" decoding="async">
@@ -29,7 +29,7 @@
         </div>
 
         <!-- Lời chào theo buổi: JavaScript tự đổi theo giờ của máy tính -->
-        <p class="chao" id="loi-chao">Chào buổi sáng</p>
+        <p class="chao" id="loi-chao" aria-live="polite">Chào buổi sáng</p>
 
     </main>
 
