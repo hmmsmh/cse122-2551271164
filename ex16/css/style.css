@@ -204,3 +204,13 @@ li.done .ten-viec {
         animation: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    :root {
+        --color-line: CanvasText;
+        --color-input-line: CanvasText;
+        --color-done: CanvasText;
+        --color-muted: CanvasText;
+    }
+}
