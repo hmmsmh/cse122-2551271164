@@ -1,0 +1,15 @@
+{
+  "name": "cse122-2551271164",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành CSE122 - Phát triển ứng dụng Web cơ bản (Trường Đại học Thủy lợi)",
+  "private": true,
+  "author": "Vũ Gia Huy <2551271164@e.tlu.edu.vn>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hmmsmh/cse122-2551271164.git"
+  },
+  "scripts": {
+    "start": "npx serve .",
+    "serve": "npx serve ."
+  }
+}
