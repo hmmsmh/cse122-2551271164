@@ -2,10 +2,10 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-gold: #C9A227;          /* tiêu đề: vàng đồng */
-    --color-orange: #E07B00;        /* viền nét đứt của khung nội dung */
-    --color-red: #C62828;           /* từ khóa địa danh */
-    --color-white: #FFFFFF;         /* nền trang */
+    --color-gold: #C9A227;
+    --color-orange: #E07B00;
+    --color-red: #C62828;
+    --color-white: #FFFFFF;
 }
 
 body {
@@ -22,7 +22,7 @@ body {
     display: grid;
     grid-template-columns: 300px 1fr;
     gap: 20px;
-    align-items: start;             /* ảnh và cột chữ cùng bám mép trên */
+    align-items: start;
     max-width: 860px;
     margin: 0 auto;
     padding: 32px 16px;
@@ -55,7 +55,7 @@ h1 {
 
 .khung-noi-dung p {
     margin: 0 0 12px;
-    text-align: justify;            /* chữ căn đều hai bên */
+    text-align: justify;
 }
 
 .khung-noi-dung p:last-child {
