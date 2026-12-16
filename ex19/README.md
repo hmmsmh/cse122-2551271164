@@ -1,0 +1,69 @@
+# Bài 19 – Trang địa danh “Mũi Né – Huyền bí và quyến rũ”
+
+Trang giới thiệu 2 cột: ảnh đồi cát bên trái, tiêu đề đổ bóng và khung nội dung viền nét đứt bên phải. Bài thuộc môn CSE122 – Phát triển ứng dụng Web cơ bản, Trường Đại học Thủy lợi.
+
+Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex19/>
+
+## Kỹ thuật chính
+
+- Bố cục `grid-template-columns: 300px 1fr`.
+- Tiêu đề `#C9A227` cỡ 28px với `text-shadow` hai lớp.
+- Khung nội dung `2px dashed #E07B00`; từ khoá địa danh đặt trong `<strong>` màu `#C62828`.
+- JavaScript: bấm vào ảnh để xem ở kích thước gốc, bấm lần nữa để thu về.
+
+## Cấu trúc thư mục
+
+```text
+ex19/
+├── index.html
+├── css/style.css
+├── js/script.js
+├── images/muine.jpg
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/hmmsmh/cse122-2551271164.git
+cd cse122-2551271164
+npm start
+```
+
+Mở `localhost:3000/ex19/` trên trình duyệt, hoặc mở `ex19/index.html` bằng Live Server của VS Code.
+
+## Cách sử dụng
+
+1. Mở trang để xem bố cục 2 cột.
+2. Bấm vào ảnh, hoặc nhấn Tab tới ảnh rồi nhấn Enter, để phóng to và thu nhỏ.
+
+Đoạn mã tiêu biểu, trích từ `css/style.css`:
+
+```css
+h1 {
+    margin: 0 0 14px;
+    font-size: 28px;
+    line-height: 1.2;
+    color: var(--color-gold);
+    /* lớp 1: viền sáng sát chữ; lớp 2: bóng mờ lệch xuống dưới bên phải */
+    text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px rgba(0, 0, 0, 0.3);
+}
+```
+
+## Ảnh chụp giao diện
+
+![Giao diện Bài 19](../docs/ex19-preview.jpg)
+
+## Đã kiểm tra
+
+- [x] Màu sắc, kích thước và bố cục theo đúng đặc tả của đề.
+- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Có chế độ tối, tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
+
+## Tác giả
+
+- **Họ và tên:** Vũ Gia Huy
+- **MSSV:** 2551271164
+- **Email:** 2551271164@e.tlu.edu.vn
+- **Repository:** <https://github.com/hmmsmh/cse122-2551271164>
