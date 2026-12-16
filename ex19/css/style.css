@@ -111,3 +111,14 @@ h1 {
         border-width: 3px;
     }
 }
+
+/* Bản in: bỏ bóng, không cắt đôi khung nội dung */
+@media print {
+    .bo-cuc img {
+        box-shadow: none;
+    }
+
+    .khung-noi-dung {
+        break-inside: avoid;
+    }
+}
