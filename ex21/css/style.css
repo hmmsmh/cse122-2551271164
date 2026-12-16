@@ -1,6 +1,6 @@
-/* Bài 21 - Bố cục cổng thông tin 4 vùng với CSS Grid Areas */
+/* Bài 21 - Bố cục 4 vùng với CSS Grid Areas */
 
-/* Bảng màu dùng chung cho cả trang */
+/* Bảng màu */
 :root {
     --color-red: #C62828;
     --color-dark-red: #8E0000;
@@ -15,7 +15,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* ===== Bản đồ vùng: hàng trên là banner chạy suốt 3 cột, hàng dưới là menu - main - qc ===== */
+/* Bản đồ vùng: banner trên, menu - main - qc dưới */
 .bo-cuc {
     display: grid;
     grid-template-columns: 200px 1fr 160px;
@@ -26,7 +26,7 @@ body {
     min-height: 100vh;
 }
 
-/* ===== Vùng 1 - Banner: nền đỏ #C62828 kết hợp ảnh nền Nen_banner.jpg ===== */
+/* Vùng 1 - Banner: nền đỏ kết hợp ảnh nền */
 .banner {
     grid-area: banner;
     display: flex;
@@ -34,8 +34,7 @@ body {
     gap: 16px;
     padding: 16px 20px;
     background-color: var(--color-red);
-    /* Lớp trên: dải màu đỏ mờ dần sang phải, che mép trái của ảnh để không lộ đường nối.
-       Lớp dưới: ảnh Nen_banner.jpg đặt sát mép phải, cao bằng banner */
+    /* Dải đỏ mờ dần che mép trái của ảnh nền */
     background-image:
         linear-gradient(to left, rgba(198, 40, 40, 0) 520px, var(--color-red) 760px),
         url("../images/Nen_banner.jpg");
@@ -57,7 +56,7 @@ body {
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
 }
 
-/* ===== Vùng 2 - Menu dọc rộng 200px: nền chuyển sắc đỏ #C62828 → #8E0000 ===== */
+/* Vùng 2 - Menu dọc 200px */
 .menu {
     grid-area: menu;
     padding-top: 10px;
@@ -77,7 +76,7 @@ body {
     background-color: rgba(255, 255, 255, 0.15);
 }
 
-/* ===== Vùng 3 - Nội dung chính: nền #FFFFFF ===== */
+/* Vùng 3 - Nội dung chính */
 .main {
     grid-area: main;
     padding: 22px 24px;
@@ -90,7 +89,7 @@ body {
     color: var(--color-red);
 }
 
-/* Hộp vàng #FFE082 chứa menu con: các mục xếp trên một hàng, vẫn giữ dấu chấm đầu dòng */
+/* Hộp vàng chứa menu con */
 .menu-con {
     display: flex;
     flex-wrap: wrap;
@@ -102,7 +101,7 @@ body {
     border-radius: 6px;
 }
 
-/* Phần nội dung: nền trắng, viền #e0e0e0 */
+/* Phần nội dung */
 .noi-dung {
     margin-top: 20px;
     padding: 14px 16px;
@@ -115,7 +114,7 @@ body {
     text-align: center;
 }
 
-/* ===== Vùng 4 - Cột quảng cáo rộng 160px: 2 ảnh xếp dọc ===== */
+/* Vùng 4 - Cột quảng cáo 160px */
 .qc {
     grid-area: qc;
     display: flex;
@@ -133,14 +132,14 @@ body {
     border-radius: 6px;
 }
 
-/* Màn hình vừa: chữ trong ảnh nền sẽ đè lên tiêu đề, nên banner chỉ giữ màu đỏ */
+/* Màn hình vừa: bỏ ảnh nền để chữ trong ảnh không đè tiêu đề */
 @media (max-width: 1100px) {
     .banner {
         background-image: none;
     }
 }
 
-/* ===== Thiết bị di động: gộp 4 vùng về 1 cột, xếp lần lượt từ trên xuống ===== */
+/* Di động: gộp về 1 cột */
 @media (max-width: 768px) {
     .bo-cuc {
         grid-template-columns: 1fr;
@@ -160,7 +159,7 @@ body {
         padding-top: 0;
     }
 
-    /* 2 ảnh quảng cáo nằm cạnh nhau cho đỡ tốn chiều cao */
+    /* 2 ảnh quảng cáo nằm cạnh nhau */
     .qc {
         flex-direction: row;
         justify-content: center;
@@ -168,7 +167,7 @@ body {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối theo cài đặt của máy */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
