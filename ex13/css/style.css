@@ -61,6 +61,16 @@ body {
     color: var(--color-red);
 }
 
+/* Tiêu đề trang chỉ dành cho trình đọc màn hình, không hiện trên giao diện */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 /* Màn hình hẹp: thu nhỏ chữ số để đồng hồ không tràn ngang */
 @media (max-width: 420px) {
     .clock img {
