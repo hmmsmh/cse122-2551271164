@@ -1,7 +1,7 @@
 /* Bài 17 - Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) */
 'use strict';
 
-const form = document.querySelector('.the-dk');
+const form = document.querySelector('.signup');
 const nameInput = document.getElementById('full-name');
 const emailInput = document.getElementById('email');
 const passwordInput = document.getElementById('password');
@@ -82,13 +82,13 @@ function validateField(field) {
     const isValid = error === '';
     const message = document.getElementById(field.input.getAttribute('aria-describedby'));
 
-    // Ô nhập: viền xanh (.ok) khi đúng, viền đỏ nền hồng (.loi) khi sai
-    field.input.classList.toggle('ok', isValid);
-    field.input.classList.toggle('loi', !isValid);
+    // Ô nhập: viền xanh (.valid) khi đúng, viền đỏ nền hồng (.invalid) khi sai
+    field.input.classList.toggle('valid', isValid);
+    field.input.classList.toggle('invalid', !isValid);
     field.input.setAttribute('aria-invalid', !isValid);
 
-    // Dòng thông báo: <div class="tb ok"> hoặc <div class="tb loi">
-    message.className = isValid ? 'tb ok' : 'tb loi';
+    // Dòng thông báo: <div class="message valid"> hoặc <div class="message invalid">
+    message.className = isValid ? 'message valid' : 'message invalid';
     message.textContent = isValid ? '✓ Hợp lệ' : `✗ ${error}`;
 
     return isValid;
