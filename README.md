@@ -2,6 +2,8 @@
 
 24 trang web tĩnh viết bằng HTML5, CSS3 và JavaScript thuần, mỗi bài một thư mục `exNN` (môn CSE122, Trường Đại học Thủy lợi).
 
+Từ Bài 12, mỗi trang đều co giãn theo màn hình, có chế độ tối tự động theo máy và dùng được bằng bàn phím.
+
 ## Tác giả
 
 - **Họ và tên:** Vũ Gia Huy
@@ -14,7 +16,7 @@
 ```bash
 git clone https://github.com/hmmsmh/cse122-2551271164.git
 cd cse122-2551271164
-npm start   # chạy "npx serve ." rồi mở http://localhost:3000/ex12/
+npm start   # chạy "npx serve ." rồi mở localhost:3000/ex12/ trên trình duyệt
 ```
 
 Dự án không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột phải `ex12/index.html`, chọn **Open with Live Server**.
