@@ -5,12 +5,12 @@
     --color-gold: #C9A227;
     --color-orange: #E07B00;
     --color-red: #C62828;
-    --color-white: #FFFFFF;
+    --color-page: #FFFFFF;
 }
 
 body {
     margin: 0;
-    background-color: var(--color-white);
+    background-color: var(--color-page);
     /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
     font-size: 17px;
@@ -43,7 +43,7 @@ h1 {
     line-height: 1.2;
     color: var(--color-gold);
     /* lớp 1: viền sáng sát chữ; lớp 2: bóng mờ lệch xuống dưới bên phải */
-    text-shadow: 1px 1px 0 var(--color-white), 3px 3px 5px rgba(0, 0, 0, 0.3);
+    text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px rgba(0, 0, 0, 0.3);
 }
 
 /* ===== Khung nội dung: viền 2px dashed #E07B00, bo góc 8px ===== */
@@ -75,5 +75,14 @@ h1 {
 
     .bo-cuc img {
         max-width: 300px;
+    }
+}
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-red: #ef5350;
+        --color-page: #15120c;
     }
 }
