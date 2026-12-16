@@ -153,7 +153,7 @@ body {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối theo cài đặt của máy */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
@@ -161,13 +161,13 @@ body {
     }
 }
 
-/* Viền nhận biết khi điều khiển bằng bàn phím */
+/* Viền focus cho bàn phím */
 :focus-visible {
     outline: 3px solid var(--color-white);
     outline-offset: 2px;
 }
 
-/* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
+/* Giảm chuyển động theo cài đặt của máy */
 @media (prefers-reduced-motion: reduce) {
     .khung-anh img,
     .thanh-nut button {
@@ -175,7 +175,7 @@ body {
     }
 }
 
-/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+/* Tương phản cao theo cài đặt của máy */
 @media (prefers-contrast: more) {
     :root {
         --color-button-line: #ffffff;
@@ -183,20 +183,20 @@ body {
     }
 }
 
-/* Bản in: chỉ in ảnh, bỏ thanh nút */
+/* Bản in */
 @media print {
     .thanh-nut {
         display: none;
     }
 }
 
-/* Màu vùng chữ được bôi chọn */
+/* Màu chữ được bôi chọn */
 ::selection {
     background-color: #0d6efd;
     color: #ffffff;
 }
 
-/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+/* Chạm nhanh không phóng to trang */
 .thanh-nut button {
     touch-action: manipulation;
 }
