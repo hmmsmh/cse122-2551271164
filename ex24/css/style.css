@@ -179,3 +179,11 @@ h1 {
     outline: 3px solid var(--color-indigo);
     outline-offset: 2px;
 }
+
+/* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .btn {
+        transition: none;
+    }
+}
