@@ -1,13 +1,13 @@
 /* Bài 16 - Ứng dụng Quản lý danh sách việc cần làm (To-do List) */
 'use strict';
 
-// ===== Lấy các phần tử cần dùng trên trang =====
+// Lấy các phần tử cần dùng trên trang
 const form = document.querySelector('.thanh-nhap');
 const input = document.getElementById('new-task');
 const list = document.getElementById('task-list');
 const counter = document.querySelector('.chan-trang');
 
-// ===== Mảng trạng thái: mỗi công việc là một đối tượng { id, name, done } =====
+// Mảng trạng thái: mỗi công việc là một đối tượng { id, name, done }
 let tasks = [
     { id: 1, name: 'Đọc chương HTML5 cơ bản', done: true },
     { id: 2, name: 'Làm bài tập CSS Grid', done: false },
@@ -15,7 +15,7 @@ let tasks = [
 ];
 let nextId = 4;     // mã số dành cho công việc thêm tiếp theo
 
-// ===== Dựng một dòng <li> cho một công việc =====
+// Dựng một dòng <li> cho một công việc
 function createTaskItem(task) {
     const item = document.createElement('li');
     item.dataset.id = task.id;
@@ -41,13 +41,13 @@ function createTaskItem(task) {
     return item;
 }
 
-// ===== Đếm lại số việc chưa hoàn thành =====
+// Đếm lại số việc chưa hoàn thành
 function updateCounter() {
     const remaining = tasks.filter((task) => !task.done).length;
     counter.textContent = `Còn ${remaining} việc chưa hoàn thành`;
 }
 
-// ===== Thêm việc mới vào cuối danh sách =====
+// Thêm việc mới vào cuối danh sách
 function addTask(name) {
     const task = { id: nextId, name: name, done: false };
     nextId++;
@@ -57,14 +57,14 @@ function addTask(name) {
     updateCounter();
 }
 
-// ===== Xóa một việc khỏi mảng và khỏi trang =====
+// Xóa một việc khỏi mảng và khỏi trang
 function deleteTask(id, item) {
     tasks = tasks.filter((task) => task.id !== id);
     item.remove();
     updateCounter();
 }
 
-// ===== Bật / tắt trạng thái hoàn thành =====
+// Bật / tắt trạng thái hoàn thành
 function toggleTask(id, item) {
     const task = tasks.find((current) => current.id === id);
 
@@ -74,7 +74,7 @@ function toggleTask(id, item) {
     updateCounter();
 }
 
-// ===== Gắn sự kiện =====
+// Gắn sự kiện
 // Bấm nút "Thêm" hoặc nhấn Enter trong ô nhập đều phát sự kiện submit của biểu mẫu
 form.addEventListener('submit', (event) => {
     event.preventDefault();             // chặn trình duyệt tải lại trang
@@ -102,7 +102,7 @@ list.addEventListener('click', (event) => {
     }
 });
 
-// ===== Hiện danh sách ban đầu =====
+// Hiện danh sách ban đầu
 tasks.forEach((task) => {
     list.append(createTaskItem(task));
 });
