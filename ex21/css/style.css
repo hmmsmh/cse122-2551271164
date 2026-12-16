@@ -6,6 +6,7 @@
     --color-dark-red: #8E0000;
     --color-yellow: #FFE082;
     --color-white: #FFFFFF;
+    --color-surface: #FFFFFF;
     --color-line: #e0e0e0;
 }
 
@@ -80,7 +81,7 @@ body {
 .main {
     grid-area: main;
     padding: 22px 24px;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
 }
 
 .main h2 {
@@ -97,6 +98,7 @@ body {
     margin: 0;
     padding: 11px 16px 11px 36px;
     background-color: var(--color-yellow);
+    color: #000000;
     border-radius: 6px;
 }
 
@@ -104,7 +106,7 @@ body {
 .noi-dung {
     margin-top: 20px;
     padding: 14px 16px;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     border: 1px solid var(--color-line);
     border-radius: 6px;
 }
@@ -121,7 +123,7 @@ body {
     align-items: center;
     gap: 14px;
     padding: 16px 12px;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
 }
 
 .qc img {
@@ -163,5 +165,18 @@ body {
         flex-direction: row;
         justify-content: center;
         align-items: flex-start;
+    }
+}
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-surface: #1b1b1f;
+        --color-line: #3f3f46;
+    }
+
+    .main h2 {
+        color: #ef9a9a;
     }
 }
