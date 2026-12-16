@@ -10,7 +10,7 @@
 }
 
 /* Bảng màu chế độ Tối: ghi đè đúng 5 biến đó khi <body> có class "dark" */
-body.dark {
+.dark {
     --color-page: #0f172a;
     --color-text: #e2e8f0;
     --color-card: #1e293b;
@@ -76,7 +76,7 @@ body {
 }
 
 /* Chế độ Tối: chấm tròn trượt sang phải */
-body.dark .switch::after {
+.dark .switch::after {
     transform: translateX(32px);
 }
 
