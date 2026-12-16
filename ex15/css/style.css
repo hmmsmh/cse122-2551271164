@@ -147,3 +147,10 @@ main {
         transform: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    .nut {
+        box-shadow: 0 0 0 1px var(--color-white);
+    }
+}
