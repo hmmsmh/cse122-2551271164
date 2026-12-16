@@ -134,3 +134,9 @@ main {
         --color-page: #0b1120;
     }
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--color-screen-text);
+    outline-offset: 2px;
+}
