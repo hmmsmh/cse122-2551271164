@@ -24,7 +24,7 @@ body {
 }
 
 /* Khung chính 420px */
-.khung-bai {
+.page {
     width: 420px;
     margin: 40px auto;
     padding: 22px;
@@ -35,7 +35,7 @@ body {
 }
 
 /* Tờ lịch */
-.to-lich {
+.calendar {
     padding: 16px;
     background-color: var(--color-paper);
     border: 1px solid var(--color-line);
@@ -43,7 +43,7 @@ body {
 }
 
 /* Vừa cập nhật: hiện dần 200ms */
-.to-lich.cap-nhat {
+.calendar.updated {
     animation: fade-in 200ms ease-out;
 }
 
@@ -54,20 +54,20 @@ body {
 }
 
 /* Năm */
-.nam {
+.year-line {
     font-size: 14px;
     color: var(--color-red);
 }
 
 /* Tháng, Thứ */
-.thang,
-.thu {
+.month-line,
+.weekday-line {
     font-size: 18px;
     color: var(--color-blue);
 }
 
 /* Số ngày */
-.ngay {
+.day-line {
     font-size: 52px;
     font-weight: bold;
     line-height: 1.1;
@@ -75,7 +75,7 @@ body {
 }
 
 /* Lời chào */
-.chao {
+.greeting {
     margin: 16px 0;
     font-size: 17px;
     font-style: italic;
@@ -83,7 +83,7 @@ body {
 }
 
 /* Biểu mẫu: Flexbox hàng ngang */
-#form-lich {
+#date-form {
     display: flex;
     gap: 10px;
     align-items: center;
@@ -96,7 +96,7 @@ body {
 }
 
 /* Ô nhập số */
-#form-lich input {
+#date-form input {
     width: 60px;
     padding: 5px 4px;
     border: 1px solid var(--color-input-line);
@@ -106,7 +106,7 @@ body {
 }
 
 /* Nút In lịch */
-#form-lich button {
+#date-form button {
     padding: 6px 14px;
     background-color: var(--color-button);
     border: none;
@@ -116,12 +116,12 @@ body {
     cursor: pointer;
 }
 
-#form-lich button:hover {
+#date-form button:hover {
     background-color: var(--color-button-hover);
 }
 
 /* Ô Ngày nhập sai */
-#form-lich input.invalid {
+#date-form input.invalid {
     border-color: var(--color-red);
     background-color: var(--color-error-bg);
 }
@@ -136,13 +136,13 @@ body {
 
 /* Màn hình hẹp */
 @media (max-width: 480px) {
-    .khung-bai {
+    .page {
         width: auto;
         margin: 16px;
         padding: 16px;
     }
 
-    #form-lich {
+    #date-form {
         flex-wrap: wrap;
     }
 }
@@ -174,7 +174,7 @@ body {
 
 /* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
 @media (prefers-reduced-motion: reduce) {
-    .to-lich.cap-nhat {
+    .calendar.updated {
         animation: none;
     }
 }
@@ -193,11 +193,11 @@ body {
         background: none;
     }
 
-    .khung-bai {
+    .page {
         box-shadow: none;
     }
 
-    #form-lich,
+    #date-form,
     .error {
         display: none;
     }

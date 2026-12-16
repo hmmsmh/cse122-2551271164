@@ -2,19 +2,19 @@
 'use strict';
 
 // Lấy các phần tử cần dùng trên trang
-const form = document.getElementById('form-lich');
+const form = document.getElementById('date-form');
 const dayInput = document.getElementById('day');
 const monthInput = document.getElementById('month');
 const yearInput = document.getElementById('year');
 const errorLine = document.getElementById('date-error');
 
-const calendar = document.getElementById('ket-qua');
-const yearLine = calendar.querySelector('.nam');
-const monthLine = calendar.querySelector('.thang');
-const dayLine = calendar.querySelector('.ngay');
-const weekdayLine = calendar.querySelector('.thu');
+const calendar = document.getElementById('calendar');
+const yearLine = calendar.querySelector('.year-line');
+const monthLine = calendar.querySelector('.month-line');
+const dayLine = calendar.querySelector('.day-line');
+const weekdayLine = calendar.querySelector('.weekday-line');
 
-const greeting = document.getElementById('loi-chao');
+const greeting = document.getElementById('greeting');
 
 // Bộ định dạng tên thứ bằng tiếng Việt, ví dụ "Thứ Năm"
 const weekdayFormatter = new Intl.DateTimeFormat('vi-VN', { weekday: 'long' });
@@ -75,9 +75,9 @@ function printCalendar() {
     weekdayLine.textContent = weekdayFormatter.format(date);    // tự tính thứ trong tuần
 
     // Chạy lại hiệu ứng hiện dần để người dùng thấy tờ lịch vừa đổi
-    calendar.classList.remove('cap-nhat');
+    calendar.classList.remove('updated');
     void calendar.offsetWidth;      // buộc trình duyệt tính lại bố cục, nhờ đó hiệu ứng chạy lại từ đầu
-    calendar.classList.add('cap-nhat');
+    calendar.classList.add('updated');
 }
 
 // Gắn sự kiện
