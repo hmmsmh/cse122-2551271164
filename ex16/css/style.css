@@ -190,3 +190,9 @@ li.done .ten-viec {
         --color-muted: #9ca3af;
     }
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--color-purple-light);
+    outline-offset: 2px;
+}
