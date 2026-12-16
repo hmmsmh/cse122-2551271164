@@ -18,7 +18,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* ===== Khung trưng bày ảnh ở giữa: nền tối #1c2226, bo góc 12px ===== */
+/* Khung trưng bày ảnh ở giữa: nền tối #1c2226, bo góc 12px */
 .khung-anh {
     max-width: 400px;
     margin: 0 auto;
@@ -49,7 +49,7 @@ body {
     -webkit-text-fill-color: transparent;
 }
 
-/* ===== 13 hiệu ứng: mỗi hiệu ứng là một lớp gắn vào thẻ <img> ===== */
+/* 13 hiệu ứng: mỗi hiệu ứng là một lớp gắn vào thẻ <img> */
 
 /* Nhóm filter */
 .khung-anh img.gray {
@@ -103,7 +103,7 @@ body {
     transform: scaleY(-1);
 }
 
-/* ===== Thanh điều khiển 13 nút, tự xuống dòng và căn giữa ===== */
+/* Thanh điều khiển 13 nút, tự xuống dòng và căn giữa */
 .thanh-nut {
     display: flex;
     flex-wrap: wrap;
