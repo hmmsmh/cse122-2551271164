@@ -146,3 +146,14 @@ aside ul {
         background-color: Canvas;
     }
 }
+
+/* Bản in: bỏ nền, không cắt đôi hộp phụ */
+@media print {
+    body {
+        background: none;
+    }
+
+    aside {
+        break-inside: avoid;
+    }
+}
