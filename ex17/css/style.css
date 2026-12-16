@@ -133,7 +133,7 @@ input.ok {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối theo cài đặt của máy */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
@@ -151,13 +151,13 @@ input.ok {
     }
 }
 
-/* Viền nhận biết khi điều khiển bằng bàn phím */
+/* Viền focus cho bàn phím */
 :focus-visible {
     outline: 3px solid var(--color-orange);
     outline-offset: 2px;
 }
 
-/* Giảm chuyển động theo cài đặt của máy: không chạy hiệu ứng chuyển tiếp nào */
+/* Giảm chuyển động theo cài đặt của máy */
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none;
@@ -165,7 +165,7 @@ input.ok {
     }
 }
 
-/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+/* Tương phản cao theo cài đặt của máy */
 @media (prefers-contrast: more) {
     :root {
         --color-card-line: CanvasText;
@@ -175,7 +175,7 @@ input.ok {
     }
 }
 
-/* Bản in: bỏ nền, bóng và nút gửi */
+/* Bản in */
 @media print {
     body {
         background: none;
@@ -190,13 +190,13 @@ input.ok {
     }
 }
 
-/* Màu vùng chữ được bôi chọn */
+/* Màu chữ được bôi chọn */
 ::selection {
     background-color: #c2410c;
     color: #ffffff;
 }
 
-/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+/* Chạm nhanh không phóng to trang */
 button,
 input {
     touch-action: manipulation;
