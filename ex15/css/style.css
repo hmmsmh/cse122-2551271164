@@ -84,6 +84,7 @@ main {
     font-size: 14px;
     color: var(--color-white);
     cursor: pointer;
+    touch-action: manipulation;
 }
 
 .nut:hover {
@@ -108,23 +109,19 @@ main {
 /* Nút phép tính + − × ÷ % ( ): nền xanh dương #0d6efd */
 .nut-phep-tinh {
     background-color: var(--color-operator);
-}
-
-/* Ký hiệu trên các nút màu được in đậm cho dễ nhìn */
-.nut-phep-tinh,
-.nut-xoa,
-.nut-bang {
     font-weight: bold;
 }
 
 /* Nút C xóa sạch màn hình: nền đỏ #dc2626 */
 .nut-xoa {
     background-color: var(--color-clear);
+    font-weight: bold;
 }
 
 /* Nút = tính kết quả: nền xanh lá #16a34a */
 .nut-bang {
     background-color: var(--color-equals);
+    font-weight: bold;
 }
 
 /* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
@@ -170,9 +167,4 @@ main {
 ::selection {
     background-color: #0d6efd;
     color: #ffffff;
-}
-
-/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
-.nut {
-    touch-action: manipulation;
 }
