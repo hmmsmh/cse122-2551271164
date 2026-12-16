@@ -155,3 +155,10 @@ code {
     background-color: #2563eb;
     color: #ffffff;
 }
+
+/* Máy đang để giao diện tối: thanh cuộn và ô nhập của trình duyệt cũng dùng màu tối */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+}
