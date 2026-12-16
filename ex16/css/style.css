@@ -7,6 +7,7 @@
     --color-line: #ede9fe;
     --color-input-line: #d6d1e7;
     --color-white: #FFFFFF;
+    --color-surface: #FFFFFF;
     --color-page: #f6f7fb;
     --color-done: #9ca3af;
     --color-delete-bg: #fde2e2;
@@ -28,7 +29,7 @@ body {
     max-width: calc(100% - 32px);
     margin: 24px auto;
     overflow: hidden;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     border-radius: 12px;
     box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
 }
@@ -111,7 +112,7 @@ li {
     width: 22px;
     height: 22px;
     padding: 0;
-    background-color: var(--color-white);
+    background-color: var(--color-surface);
     border: 2px solid var(--color-purple-light);
     border-radius: 6px;
     cursor: pointer;
@@ -172,5 +173,20 @@ li.done .ten-viec {
 
     .chan-trang {
         padding: 20px 16px 16px;
+    }
+}
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-line: #3b3460;
+        --color-input-line: #4b5563;
+        --color-surface: #1f2937;
+        --color-page: #111827;
+        --color-done: #6b7280;
+        --color-delete-bg: #4c1d1d;
+        --color-delete-text: #fca5a5;
+        --color-muted: #9ca3af;
     }
 }
