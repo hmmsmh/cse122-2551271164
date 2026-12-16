@@ -138,3 +138,11 @@ aside ul {
         animation: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    aside {
+        border-width: 3px;
+        background-color: Canvas;
+    }
+}
