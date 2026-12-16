@@ -165,3 +165,14 @@ main {
         box-shadow: none;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+.nut {
+    touch-action: manipulation;
+}
