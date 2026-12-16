@@ -51,6 +51,7 @@ h1 {
     overflow: hidden;
     border-radius: 12px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    touch-action: manipulation;
 }
 
 /* Ảnh cao 180px, cắt vừa khung nên không bị méo */
@@ -143,9 +144,4 @@ h1 {
 ::selection {
     background-color: #64748b;
     color: #ffffff;
-}
-
-/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
-.o-anh {
-    touch-action: manipulation;
 }
