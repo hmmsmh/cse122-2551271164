@@ -230,3 +230,16 @@ li.done .ten-viec {
         display: none;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #6d28d9;
+    color: #ffffff;
+}
+
+/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+button,
+input,
+li {
+    touch-action: manipulation;
+}
