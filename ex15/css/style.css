@@ -124,6 +124,16 @@ main {
     font-weight: bold;
 }
 
+/* Tiêu đề trang chỉ dành cho trình đọc màn hình, không hiện trên giao diện */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 /* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
 @media (prefers-color-scheme: dark) {
     :root {
