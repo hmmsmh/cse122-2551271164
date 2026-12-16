@@ -56,6 +56,10 @@ function createCard(wonder, index) {
     card.className = 'the';
 
     const image = document.createElement('img');
+    image.decoding = 'async';
+    if (index > 0) {
+        image.loading = 'lazy';     // chỉ ảnh đầu tiên tải ngay, các ảnh sau tải khi sắp hiện ra
+    }
     image.src = `images/${wonder.image}`;
     image.alt = wonder.name;
     image.width = wonder.width;
