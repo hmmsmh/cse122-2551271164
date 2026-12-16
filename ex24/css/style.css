@@ -158,3 +158,18 @@ h1 {
         transform: none;
     }
 }
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-page: #0f172a;
+        --color-tag-text: #a5b4fc;
+        --color-card: #1e293b;
+        --color-line: #334155;
+        --color-title: #f1f5f9;
+        --color-text: #cbd5e1;
+        --color-muted: #94a3b8;
+        --color-button: #334155;
+    }
+}
