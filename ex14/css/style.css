@@ -15,6 +15,7 @@ body {
     margin: 0;
     background-color: var(--color-page);
     font-family: Arial, Helvetica, sans-serif;
+    touch-action: manipulation;
 }
 
 /* Khung trang: rộng tối đa 1000px, nằm giữa màn hình */
