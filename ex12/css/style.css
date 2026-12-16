@@ -1,6 +1,6 @@
-/* Bài 12 - Ứng dụng In lịch tờ theo Ngày - Tháng - Năm */
+/* Bài 12 - In lịch tờ theo Ngày - Tháng - Năm */
 
-/* Bảng màu dùng chung cho cả trang */
+/* Bảng màu */
 :root {
     --color-red: #C62828;
     --color-blue: #1565C0;
@@ -14,16 +14,16 @@
     --color-error-bg: #FDECEA;
 }
 
-/* Nền trang: ảnh Nen.gif lặp kín màn hình */
+/* Nền trang: ảnh Nen.gif lặp */
 body {
     margin: 0;
     background-image: url("../images/Nen.gif");
     background-repeat: repeat;
-    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
+    /* Phông có đủ chữ tiếng Việt */
     font-family: "Times New Roman", Times, serif;
 }
 
-/* Khung chính: rộng 420px, nền rgba(255,255,255,0.94), bo góc 10px, đổ bóng */
+/* Khung chính 420px */
 .khung-bai {
     width: 420px;
     margin: 40px auto;
@@ -34,7 +34,7 @@ body {
     text-align: center;
 }
 
-/* ===== Tờ lịch bloc: viền 1px solid #ccc, nền #FFFFFF ===== */
+/* Tờ lịch */
 .to-lich {
     padding: 16px;
     background-color: var(--color-paper);
@@ -42,7 +42,7 @@ body {
     border-radius: 8px;
 }
 
-/* Tờ lịch vừa cập nhật: hiện dần trong 200ms */
+/* Vừa cập nhật: hiện dần 200ms */
 .to-lich.cap-nhat {
     animation: fade-in 200ms ease-out;
 }
@@ -53,20 +53,20 @@ body {
     }
 }
 
-/* Dòng 1 - Năm: chữ đỏ #C62828, cỡ nhỏ 14px */
+/* Năm */
 .nam {
     font-size: 14px;
     color: var(--color-red);
 }
 
-/* Dòng 2 và dòng 4 - Tháng, Thứ: chữ xanh #1565C0, cỡ 18px */
+/* Tháng, Thứ */
 .thang,
 .thu {
     font-size: 18px;
     color: var(--color-blue);
 }
 
-/* Dòng 3 - Số ngày: chữ đỏ #C62828, cỡ rất lớn 52px, in đậm */
+/* Số ngày */
 .ngay {
     font-size: 52px;
     font-weight: bold;
@@ -74,7 +74,7 @@ body {
     color: var(--color-red);
 }
 
-/* ===== Dòng lời chào: in nghiêng, chữ đỏ #C62828, cỡ 17px ===== */
+/* Lời chào */
 .chao {
     margin: 16px 0;
     font-size: 17px;
@@ -82,7 +82,7 @@ body {
     color: var(--color-red);
 }
 
-/* ===== Biểu mẫu tra cứu: viền 2px solid #1565C0, bo góc 8px, xếp hàng ngang bằng Flexbox ===== */
+/* Biểu mẫu: Flexbox hàng ngang */
 #form-lich {
     display: flex;
     gap: 10px;
@@ -95,7 +95,7 @@ body {
     font-size: 14px;
 }
 
-/* Ô nhập số: hẹp, số nằm giữa ô */
+/* Ô nhập số */
 #form-lich input {
     width: 60px;
     padding: 5px 4px;
@@ -105,7 +105,7 @@ body {
     text-align: center;
 }
 
-/* Nút In lịch: nền xám xanh, chữ trắng */
+/* Nút In lịch */
 #form-lich button {
     padding: 6px 14px;
     background-color: var(--color-button);
@@ -120,13 +120,13 @@ body {
     background-color: var(--color-button-hover);
 }
 
-/* Ô Ngày nhập sai: viền đỏ, nền hồng nhạt */
+/* Ô Ngày nhập sai */
 #form-lich input.invalid {
     border-color: var(--color-red);
     background-color: var(--color-error-bg);
 }
 
-/* Dòng báo lỗi nằm cố định dưới biểu mẫu */
+/* Dòng báo lỗi */
 .error {
     margin: 12px 0 0;
     font-family: Arial, Helvetica, sans-serif;
@@ -134,7 +134,7 @@ body {
     color: var(--color-red);
 }
 
-/* Màn hình hẹp hơn khung: khung co theo màn hình, biểu mẫu được phép xuống dòng */
+/* Màn hình hẹp */
 @media (max-width: 480px) {
     .khung-bai {
         width: auto;
@@ -147,7 +147,7 @@ body {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối theo cài đặt của máy */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
@@ -160,7 +160,7 @@ body {
         --color-error-bg: #4C1D1D;
     }
 
-    /* Phủ một lớp tối lên ảnh nền để hoa văn không chói */
+    /* Làm tối ảnh nền */
     body {
         background-image: linear-gradient(rgba(2, 6, 23, 0.82), rgba(2, 6, 23, 0.82)), url("../images/Nen.gif");
     }
