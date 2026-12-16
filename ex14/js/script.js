@@ -75,7 +75,5 @@ function createCard(wonder, index) {
     return card;
 }
 
-// ===== Duyệt mảng và gắn lần lượt 6 thẻ vào lưới =====
-wonders.forEach((wonder, index) => {
-    grid.append(createCard(wonder, index));
-});
+// ===== Đổi mảng thành 6 thẻ rồi đặt vào lưới (thay luôn dòng thông báo noscript) =====
+grid.replaceChildren(...wonders.map(createCard));
