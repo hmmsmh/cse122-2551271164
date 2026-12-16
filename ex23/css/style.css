@@ -106,3 +106,9 @@ h1 {
         --color-muted: #94a3b8;
     }
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--color-title);
+    outline-offset: 2px;
+}
