@@ -54,6 +54,11 @@ header h1 {
     padding: 20px 24px;
 }
 
+/* Khi JavaScript bị tắt: dòng thông báo trải hết bề ngang lưới */
+.luoi-ky-quan noscript {
+    grid-column: 1 / -1;
+}
+
 /* Mỗi thẻ kỳ quan: viền 1px solid #e0e6df, bo góc 8px */
 .the {
     overflow: hidden;               /* cắt ảnh theo góc bo của thẻ */
