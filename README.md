@@ -1,8 +1,6 @@
 # CSE122 – Bài tập thực hành Phát triển ứng dụng Web cơ bản
 
-24 trang web tĩnh viết bằng HTML5, CSS3 và JavaScript thuần, mỗi bài một thư mục `exNN` (môn CSE122, Trường Đại học Thủy lợi).
-
-Từ Bài 12, mỗi trang đều co giãn theo màn hình, có chế độ tối tự động theo máy và dùng được bằng bàn phím.
+24 trang web tĩnh viết bằng HTML5, CSS3 và JavaScript thuần, mỗi bài một thư mục `exNN` (môn CSE122, Trường Đại học Thủy lợi). Từ Bài 12, mỗi trang đều co giãn theo màn hình, có chế độ tối tự động và dùng được bằng bàn phím.
 
 ## Tác giả
 
@@ -10,20 +8,21 @@ Từ Bài 12, mỗi trang đều co giãn theo màn hình, có chế độ tối
 - **MSSV:** 2551271164
 - **Email:** 2551271164@e.tlu.edu.vn
 - **GitHub:** [hmmsmh](https://github.com/hmmsmh)
+- **Demo:** <https://hmmsmh.github.io/cse122-2551271164/>
 
 ## Cài đặt & Chạy thử
 
 ```bash
 git clone https://github.com/hmmsmh/cse122-2551271164.git
 cd cse122-2551271164
-npm start   # chạy "npx serve ." rồi mở localhost:3000/ex12/ trên trình duyệt
+npm start   # chạy "npx serve ." rồi mở localhost:3000/ex12/
 ```
 
-Dự án không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột phải `ex12/index.html`, chọn **Open with Live Server**.
+Không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột phải `ex12/index.html`, chọn **Open with Live Server**.
 
 ## Cách sử dụng
 
-Mở `exNN/index.html` của bài cần xem; cột “Thao tác” ở bảng cuối trang ghi cách dùng từng bài. Ví dụ Bài 12: nhập Ngày, Tháng, Năm rồi bấm **In lịch**, tờ lịch đổi ngay mà không tải lại trang.
+Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. Ví dụ Bài 12: nhập Ngày, Tháng, Năm rồi bấm **In lịch**, tờ lịch đổi ngay mà không tải lại trang.
 
 ```js
 // ex12/js/script.js
@@ -34,13 +33,9 @@ const date = new Date(year, month - 1, day);
 
 ```text
 cse122-2551271164/
-├── exNN/              # ex01 … ex24
-│   ├── index.html
-│   ├── css/style.css
-│   ├── js/script.js   # bài có JavaScript
-│   └── images/
-├── docs/              # ảnh chụp giao diện exNN-preview.jpg
-├── package.json
+├── exNN/          # index.html, css/style.css, js/script.js, images/
+├── docs/          # ảnh chụp exNN-preview.jpg
+├── package.json   # npm start
 └── README.md
 ```
 
@@ -55,29 +50,29 @@ cse122-2551271164/
 
 ## Danh sách bài tập
 
-| Bài | Trang | Thao tác / kỹ thuật |
+| Bài | Demo | Thao tác |
 |-|-|-|
-| 01 | [Trang thơ](ex01/) | `h1`, `p`, `hr` |
-| 02 | [Tour Trung Hoa](ex02/) | `float`, gradient |
-| 03 | [Vịnh Hạ Long](ex03/) | `::first-letter` |
-| 04 | [Đà Nẵng](ex04/) | `object-fit` |
-| 05 | [Hoa tươi Nhân Ái](ex05/) | Grid 2 cột |
-| 06 | [Món ngon Hà Nội](ex06/) | `table` |
-| 07 | [Double Rich](ex07/) | Grid 3 cột |
-| 08 | [Cổng thông tin](ex08/) | `nav`, liên kết neo |
-| 09 | [CV Online](ex09/) | Grid + Flexbox |
-| 10 | [Biểu mẫu liên hệ](ex10/) | `form` |
-| 11 | [Thư viện ảnh](ex11/) | `figure` |
-| 12 | [In lịch tờ](ex12/) | Nhập ngày, bấm **In lịch** |
-| 13 | [Đồng hồ số](ex13/) | Tự chạy theo giờ máy |
-| 14 | [6 kỳ quan](ex14/) | Thẻ dựng từ mảng JS |
-| 15 | [Máy tính](ex15/) | Bấm nút hoặc gõ phím, **=** để tính |
-| 16 | [To-do List](ex16/) | Thêm, đánh dấu, xoá việc |
-| 17 | [Kiểm tra biểu mẫu](ex17/) | Gõ vào ô để xem báo lỗi |
-| 18 | [Bông điên điển](ex18/) | Grid `2fr 1fr`, `columns` |
-| 19 | [Mũi Né](ex19/) | `text-shadow`, viền nét đứt |
-| 20 | [Hiệu ứng ảnh](ex20/) | Bấm 13 nút để đổi `filter` |
-| 21 | [Grid Areas](ex21/) | `grid-template-areas` |
-| 22 | [Sáng / Tối](ex22/) | Bấm công tắc đổi giao diện |
-| 23 | [Hover Zoom](ex23/) | Rê chuột lên ảnh |
-| 24 | [Bảng giá](ex24/) | Grid 3 gói, `translateY` |
+| 01 | [Trang thơ](https://hmmsmh.github.io/cse122-2551271164/ex01/) |  |
+| 02 | [Tour Trung Hoa](https://hmmsmh.github.io/cse122-2551271164/ex02/) |  |
+| 03 | [Vịnh Hạ Long](https://hmmsmh.github.io/cse122-2551271164/ex03/) |  |
+| 04 | [Đà Nẵng](https://hmmsmh.github.io/cse122-2551271164/ex04/) |  |
+| 05 | [Hoa tươi Nhân Ái](https://hmmsmh.github.io/cse122-2551271164/ex05/) |  |
+| 06 | [Món ngon Hà Nội](https://hmmsmh.github.io/cse122-2551271164/ex06/) |  |
+| 07 | [Double Rich](https://hmmsmh.github.io/cse122-2551271164/ex07/) |  |
+| 08 | [Cổng thông tin](https://hmmsmh.github.io/cse122-2551271164/ex08/) |  |
+| 09 | [CV Online](https://hmmsmh.github.io/cse122-2551271164/ex09/) |  |
+| 10 | [Biểu mẫu liên hệ](https://hmmsmh.github.io/cse122-2551271164/ex10/) |  |
+| 11 | [Thư viện ảnh](https://hmmsmh.github.io/cse122-2551271164/ex11/) |  |
+| 12 | [In lịch tờ](https://hmmsmh.github.io/cse122-2551271164/ex12/) | Nhập ngày, bấm **In lịch** |
+| 13 | [Đồng hồ số](https://hmmsmh.github.io/cse122-2551271164/ex13/) | Tự chạy theo giờ máy |
+| 14 | [6 kỳ quan](https://hmmsmh.github.io/cse122-2551271164/ex14/) | Thẻ dựng từ mảng JS |
+| 15 | [Máy tính](https://hmmsmh.github.io/cse122-2551271164/ex15/) | Bấm nút hoặc gõ phím |
+| 16 | [To-do List](https://hmmsmh.github.io/cse122-2551271164/ex16/) | Thêm, đánh dấu, xoá việc |
+| 17 | [Kiểm tra biểu mẫu](https://hmmsmh.github.io/cse122-2551271164/ex17/) | Gõ để xem báo lỗi |
+| 18 | [Bông điên điển](https://hmmsmh.github.io/cse122-2551271164/ex18/) | Grid `2fr 1fr` |
+| 19 | [Mũi Né](https://hmmsmh.github.io/cse122-2551271164/ex19/) | `text-shadow` |
+| 20 | [Hiệu ứng ảnh](https://hmmsmh.github.io/cse122-2551271164/ex20/) | Bấm 13 nút `filter` |
+| 21 | [Grid Areas](https://hmmsmh.github.io/cse122-2551271164/ex21/) | `grid-template-areas` |
+| 22 | [Sáng / Tối](https://hmmsmh.github.io/cse122-2551271164/ex22/) | Bấm công tắc |
+| 23 | [Hover Zoom](https://hmmsmh.github.io/cse122-2551271164/ex23/) | Rê chuột lên ảnh |
+| 24 | [Bảng giá](https://hmmsmh.github.io/cse122-2551271164/ex24/) | Grid 3 gói |
