@@ -2,10 +2,10 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-orange: #E65100;        /* tiêu đề chính, chữ cái đầu rơi */
-    --color-green: #2E7D32;         /* viền và tiêu đề hộp phụ */
-    --color-green-bg: #f4fbf4;      /* nền hộp phụ */
-    --color-page: #fffdf7;          /* nền trang */
+    --color-orange: #E65100;
+    --color-green: #2E7D32;
+    --color-green-bg: #f4fbf4;
+    --color-page: #fffdf7;
 }
 
 body {
@@ -48,12 +48,12 @@ h1 span {
 
 .cot-bai p {
     margin: 0 0 12px;
-    text-align: justify;            /* chữ căn đều hai bên như trên báo */
+    text-align: justify;
 }
 
 /* Drop Cap: chỉ chữ cái đầu của đoạn văn đầu tiên được phóng to, màu #E65100, cỡ 3rem */
 .cot-bai p:first-of-type::first-letter {
-    float: left;                    /* chữ cái nằm bên trái, 2 dòng đầu chạy vòng bên phải */
+    float: left;
     margin-right: 8px;
     font-size: 3rem;
     font-weight: bold;
@@ -63,7 +63,7 @@ h1 span {
 
 /* Ảnh ở cột phải: rộng vừa cột, bo góc 8px */
 .cot-bai img {
-    align-self: start;              /* ảnh nằm sát mép trên của cột, không bị kéo dãn */
+    align-self: start;
     width: 100%;
     height: auto;
     border-radius: 8px;
