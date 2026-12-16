@@ -196,3 +196,15 @@ h1 {
         --color-muted: CanvasText;
     }
 }
+
+/* Bản in: bỏ bóng và nút, không cắt đôi thẻ */
+@media print {
+    .plan {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .btn {
+        display: none;
+    }
+}
