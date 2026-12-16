@@ -121,7 +121,7 @@ body {
 }
 
 /* Ô Ngày nhập sai */
-#date-form input.invalid {
+#date-form .invalid {
     border-color: var(--color-red);
     background-color: var(--color-error-bg);
 }
