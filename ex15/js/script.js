@@ -1,248 +1,134 @@
-/* Bài 15 - Ứng dụng Máy tính bỏ túi đơn giản (Calculator) */
+/* Bài 15 - Máy tính bỏ túi đơn giản (Calculator) */
 'use strict';
 
-// ===== Lấy các phần tử cần dùng trên trang =====
 const expressionLine = document.querySelector('.phep-tinh');
 const resultLine = document.querySelector('.ket-qua');
 const keypad = document.querySelector('.ban-phim');
 
-// ===== Trạng thái của máy tính =====
-let expression = '';            // biểu thức đang nhập, ví dụ "12 + 8 × 3"
-let result = '0';               // nội dung dòng kết quả
-let justEvaluated = false;      // true khi vừa bấm "=" xong
+// Trạng thái: biểu thức đang nhập (expr), dòng kết quả, vừa bấm "=" hay chưa
+let expr = '';
+let result = '0';
+let justEvaluated = false;
 
-// Phím trên bàn phím máy tính được đổi sang ký hiệu của nút tương ứng
-const KEYBOARD_KEYS = {
-    '*': '×',
-    '/': '÷',
-    '-': '−',
-    ',': '.',
-    '(': '()',
-    ')': '()',
-    'Enter': '=',
-    'Escape': 'C',
-    'c': 'C'
-};
+// Phím trên bàn phím máy tính → ký hiệu của nút
+const KEYBOARD_KEYS = { '*': '×', '/': '÷', '-': '−', ',': '.', '(': '()', ')': '()', Enter: '=', Escape: 'C', c: 'C' };
 
-// ====================================================================
-// PHẦN 1 - TÍNH GIÁ TRỊ BIỂU THỨC (tự phân tích, không dùng eval nên an toàn)
-// ====================================================================
+// ===== Tính biểu thức bằng cách tự phân tích, không dùng eval =====
+let tokens = [];    // số, phép tính, ngoặc, %
+let pos = 0;        // phần tử đang đọc
 
-// Tách biểu thức thành các phần tử: số, dấu phép tính, dấu ngoặc, dấu %
-function tokenize(text) {
-    return text.match(/\d+\.?\d*|[+−×÷%()]/g) || [];
+// Bước 1 - cộng trừ các tích
+function sum() {
+    let value = product();
+    while (tokens[pos] === '+' || tokens[pos] === '−') {
+        value = tokens[pos++] === '+' ? value + product() : value - product();
+    }
+    return value;
+}
+
+// Bước 2 - nhân chia, tính trước cộng trừ
+function product() {
+    let value = factor();
+    while (tokens[pos] === '×' || tokens[pos] === '÷') {
+        value = tokens[pos++] === '×' ? value * factor() : value / factor();
+    }
+    return value;
+}
+
+// Bước 3 - số, số âm hoặc biểu thức trong ngoặc; dấu % phía sau chia cho 100
+function factor() {
+    const token = tokens[pos++];
+    if (token === '−') {
+        return -factor();
+    }
+    let value = Number(token);
+    if (token === '(') {
+        value = sum();
+        pos += tokens[pos] === ')' ? 1 : 0;     // thiếu ")" ở cuối vẫn tính
+    }
+    while (tokens[pos] === '%') {
+        value /= 100;
+        pos++;
+    }
+    return value;
 }
 
 function calculate(text) {
-    const tokens = tokenize(text);
-    let position = 0;           // vị trí phần tử đang đọc
-
-    // Biểu thức = các số hạng nối với nhau bằng + hoặc −
-    function parseExpression() {
-        let value = parseTerm();
-
-        while (tokens[position] === '+' || tokens[position] === '−') {
-            const operator = tokens[position++];
-            const right = parseTerm();
-            value = operator === '+' ? value + right : value - right;
-        }
-        return value;
-    }
-
-    // Số hạng = các thừa số nối với nhau bằng × hoặc ÷ (nhân chia được tính trước cộng trừ)
-    function parseTerm() {
-        let value = parseFactor();
-
-        while (tokens[position] === '×' || tokens[position] === '÷') {
-            const operator = tokens[position++];
-            const right = parseFactor();
-            value = operator === '×' ? value * right : value / right;
-        }
-        return value;
-    }
-
-    // Thừa số = một số, một số âm, hoặc cả một biểu thức nằm trong ngoặc
-    function parseFactor() {
-        const token = tokens[position++];
-        let value;
-
-        if (token === '−') {
-            return -parseFactor();                  // dấu trừ đứng trước: số âm
-        }
-
-        if (token === '(') {
-            value = parseExpression();
-            if (tokens[position] === ')') {
-                position++;                         // thiếu ngoặc đóng ở cuối thì coi như đã đóng
-            }
-        } else {
-            value = Number(token);                  // không phải số thì thành NaN, báo lỗi ở bước sau
-        }
-
-        while (tokens[position] === '%') {
-            value = value / 100;                    // dấu % sau một số: chia số đó cho 100
-            position++;
-        }
-        return value;
-    }
-
-    const value = parseExpression();
-
-    // Còn phần tử chưa đọc tới nghĩa là biểu thức viết sai
-    return position === tokens.length ? value : NaN;
+    tokens = text.match(/\d+\.?\d*|[+−×÷%()]/g) || [];
+    pos = 0;
+    const value = sum();
+    return pos === tokens.length ? value : NaN;     // còn thừa phần tử: viết sai
 }
 
-// Đổi kết quả thành chuỗi để hiện lên màn hình
+// Bỏ sai số số thực; chia cho 0 hoặc viết sai thì báo "Lỗi"
 function formatResult(value) {
-    if (!Number.isFinite(value)) {
-        return 'Lỗi';                               // chia cho 0 hoặc biểu thức viết sai
-    }
-    const rounded = Number(value.toFixed(10));      // bỏ sai số số thực, ví dụ 0.1 + 0.2
-    return String(rounded).replace('-', '−');
+    return Number.isFinite(value) ? String(Number(value.toFixed(10))).replace('-', '−') : 'Lỗi';
 }
 
-// ====================================================================
-// PHẦN 2 - XỬ LÝ TỪNG LOẠI NÚT
-// ====================================================================
+// ===== Thêm một phím vào biểu thức =====
+function press(key) {
+    const afterValue = /[\d.)%]$/.test(expr);
+    const times = /[)%]$/.test(expr) ? ' × ' : '';   // gõ số sau ")" hoặc "%": phép nhân
 
-// Số chữ ngoặc mở chưa được đóng
-function countOpenParentheses() {
-    const opened = expression.split('(').length - 1;
-    const closed = expression.split(')').length - 1;
-    return opened - closed;
-}
-
-// Sau một số, dấu ")" hoặc dấu "%" mà gõ tiếp số hay "(" thì hiểu là phép nhân
-function addImplicitMultiply() {
-    if (/[\d.)%]$/.test(expression)) {
-        expression += ' × ';
-    }
-}
-
-function pressDigit(digit) {
-    if (/[)%]$/.test(expression)) {
-        expression += ' × ';
-    }
-    expression += digit;
-}
-
-function pressDot() {
-    if (/[)%]$/.test(expression)) {
-        expression += ' × ';
-    }
-    const currentNumber = expression.match(/[\d.]*$/)[0];   // số đang gõ dở ở cuối biểu thức
-
-    if (currentNumber.includes('.')) {
-        return;                                     // mỗi số chỉ có một dấu chấm
-    }
-    expression += currentNumber === '' ? '0.' : '.';
-}
-
-function pressOperator(operator) {
-    if (expression === '' || expression.endsWith('(')) {
-        if (operator === '−') {
-            expression += '−';                      // dấu trừ đầu biểu thức: bắt đầu một số âm
+    if (/^\d$/.test(key)) {
+        expr += times + key;
+    } else if (key === '.') {
+        const number = times ? '' : expr.match(/[\d.]*$/)[0];
+        if (!number.includes('.')) {    // mỗi số chỉ có một dấu chấm
+            expr += times + (number ? '.' : '0.');
         }
-        return;
-    }
-    if (expression.endsWith('−')) {
-        return;                                     // đang chờ gõ số âm, bỏ qua phép tính khác
-    }
-    if (/ [+−×÷] $/.test(expression)) {
-        expression = expression.slice(0, -3);       // bấm hai phép tính liền nhau: lấy phép tính sau
-    }
-    expression += ` ${operator} `;
-}
-
-function pressPercent() {
-    if (/[\d)]$/.test(expression)) {
-        expression += '%';
+    } else if (key === '%') {
+        expr += /[\d)]$/.test(expr) ? '%' : '';
+    } else if (key === '()') {
+        // Đang mở ngoặc và vừa xong một giá trị thì đóng, còn lại thì mở
+        const open = expr.split('(').length - expr.split(')').length;
+        expr += open > 0 && afterValue ? ')' : (afterValue ? ' × (' : '(');
+    } else if (expr === '' || expr.endsWith('(')) {
+        expr += key === '−' ? '−' : '';   // dấu trừ đứng đầu: số âm
+    } else if (!expr.endsWith('−')) {
+        expr = expr.replace(/ [+−×÷] $/, '') + ` ${key} `;  // hai phép tính liền nhau: lấy phép sau
     }
 }
 
-// Một nút "( )" dùng cho cả hai dấu: đang có ngoặc mở và vừa gõ xong một số thì đóng ngoặc, còn lại thì mở ngoặc
-function pressParentheses() {
-    if (countOpenParentheses() > 0 && /[\d.)%]$/.test(expression)) {
-        expression += ')';
-    } else {
-        addImplicitMultiply();
-        expression += '(';
-    }
-}
-
-function pressEquals() {
-    if (expression === '') {
-        return;
-    }
-    result = formatResult(calculate(expression));
-    justEvaluated = true;
-}
-
-function clearAll() {
-    expression = '';
-    result = '0';
-    justEvaluated = false;
-}
-
-// ====================================================================
-// PHẦN 3 - NHẬN PHÍM VÀ CẬP NHẬT MÀN HÌNH
-// ====================================================================
-
-function render() {
-    expressionLine.textContent = expression;
-    resultLine.textContent = result;
-}
-
+// ===== Xử lý một phím, cập nhật màn hình =====
 function handleKey(key) {
     if (key === 'C') {
-        clearAll();
+        expr = '';
+        result = '0';
+        justEvaluated = false;
     } else if (key === '=') {
-        pressEquals();
+        if (expr !== '') {
+            result = formatResult(calculate(expr));
+            justEvaluated = true;
+        }
     } else {
-        // Vừa bấm "=" xong: gõ phép tính thì tính tiếp từ kết quả cũ, gõ phím khác thì bắt đầu biểu thức mới
+        // Vừa bấm "=": gõ phép tính thì tính tiếp từ kết quả cũ, phím khác thì bắt đầu lại
         if (justEvaluated) {
-            const isOperator = '+−×÷%'.includes(key);
-            expression = isOperator && result !== 'Lỗi' ? result : '';
+            expr = '+−×÷%'.includes(key) && result !== 'Lỗi' ? result : '';
             result = '0';
             justEvaluated = false;
         }
-
-        if (/^\d$/.test(key)) {
-            pressDigit(key);
-        } else if (key === '.') {
-            pressDot();
-        } else if (key === '%') {
-            pressPercent();
-        } else if (key === '()') {
-            pressParentheses();
-        } else {
-            pressOperator(key);
-        }
+        press(key);
     }
-    render();
+    expressionLine.textContent = expr;
+    resultLine.textContent = result;
 }
 
-// Bấm chuột vào bàn phím: một trình lắng nghe chung cho cả 19 nút
+// Bấm chuột: một trình lắng nghe chung cho 19 nút
 keypad.addEventListener('click', (event) => {
     const button = event.target.closest('button');
-
     if (button) {
         handleKey(button.dataset.key);
     }
 });
 
-// Gõ bàn phím máy tính: số, + - * / % ( ) . Enter (=), Esc hoặc C (xóa)
+// Gõ bàn phím; bỏ qua phím tắt Ctrl, Alt
 document.addEventListener('keydown', (event) => {
-    if (event.ctrlKey || event.metaKey || event.altKey) {
-        return;                     // giữ nguyên các phím tắt của trình duyệt như Ctrl + C, Ctrl + R
-    }
     const key = KEYBOARD_KEYS[event.key] || event.key;
-    const button = [...keypad.querySelectorAll('button')].find((item) => item.dataset.key === key);
+    const hasButton = [...keypad.children].some((button) => button.dataset.key === key);
 
-    if (button) {
+    if (hasButton && !event.ctrlKey && !event.metaKey && !event.altKey) {
         event.preventDefault();     // không để Enter bấm lại nút đang được chọn
         handleKey(key);
     }
 });
-
-render();
