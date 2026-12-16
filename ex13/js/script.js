@@ -45,7 +45,7 @@ function showGreeting(hour) {
 }
 
 // Cập nhật đồng hồ theo giờ : phút : giây hiện tại
-function capNhat() {
+function tick() {
     const now = new Date();
 
     showNumber(now.getHours(), hourTens, hourUnits);
@@ -54,5 +54,5 @@ function capNhat() {
     showGreeting(now.getHours());
 }
 
-capNhat();                      // hiện giờ ngay khi mở trang
-setInterval(capNhat, 1000);     // sau đó cứ mỗi giây đồng hồ tự nhảy một lần
+tick();                      // hiện giờ ngay khi mở trang
+setInterval(tick, 1000);     // sau đó cứ mỗi giây đồng hồ tự nhảy một lần
