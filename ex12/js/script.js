@@ -73,6 +73,11 @@ function printCalendar() {
     monthLine.textContent = `Tháng ${month}`;
     dayLine.textContent = day;
     weekdayLine.textContent = weekdayFormatter.format(date);    // tự tính thứ trong tuần
+
+    // Chạy lại hiệu ứng hiện dần để người dùng thấy tờ lịch vừa đổi
+    calendar.classList.remove('cap-nhat');
+    void calendar.offsetWidth;      // buộc trình duyệt tính lại bố cục, nhờ đó hiệu ứng chạy lại từ đầu
+    calendar.classList.add('cap-nhat');
 }
 
 // ===== Gắn sự kiện =====
