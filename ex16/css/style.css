@@ -214,3 +214,19 @@ li.done .ten-viec {
         --color-muted: CanvasText;
     }
 }
+
+/* Bản in: bỏ nền, bóng và các nút bấm */
+@media print {
+    body {
+        background: none;
+    }
+
+    .ung-dung {
+        box-shadow: none;
+    }
+
+    .thanh-nhap,
+    .nut-xoa {
+        display: none;
+    }
+}
