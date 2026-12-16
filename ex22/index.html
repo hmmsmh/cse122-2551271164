@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bài 22 - Chuyển đổi giao diện Sáng / Tối: bảng màu khai báo bằng biến CSS, nút gạt dùng JavaScript thêm hoặc bỏ class toi trên body.">
+    <meta name="description" content="Bài 22 - Chuyển đổi giao diện Sáng / Tối: bảng màu khai báo bằng biến CSS, nút gạt dùng JavaScript thêm hoặc bỏ class dark trên body.">
     <meta name="author" content="Vũ Gia Huy">
     <meta name="theme-color" content="#2563eb">
     <meta name="color-scheme" content="light dark">
@@ -17,21 +17,21 @@
     <main class="page">
 
         <!-- Thanh đầu trang: tiêu đề bên trái, nút gạt bên phải -->
-        <header class="thanh-dau">
+        <header class="topbar">
             <h1>Chế độ Tối / Sáng</h1>
-            <!-- Nút gạt hình viên thuốc: JavaScript bấm vào sẽ thêm hoặc bỏ class "toi" trên <body> -->
-            <button type="button" class="cong-gat" role="switch" aria-checked="false" aria-label="Bật chế độ tối"></button>
+            <!-- Nút gạt hình viên thuốc: JavaScript bấm vào sẽ thêm hoặc bỏ class "dark" trên <body> -->
+            <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Bật chế độ tối"></button>
         </header>
 
         <!-- Các thẻ thông tin: mọi màu đều lấy từ biến CSS nên tự đổi theo chế độ -->
         <article class="card">
             <h2>Biến CSS (CSS Variables)</h2>
-            <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+            <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.dark</code>.</p>
         </article>
 
         <article class="card">
             <h2>Chuyển đổi bằng JavaScript</h2>
-            <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+            <p>Nút gạt thêm/bỏ class <code>.dark</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
         </article>
 
         <article class="card">
