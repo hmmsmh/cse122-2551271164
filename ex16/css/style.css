@@ -2,16 +2,16 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-purple: #6d28d9;        /* nền tiêu đề, nút Thêm, ô đánh dấu đã xong */
-    --color-purple-light: #a78bfa;  /* viền ô đánh dấu */
-    --color-line: #ede9fe;          /* đường kẻ giữa các dòng */
-    --color-input-line: #d6d1e7;    /* viền ô nhập */
+    --color-purple: #6d28d9;
+    --color-purple-light: #a78bfa;
+    --color-line: #ede9fe;
+    --color-input-line: #d6d1e7;
     --color-white: #FFFFFF;
-    --color-page: #f6f7fb;          /* nền trang */
-    --color-done: #9ca3af;          /* chữ của việc đã hoàn thành */
-    --color-delete-bg: #fde2e2;     /* nền nút Xoá */
-    --color-delete-text: #b91c1c;   /* chữ nút Xoá */
-    --color-muted: #6b7280;         /* chữ dòng thống kê */
+    --color-page: #f6f7fb;
+    --color-done: #9ca3af;
+    --color-delete-bg: #fde2e2;
+    --color-delete-text: #b91c1c;
+    --color-muted: #6b7280;
 }
 
 body {
@@ -25,9 +25,9 @@ body {
 .ung-dung {
     box-sizing: border-box;
     width: 600px;
-    max-width: calc(100% - 32px);   /* màn hình hẹp: khung co lại, chừa lề hai bên */
+    max-width: calc(100% - 32px);
     margin: 24px auto;
-    overflow: hidden;               /* cắt nền tím của tiêu đề theo góc bo */
+    overflow: hidden;
     background-color: var(--color-white);
     border-radius: 12px;
     box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
@@ -61,7 +61,7 @@ header p {
 
 .thanh-nhap input {
     flex: 1;
-    min-width: 0;                   /* cho phép ô nhập co lại trên màn hình hẹp */
+    min-width: 0;
     padding: 11px 14px;
     border: 1px solid var(--color-input-line);
     border-radius: 8px;
@@ -101,13 +101,13 @@ li {
     gap: 12px;
     padding: 11px 0;
     border-bottom: 1px dashed var(--color-line);
-    cursor: pointer;                /* bấm vào cả dòng để đổi trạng thái */
+    cursor: pointer;
 }
 
 /* Ô đánh dấu vuông bo góc */
 .o-kiem {
     flex: none;
-    box-sizing: border-box;         /* 22px đã gồm cả viền */
+    box-sizing: border-box;
     width: 22px;
     height: 22px;
     padding: 0;
@@ -120,7 +120,7 @@ li {
 /* Tên việc chiếm phần giữa, đẩy nút Xoá sang phải */
 .ten-viec {
     flex: 1;
-    overflow-wrap: anywhere;        /* tên quá dài thì xuống dòng, không làm vỡ khung */
+    overflow-wrap: anywhere;
 }
 
 /* Việc đã hoàn thành: ô vuông tô tím #6d28d9, chữ gạch ngang và chuyển xám #9ca3af */
