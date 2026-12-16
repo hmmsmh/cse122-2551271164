@@ -152,3 +152,11 @@ body {
         font-size: 14px;
     }
 }
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-page: #0a0d10;
+    }
+}
