@@ -126,12 +126,12 @@ li {
 }
 
 /* Việc đã hoàn thành */
-li.done .checkbox {
+.done .checkbox {
     background-color: var(--color-purple);
     border-color: var(--color-purple);
 }
 
-li.done .task-name {
+.done .task-name {
     text-decoration: line-through;
     color: var(--color-done);
 }
