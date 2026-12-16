@@ -130,3 +130,11 @@ h1 {
         background: rgba(0, 0, 0, 0.85);
     }
 }
+
+/* Bản in: bỏ bóng, không cắt đôi ô ảnh */
+@media print {
+    .o-anh {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+}
