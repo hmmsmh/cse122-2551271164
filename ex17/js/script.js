@@ -1,7 +1,6 @@
 /* Bài 17 - Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) */
 'use strict';
 
-// ===== Lấy các phần tử cần dùng trên trang =====
 const form = document.querySelector('.the-dk');
 const nameInput = document.getElementById('full-name');
 const emailInput = document.getElementById('email');
@@ -9,12 +8,10 @@ const passwordInput = document.getElementById('password');
 const confirmInput = document.getElementById('confirm-password');
 const successMessage = document.getElementById('success-message');
 
-// Biểu thức chính quy kiểm tra email: phần tên, ký tự @, rồi tên miền có dấu chấm (ví dụ an.nv@tlu.edu.vn)
+// Email hợp lệ: phần tên, ký tự @, rồi tên miền có dấu chấm (ví dụ an.nv@tlu.edu.vn)
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-// ====================================================================
-// PHẦN 1 - LUẬT KIỂM TRA: mỗi hàm trả về lý do lỗi, hợp lệ thì trả về chuỗi rỗng
-// ====================================================================
+// ===== Luật kiểm tra: mỗi hàm trả về lý do lỗi, hợp lệ thì trả về chuỗi rỗng =====
 
 // 1. Họ và tên: không được để trống, tối thiểu 2 ký tự
 function checkName() {
@@ -43,7 +40,7 @@ function checkEmail() {
         return 'Email không hợp lệ (thiếu ký tự @)';
     }
 
-    const domain = value.slice(value.lastIndexOf('@') + 1);     // phần đứng sau ký tự @
+    const domain = value.slice(value.lastIndexOf('@') + 1);
     if (!/^[^\s.]+(\.[^\s.]+)+$/.test(domain)) {
         return 'Email không hợp lệ (thiếu tên miền)';
     }
@@ -77,9 +74,7 @@ const fields = [
     { input: confirmInput, check: checkConfirm }
 ];
 
-// ====================================================================
-// PHẦN 2 - PHẢN HỒI TRỰC QUAN: đổi viền ô nhập và dòng thông báo dưới ô
-// ====================================================================
+// ===== Phản hồi trực quan: đổi viền ô nhập và dòng thông báo dưới ô =====
 
 // Kiểm tra một trường rồi hiện kết quả; trả về true nếu trường đó hợp lệ
 function validateField(field) {
@@ -99,22 +94,19 @@ function validateField(field) {
     return isValid;
 }
 
-// ====================================================================
-// PHẦN 3 - GẮN SỰ KIỆN
-// ====================================================================
+// ===== Gắn sự kiện =====
 
 // Bấm nút Đăng ký: kiểm tra cả 4 trường
 form.addEventListener('submit', (event) => {
-    event.preventDefault();     // chặn gửi biểu mẫu, mọi việc kiểm tra làm ngay trên trình duyệt
+    event.preventDefault();     // không tải lại trang
 
-    const results = fields.map((field) => validateField(field));    // kiểm tra hết, không dừng ở lỗi đầu tiên
+    const results = fields.map(validateField);      // kiểm tra hết, không dừng ở lỗi đầu tiên
     const isFormValid = results.every((isValid) => isValid);
 
     successMessage.hidden = !isFormValid;
 
     if (!isFormValid) {
-        const firstInvalid = fields[results.indexOf(false)].input;
-        firstInvalid.focus();   // đưa con trỏ về ô sai đầu tiên để sửa
+        fields[results.indexOf(false)].input.focus();   // về ô sai đầu tiên để sửa
     }
 });
 
