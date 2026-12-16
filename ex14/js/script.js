@@ -1,7 +1,7 @@
 /* Bài 14 - Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" */
 'use strict';
 
-// ===== Mảng dữ liệu: mỗi kỳ quan là một đối tượng =====
+// Mảng dữ liệu: mỗi kỳ quan là một đối tượng
 // width, height là kích thước gốc của tệp ảnh, giúp trình duyệt giữ chỗ trước khi ảnh tải xong
 const wonders = [
     {
@@ -50,7 +50,7 @@ const wonders = [
 
 const grid = document.querySelector('.luoi-ky-quan');
 
-// ===== Dựng một thẻ <article class="the"> từ một đối tượng kỳ quan =====
+// Dựng một thẻ <article class="the"> từ một đối tượng kỳ quan
 function createCard(wonder, index) {
     const card = document.createElement('article');
     card.className = 'the';
@@ -75,5 +75,5 @@ function createCard(wonder, index) {
     return card;
 }
 
-// ===== Đổi mảng thành 6 thẻ rồi đặt vào lưới (thay luôn dòng thông báo noscript) =====
+// Đổi mảng thành 6 thẻ rồi đặt vào lưới (thay luôn dòng thông báo noscript)
 grid.replaceChildren(...wonders.map(createCard));

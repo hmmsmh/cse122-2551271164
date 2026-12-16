@@ -26,7 +26,7 @@ body {
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
-/* ===== Dải tiêu đề: nền #2E7D32, chữ #FFEB3B căn giữa ===== */
+/* Dải tiêu đề: nền #2E7D32, chữ #FFEB3B căn giữa */
 header {
     padding: 18px;
     background-color: var(--color-green);
@@ -39,7 +39,7 @@ header h1 {
     color: var(--color-yellow);
 }
 
-/* ===== Đoạn dẫn nhập: chữ #1b5e20, in nghiêng, viền dưới #e0e6df ===== */
+/* Đoạn dẫn nhập: chữ #1b5e20, in nghiêng, viền dưới #e0e6df */
 .dan-nhap {
     padding: 14px 24px;
     border-bottom: 1px solid var(--color-line);
@@ -47,7 +47,7 @@ header h1 {
     color: var(--color-dark-green);
 }
 
-/* ===== Lưới 6 kỳ quan: 3 cột bằng nhau, cách nhau 18px ===== */
+/* Lưới 6 kỳ quan: 3 cột bằng nhau, cách nhau 18px */
 .luoi-ky-quan {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -110,7 +110,7 @@ header h1 {
     }
 }
 
-/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
