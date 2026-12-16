@@ -62,9 +62,14 @@ h1 span {
     color: var(--color-orange);
 }
 
+/* Thẻ figure bọc ảnh: bỏ lề mặc định của trình duyệt */
+figure {
+    margin: 0;
+}
+
 /* Ảnh ở cột phải: rộng vừa cột, bo góc 8px */
 .columns img {
-    align-self: start;
+    display: block;
     width: 100%;
     height: auto;
     border-radius: 8px;
