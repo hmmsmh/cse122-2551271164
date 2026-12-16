@@ -6,6 +6,7 @@ const form = document.getElementById('form-lich');
 const dayInput = document.getElementById('day');
 const monthInput = document.getElementById('month');
 const yearInput = document.getElementById('year');
+const errorLine = document.getElementById('date-error');
 
 const calendar = document.getElementById('ket-qua');
 const yearLine = calendar.querySelector('.nam');
@@ -38,18 +39,32 @@ function isValidDate(day, month, year) {
     return date.getFullYear() === year && date.getMonth() === month - 1 && date.getDate() === day;
 }
 
+// ===== Trạng thái lỗi: ô Ngày viền đỏ và dòng thông báo dưới biểu mẫu =====
+function showError(message) {
+    errorLine.textContent = message;
+    errorLine.hidden = false;
+    dayInput.classList.add('invalid');
+    dayInput.setAttribute('aria-invalid', 'true');
+}
+
+function clearError() {
+    errorLine.hidden = true;
+    dayInput.classList.remove('invalid');
+    dayInput.removeAttribute('aria-invalid');
+}
+
 // ===== In tờ lịch theo 3 số đang có trong biểu mẫu =====
 function printCalendar() {
     const day = Number(dayInput.value);
     const month = Number(monthInput.value);
     const year = Number(yearInput.value);
 
-    // Ngày không có thật: báo lỗi ngay tại ô Ngày và giữ nguyên tờ lịch cũ
+    // Ngày không có thật: hiện trạng thái lỗi và giữ nguyên tờ lịch cũ
     if (!isValidDate(day, month, year)) {
-        dayInput.setCustomValidity(`Tháng ${month} năm ${year} không có ngày ${day}.`);
-        dayInput.reportValidity();
+        showError(`Tháng ${month} năm ${year} không có ngày ${day}.`);
         return;
     }
+    clearError();
 
     // Tháng trong Date đếm từ 0 (tháng 1 là 0) nên phải trừ 1
     const date = new Date(year, month - 1, day);
@@ -67,10 +82,8 @@ form.addEventListener('submit', (event) => {
     printCalendar();
 });
 
-// Người dùng sửa số thì xóa thông báo lỗi cũ để được in lại
-form.addEventListener('input', () => {
-    dayInput.setCustomValidity('');
-});
+// Người dùng sửa số thì bỏ trạng thái lỗi cũ
+form.addEventListener('input', clearError);
 
 // ===== Chạy lần đầu khi mở trang =====
 showGreeting();

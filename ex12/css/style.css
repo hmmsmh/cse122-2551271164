@@ -10,6 +10,7 @@
     --color-input-line: #BDBDBD;                /* viền ô nhập */
     --color-button: #546E7A;                    /* nền nút In lịch */
     --color-button-hover: #455A64;              /* nền nút khi rê chuột */
+    --color-error-bg: #FDECEA;                  /* nền ô nhập sai */
 }
 
 /* Nền trang: ảnh Nen.gif lặp kín màn hình */
@@ -105,6 +106,20 @@ body {
 
 #form-lich button:hover {
     background-color: var(--color-button-hover);
+}
+
+/* Ô Ngày nhập sai: viền đỏ, nền hồng nhạt */
+#form-lich input.invalid {
+    border-color: var(--color-red);
+    background-color: var(--color-error-bg);
+}
+
+/* Dòng báo lỗi nằm cố định dưới biểu mẫu */
+.error {
+    margin: 12px 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: var(--color-red);
 }
 
 /* Màn hình hẹp hơn khung: khung co theo màn hình, biểu mẫu được phép xuống dòng */
