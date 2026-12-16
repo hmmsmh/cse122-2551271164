@@ -160,3 +160,9 @@ body {
         --color-page: #0a0d10;
     }
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--color-white);
+    outline-offset: 2px;
+}
