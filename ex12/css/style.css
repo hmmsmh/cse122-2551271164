@@ -5,6 +5,7 @@
     --color-red: #C62828;
     --color-blue: #1565C0;
     --color-white: #FFFFFF;
+    --color-paper: #FFFFFF;
     --color-card: rgba(255, 255, 255, 0.94);
     --color-line: #ccc;
     --color-input-line: #BDBDBD;
@@ -36,7 +37,7 @@ body {
 /* ===== Tờ lịch bloc: viền 1px solid #ccc, nền #FFFFFF ===== */
 .to-lich {
     padding: 16px;
-    background-color: var(--color-white);
+    background-color: var(--color-paper);
     border: 1px solid var(--color-line);
     border-radius: 8px;
 }
@@ -143,5 +144,24 @@ body {
 
     #form-lich {
         flex-wrap: wrap;
+    }
+}
+
+/* ===== Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --color-red: #EF9A9A;
+        --color-blue: #90CAF9;
+        --color-paper: #1E293B;
+        --color-card: rgba(15, 23, 42, 0.94);
+        --color-line: #475569;
+        --color-input-line: #64748B;
+        --color-error-bg: #4C1D1D;
+    }
+
+    /* Phủ một lớp tối lên ảnh nền để hoa văn không chói */
+    body {
+        background-image: linear-gradient(rgba(2, 6, 23, 0.82), rgba(2, 6, 23, 0.82)), url("../images/Nen.gif");
     }
 }
