@@ -1,7 +1,7 @@
 /* Bài 12 - Ứng dụng In lịch tờ theo Ngày - Tháng - Năm */
 'use strict';
 
-// ===== Lấy các phần tử cần dùng trên trang =====
+// Lấy các phần tử cần dùng trên trang
 const form = document.getElementById('form-lich');
 const dayInput = document.getElementById('day');
 const monthInput = document.getElementById('month');
@@ -19,7 +19,7 @@ const greeting = document.getElementById('loi-chao');
 // Bộ định dạng tên thứ bằng tiếng Việt, ví dụ "Thứ Năm"
 const weekdayFormatter = new Intl.DateTimeFormat('vi-VN', { weekday: 'long' });
 
-// ===== Lời chào theo giờ thực tế của máy tính =====
+// Lời chào theo giờ thực tế của máy tính
 function showGreeting() {
     const hour = new Date().getHours();
 
@@ -32,14 +32,14 @@ function showGreeting() {
     }
 }
 
-// ===== Ngày có thật hay không =====
+// Ngày có thật hay không
 // Ngày không có thật (ví dụ 31/2) thì Date tự nhảy sang tháng sau nên ba giá trị không còn khớp
 function isValidDate(day, month, year) {
     const date = new Date(year, month - 1, day);
     return date.getFullYear() === year && date.getMonth() === month - 1 && date.getDate() === day;
 }
 
-// ===== Trạng thái lỗi: ô Ngày viền đỏ và dòng thông báo dưới biểu mẫu =====
+// Trạng thái lỗi: ô Ngày viền đỏ và dòng thông báo dưới biểu mẫu
 function showError(message) {
     errorLine.textContent = message;
     errorLine.hidden = false;
@@ -53,7 +53,7 @@ function clearError() {
     dayInput.removeAttribute('aria-invalid');
 }
 
-// ===== In tờ lịch theo 3 số đang có trong biểu mẫu =====
+// In tờ lịch theo 3 số đang có trong biểu mẫu
 function printCalendar() {
     const day = Number(dayInput.value);
     const month = Number(monthInput.value);
@@ -80,7 +80,7 @@ function printCalendar() {
     calendar.classList.add('cap-nhat');
 }
 
-// ===== Gắn sự kiện =====
+// Gắn sự kiện
 // Bấm nút "In lịch" (hoặc nhấn Enter) sẽ phát sự kiện submit của biểu mẫu
 form.addEventListener('submit', (event) => {
     event.preventDefault();     // chặn trình duyệt tải lại trang
@@ -90,6 +90,6 @@ form.addEventListener('submit', (event) => {
 // Người dùng sửa số thì bỏ trạng thái lỗi cũ
 form.addEventListener('input', clearError);
 
-// ===== Chạy lần đầu khi mở trang =====
+// Chạy lần đầu khi mở trang
 showGreeting();
 printCalendar();
