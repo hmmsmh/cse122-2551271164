@@ -208,3 +208,14 @@ h1 {
         display: none;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #4f46e5;
+    color: #ffffff;
+}
+
+/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+.btn {
+    touch-action: manipulation;
+}
