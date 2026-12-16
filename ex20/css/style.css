@@ -37,7 +37,7 @@ body {
 }
 
 /* Dòng chữ nghệ thuật: in nghiêng, màu vàng ánh kim chuyển sắc */
-.chu-anh-kim {
+.metallic-text {
     display: inline-block;
     margin: 14px 0 0;
     font-size: 28px;
