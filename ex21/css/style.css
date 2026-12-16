@@ -216,3 +216,14 @@ body {
         display: none;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #C62828;
+    color: #ffffff;
+}
+
+/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+.menu a {
+    touch-action: manipulation;
+}
