@@ -150,3 +150,9 @@ input.ok {
         --color-muted: #a8a29e;
     }
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--color-orange);
+    outline-offset: 2px;
+}
