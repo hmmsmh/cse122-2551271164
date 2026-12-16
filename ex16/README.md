@@ -1,0 +1,64 @@
+# Bài 16 – Danh sách việc cần làm (To-do List)
+
+Thêm việc, đánh dấu hoàn thành và xoá việc; dòng thống kê tự đếm số việc chưa xong. Bài thuộc môn CSE122 – Phát triển ứng dụng Web cơ bản, Trường Đại học Thủy lợi.
+
+Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex16/>
+
+## Kỹ thuật chính
+
+- Mảng trạng thái `tasks` gồm các đối tượng `{ id, name, done }`.
+- DOM API `createElement`, `append`, `remove`, `classList.toggle`; nội dung ghi bằng `textContent`.
+- Dùng `<form>` với sự kiện `submit` nên bấm **Thêm** hay nhấn Enter đều được; một trình lắng nghe `click` chung cho cả danh sách.
+
+## Cấu trúc thư mục
+
+```text
+ex16/
+├── index.html
+├── css/style.css
+├── js/script.js
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/hmmsmh/cse122-2551271164.git
+cd cse122-2551271164
+npm start
+```
+
+Mở `localhost:3000/ex16/` trên trình duyệt, hoặc mở `ex16/index.html` bằng Live Server của VS Code.
+
+## Cách sử dụng
+
+1. Gõ tên việc rồi bấm **Thêm** hoặc nhấn Enter.
+2. Bấm vào một dòng để đánh dấu hoàn thành, bấm lần nữa để bỏ đánh dấu.
+3. Bấm **Xoá** để xoá việc khỏi danh sách.
+
+Đoạn mã tiêu biểu, trích từ `js/script.js`:
+
+```js
+function updateCounter() {
+    const remaining = tasks.filter((task) => !task.done).length;
+    counter.textContent = `Còn ${remaining} việc chưa hoàn thành`;
+}
+```
+
+## Ảnh chụp giao diện
+
+![Giao diện Bài 16](../docs/ex16-preview.jpg)
+
+## Đã kiểm tra
+
+- [x] Màu sắc, kích thước và bố cục theo đúng đặc tả của đề.
+- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Có chế độ tối, tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
+
+## Tác giả
+
+- **Họ và tên:** Vũ Gia Huy
+- **MSSV:** 2551271164
+- **Email:** 2551271164@e.tlu.edu.vn
+- **Repository:** <https://github.com/hmmsmh/cse122-2551271164>
