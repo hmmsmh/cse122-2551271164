@@ -38,7 +38,7 @@ h1 {
 }
 
 /* ===== Lưới ảnh 3 cột, cách nhau 16px ===== */
-.luoi-anh {
+.gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
@@ -82,7 +82,7 @@ h1 {
 
 /* Máy tính bảng: 2 cột */
 @media (max-width: 768px) {
-    .luoi-anh {
+    .gallery {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -93,7 +93,7 @@ h1 {
         font-size: 22px;
     }
 
-    .luoi-anh {
+    .gallery {
         grid-template-columns: 1fr;
     }
 }
