@@ -191,13 +191,13 @@ li.done .ten-viec {
     }
 }
 
-/* Viền nhận biết khi điều khiển bằng bàn phím */
+/* Viền focus cho bàn phím */
 :focus-visible {
     outline: 3px solid var(--color-purple-light);
     outline-offset: 2px;
 }
 
-/* Giảm chuyển động theo cài đặt của máy: không chạy hiệu ứng chuyển tiếp nào */
+/* Giảm chuyển động theo cài đặt của máy */
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none;
@@ -205,7 +205,7 @@ li.done .ten-viec {
     }
 }
 
-/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+/* Tương phản cao theo cài đặt của máy */
 @media (prefers-contrast: more) {
     :root {
         --color-line: CanvasText;
@@ -215,7 +215,7 @@ li.done .ten-viec {
     }
 }
 
-/* Bản in: bỏ nền, bóng và các nút bấm */
+/* Bản in */
 @media print {
     body {
         background: none;
@@ -231,13 +231,13 @@ li.done .ten-viec {
     }
 }
 
-/* Màu vùng chữ được bôi chọn */
+/* Màu chữ được bôi chọn */
 ::selection {
     background-color: #6d28d9;
     color: #ffffff;
 }
 
-/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
+/* Chạm nhanh không phóng to trang */
 button,
 input,
 li {
