@@ -113,3 +113,9 @@ code {
     font-size: 13px;
     opacity: 0.7;
 }
+
+/* Viền nhận biết khi điều khiển bằng bàn phím */
+:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 2px;
+}
