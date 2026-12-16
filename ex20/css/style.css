@@ -174,3 +174,11 @@ body {
         transition: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    :root {
+        --color-button-line: #ffffff;
+        --color-text: #ffffff;
+    }
+}
