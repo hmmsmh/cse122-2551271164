@@ -157,3 +157,9 @@ aside ul {
         break-inside: avoid;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #E65100;
+    color: #ffffff;
+}
