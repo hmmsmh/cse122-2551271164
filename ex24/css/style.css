@@ -187,3 +187,12 @@ h1 {
         transition: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    :root {
+        --color-line: CanvasText;
+        --color-text: CanvasText;
+        --color-muted: CanvasText;
+    }
+}
