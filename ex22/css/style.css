@@ -130,3 +130,14 @@ code {
         transition: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    .the {
+        border-width: 2px;
+    }
+
+    .ghi-chu {
+        opacity: 1;
+    }
+}
