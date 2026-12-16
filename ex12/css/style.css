@@ -2,15 +2,15 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-red: #C62828;                       /* chữ Năm, số ngày, lời chào */
-    --color-blue: #1565C0;                      /* chữ Tháng, chữ Thứ, viền biểu mẫu */
-    --color-white: #FFFFFF;                     /* nền tờ lịch, chữ trên nút */
-    --color-card: rgba(255, 255, 255, 0.94);    /* nền khung chính */
-    --color-line: #ccc;                         /* viền tờ lịch */
-    --color-input-line: #BDBDBD;                /* viền ô nhập */
-    --color-button: #546E7A;                    /* nền nút In lịch */
-    --color-button-hover: #455A64;              /* nền nút khi rê chuột */
-    --color-error-bg: #FDECEA;                  /* nền ô nhập sai */
+    --color-red: #C62828;
+    --color-blue: #1565C0;
+    --color-white: #FFFFFF;
+    --color-card: rgba(255, 255, 255, 0.94);
+    --color-line: #ccc;
+    --color-input-line: #BDBDBD;
+    --color-button: #546E7A;
+    --color-button-hover: #455A64;
+    --color-error-bg: #FDECEA;
 }
 
 /* Nền trang: ảnh Nen.gif lặp kín màn hình */
@@ -25,12 +25,12 @@ body {
 /* Khung chính: rộng 420px, nền rgba(255,255,255,0.94), bo góc 10px, đổ bóng */
 .khung-bai {
     width: 420px;
-    margin: 40px auto;                          /* căn giữa khung theo chiều ngang */
+    margin: 40px auto;
     padding: 22px;
     background-color: var(--color-card);
     border-radius: 10px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
-    text-align: center;                         /* mọi dòng chữ trong khung đều căn giữa */
+    text-align: center;
 }
 
 /* ===== Tờ lịch bloc: viền 1px solid #ccc, nền #FFFFFF ===== */
@@ -100,7 +100,7 @@ body {
     padding: 5px 4px;
     border: 1px solid var(--color-input-line);
     border-radius: 4px;
-    font: inherit;                              /* dùng chung phông với biểu mẫu */
+    font: inherit;
     text-align: center;
 }
 
