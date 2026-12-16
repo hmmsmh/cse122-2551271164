@@ -2,10 +2,10 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-clock: #000000;         /* nền khung đồng hồ */
-    --color-red: #c62828;           /* chữ lời chào */
-    --color-white: #FFFFFF;         /* nền lời chào */
-    --color-page: #f2f2f2;          /* nền trang */
+    --color-clock: #000000;
+    --color-red: #c62828;
+    --color-white: #FFFFFF;
+    --color-page: #f2f2f2;
 }
 
 body {
@@ -13,7 +13,7 @@ body {
     background-color: var(--color-page);
     /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
-    text-align: center;             /* đưa khung chính ra giữa trang */
+    text-align: center;
 }
 
 /* Khung chính: rộng vừa bằng khung đồng hồ */
@@ -36,7 +36,7 @@ body {
 .dong-ho img {
     width: auto;
     height: 52px;
-    image-rendering: pixelated;     /* ảnh gốc chỉ 16 x 21 px, phóng to vẫn giữ nét từng điểm ảnh */
+    image-rendering: pixelated;
 }
 
 /* Dấu hai chấm nhấp nháy: nửa giây hiện, nửa giây ẩn */
