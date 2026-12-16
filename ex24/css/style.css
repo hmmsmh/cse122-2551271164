@@ -135,6 +135,7 @@ h1 {
     color: var(--color-title);
     cursor: pointer;
     transition: filter 0.2s ease;
+    touch-action: manipulation;
 }
 
 .btn:hover {
@@ -213,9 +214,4 @@ h1 {
 ::selection {
     background-color: #4f46e5;
     color: #ffffff;
-}
-
-/* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
-.btn {
-    touch-action: manipulation;
 }
