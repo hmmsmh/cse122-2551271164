@@ -164,3 +164,13 @@ input.ok {
         animation: none;
     }
 }
+
+/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+@media (prefers-contrast: more) {
+    :root {
+        --color-card-line: CanvasText;
+        --color-input-line: CanvasText;
+        --color-label: CanvasText;
+        --color-muted: CanvasText;
+    }
+}
