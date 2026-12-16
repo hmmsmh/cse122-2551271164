@@ -15,14 +15,14 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Bản đồ vùng: banner trên, menu - main - qc dưới */
+/* Bản đồ vùng: banner trên, menu - main - ads dưới */
 .layout {
     display: grid;
     grid-template-columns: 200px 1fr 160px;
     grid-template-rows: auto 1fr;
     grid-template-areas:
         "banner banner banner"
-        "menu   main   qc";
+        "menu   main   ads";
     min-height: 100vh;
 }
 
@@ -116,8 +116,8 @@ body {
 }
 
 /* Vùng 4 - Cột quảng cáo 160px */
-.qc {
-    grid-area: qc;
+.ads {
+    grid-area: ads;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -126,7 +126,7 @@ body {
     background-color: var(--color-surface);
 }
 
-.qc img {
+.ads img {
     max-width: 100%;
     height: auto;
     border: 1px solid var(--color-line);
@@ -149,7 +149,7 @@ body {
             "banner"
             "menu"
             "main"
-            "qc";
+            "ads";
     }
 
     .banner h1 {
@@ -161,7 +161,7 @@ body {
     }
 
     /* 2 ảnh quảng cáo nằm cạnh nhau */
-    .qc {
+    .ads {
         flex-direction: row;
         justify-content: center;
         align-items: flex-start;
@@ -213,7 +213,7 @@ body {
     }
 
     .menu,
-    .qc {
+    .ads {
         display: none;
     }
 }
