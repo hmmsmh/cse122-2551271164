@@ -39,7 +39,7 @@ cse122-2551271164/
 │   ├── css/style.css
 │   ├── js/script.js   # bài có JavaScript
 │   └── images/
-├── screenshots/       # ảnh chụp giao diện
+├── docs/              # ảnh chụp giao diện exNN-preview.jpg
 ├── package.json
 └── README.md
 ```
@@ -48,10 +48,10 @@ cse122-2551271164/
 
 | | | | | | |
 |-|-|-|-|-|-|
-| ![ex01](screenshots/ex01.jpg) | ![ex02](screenshots/ex02.jpg) | ![ex03](screenshots/ex03.jpg) | ![ex04](screenshots/ex04.jpg) | ![ex05](screenshots/ex05.jpg) | ![ex06](screenshots/ex06.jpg) |
-| ![ex07](screenshots/ex07.jpg) | ![ex08](screenshots/ex08.jpg) | ![ex09](screenshots/ex09.jpg) | ![ex10](screenshots/ex10.jpg) | ![ex11](screenshots/ex11.jpg) | ![ex12](screenshots/ex12.jpg) |
-| ![ex13](screenshots/ex13.jpg) | ![ex14](screenshots/ex14.jpg) | ![ex15](screenshots/ex15.jpg) | ![ex16](screenshots/ex16.jpg) | ![ex17](screenshots/ex17.jpg) | ![ex18](screenshots/ex18.jpg) |
-| ![ex19](screenshots/ex19.jpg) | ![ex20](screenshots/ex20.jpg) | ![ex21](screenshots/ex21.jpg) | ![ex22](screenshots/ex22.jpg) | ![ex23](screenshots/ex23.jpg) | ![ex24](screenshots/ex24.jpg) |
+| ![ex01](docs/ex01-preview.jpg) | ![ex02](docs/ex02-preview.jpg) | ![ex03](docs/ex03-preview.jpg) | ![ex04](docs/ex04-preview.jpg) | ![ex05](docs/ex05-preview.jpg) | ![ex06](docs/ex06-preview.jpg) |
+| ![ex07](docs/ex07-preview.jpg) | ![ex08](docs/ex08-preview.jpg) | ![ex09](docs/ex09-preview.jpg) | ![ex10](docs/ex10-preview.jpg) | ![ex11](docs/ex11-preview.jpg) | ![ex12](docs/ex12-preview.jpg) |
+| ![ex13](docs/ex13-preview.jpg) | ![ex14](docs/ex14-preview.jpg) | ![ex15](docs/ex15-preview.jpg) | ![ex16](docs/ex16-preview.jpg) | ![ex17](docs/ex17-preview.jpg) | ![ex18](docs/ex18-preview.jpg) |
+| ![ex19](docs/ex19-preview.jpg) | ![ex20](docs/ex20-preview.jpg) | ![ex21](docs/ex21-preview.jpg) | ![ex22](docs/ex22-preview.jpg) | ![ex23](docs/ex23-preview.jpg) | ![ex24](docs/ex24-preview.jpg) |
 
 ## Danh sách bài tập
 
