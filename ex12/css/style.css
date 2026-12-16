@@ -186,3 +186,19 @@ body {
         --color-input-line: CanvasText;
     }
 }
+
+/* Bản in: bỏ nền, bóng và biểu mẫu */
+@media print {
+    body {
+        background: none;
+    }
+
+    .khung-bai {
+        box-shadow: none;
+    }
+
+    #form-lich,
+    .error {
+        display: none;
+    }
+}
