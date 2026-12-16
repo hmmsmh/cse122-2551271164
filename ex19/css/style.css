@@ -92,3 +92,11 @@ h1 {
     outline: 3px solid var(--color-orange);
     outline-offset: 2px;
 }
+
+/* Giảm chuyển động theo cài đặt của máy: không chạy hiệu ứng chuyển tiếp nào */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none;
+        animation: none;
+    }
+}
