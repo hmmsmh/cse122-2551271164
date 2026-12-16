@@ -2,10 +2,10 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-page: #f8fafc;          /* nền trang */
-    --color-title: #0f172a;         /* tiêu đề */
-    --color-muted: #64748b;         /* dòng mô tả */
-    --color-white: #FFFFFF;         /* chữ trên lớp phủ */
+    --color-page: #f8fafc;
+    --color-title: #0f172a;
+    --color-muted: #64748b;
+    --color-white: #FFFFFF;
 }
 
 body {
@@ -46,20 +46,20 @@ h1 {
 
 /* ===== Mỗi ô ảnh: bo góc 12px, đổ bóng mềm ===== */
 .o-anh {
-    position: relative;             /* làm mốc để đặt lớp phủ ở đáy ô */
-    margin: 0;                      /* xóa lề mặc định của thẻ figure */
-    overflow: hidden;               /* ảnh phóng to bị cắt gọn trong khung, không tràn ra ngoài */
+    position: relative;
+    margin: 0;
+    overflow: hidden;
     border-radius: 12px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 /* Ảnh cao 180px, cắt vừa khung nên không bị méo */
 .o-anh img {
-    display: block;                 /* xóa khe hở dưới đáy ảnh */
+    display: block;
     width: 100%;
     height: 180px;
     object-fit: cover;
-    transition: transform 0.4s ease;    /* phóng to và thu về đều mượt */
+    transition: transform 0.4s ease;
 }
 
 /* Rê chuột vào ô ảnh: ảnh phóng to 1.12 lần */
