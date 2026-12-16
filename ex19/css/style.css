@@ -19,7 +19,7 @@ body {
 }
 
 /* ===== Bố cục 2 cột: ảnh trái 300px, chữ phải chiếm phần còn lại ===== */
-.bo-cuc {
+.layout {
     display: grid;
     grid-template-columns: 300px 1fr;
     gap: 20px;
@@ -30,7 +30,7 @@ body {
 }
 
 /* Cột trái: ảnh đồi cát bo góc 8px và có bóng đổ */
-.bo-cuc img {
+.layout img {
     width: 100%;
     height: auto;
     border-radius: 8px;
@@ -48,33 +48,33 @@ h1 {
 }
 
 /* ===== Khung nội dung: viền 2px dashed #E07B00, bo góc 8px ===== */
-.khung-noi-dung {
+.content-box {
     padding: 18px 20px;
     border: 2px dashed var(--color-orange);
     border-radius: 8px;
 }
 
-.khung-noi-dung p {
+.content-box p {
     margin: 0 0 12px;
     text-align: justify;
 }
 
-.khung-noi-dung p:last-child {
+.content-box p:last-child {
     margin-bottom: 0;
 }
 
 /* Từ khóa địa danh: chữ đỏ #C62828, in đậm */
-.khung-noi-dung strong {
+.content-box strong {
     color: var(--color-red);
 }
 
 /* Máy tính bảng và điện thoại: xếp thành 1 cột, ảnh nằm trên */
 @media (max-width: 640px) {
-    .bo-cuc {
+    .layout {
         grid-template-columns: 1fr;
     }
 
-    .bo-cuc img {
+    .layout img {
         max-width: 300px;
     }
 }
@@ -108,18 +108,18 @@ h1 {
         text-shadow: none;
     }
 
-    .khung-noi-dung {
+    .content-box {
         border-width: 3px;
     }
 }
 
 /* Bản in: bỏ bóng, không cắt đôi khung nội dung */
 @media print {
-    .bo-cuc img {
+    .layout img {
         box-shadow: none;
     }
 
-    .khung-noi-dung {
+    .content-box {
         break-inside: avoid;
     }
 }
