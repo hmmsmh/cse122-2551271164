@@ -113,3 +113,9 @@ body {
         animation: none;
     }
 }
+
+/* Màu vùng chữ được bôi chọn */
+::selection {
+    background-color: #c62828;
+    color: #ffffff;
+}
