@@ -6,6 +6,8 @@
     --color-title: #0f172a;
     --color-muted: #64748b;
     --color-white: #FFFFFF;
+    --color-shadow: rgba(0, 0, 0, 0.12);
+    --color-caption: rgba(0, 0, 0, 0.75);
 }
 
 body {
@@ -50,7 +52,7 @@ h1 {
     margin: 0;
     overflow: hidden;
     border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 20px var(--color-shadow);
     touch-action: manipulation;
 }
 
@@ -77,7 +79,7 @@ h1 {
     right: 0;
     bottom: 0;
     padding: 12px 14px 8px;
-    background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.75));
+    background: linear-gradient(to bottom, transparent, var(--color-caption));
     font-size: 15px;
     color: var(--color-white);
 }
@@ -130,7 +132,7 @@ h1 {
     }
 
     .caption {
-        background: rgba(0, 0, 0, 0.85);
+        background: var(--color-caption);
     }
 }
 
@@ -144,6 +146,6 @@ h1 {
 
 /* Màu vùng chữ được bôi chọn */
 ::selection {
-    background-color: #64748b;
-    color: #ffffff;
+    background-color: var(--color-title);
+    color: var(--color-page);
 }
