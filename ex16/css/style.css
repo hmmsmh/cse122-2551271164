@@ -13,6 +13,7 @@
     --color-delete-bg: #fde2e2;
     --color-delete-text: #b91c1c;
     --color-muted: #6b7280;
+    --shadow-app: 0 14px 34px rgba(0, 0, 0, 0.1);
 }
 
 body {
@@ -31,7 +32,7 @@ body {
     overflow: hidden;
     background-color: var(--color-surface);
     border-radius: 12px;
-    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow-app);
 }
 
 /* Thanh tiêu đề */
@@ -198,7 +199,7 @@ li {
     outline-offset: 2px;
 }
 
-/* Giảm chuyển động theo cài đặt của máy */
+/* Giảm chuyển động */
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none;
@@ -206,7 +207,7 @@ li {
     }
 }
 
-/* Tương phản cao theo cài đặt của máy */
+/* Tương phản cao */
 @media (prefers-contrast: more) {
     :root {
         --color-line: CanvasText;
@@ -234,8 +235,8 @@ li {
 
 /* Màu chữ được bôi chọn */
 ::selection {
-    background-color: #6d28d9;
-    color: #ffffff;
+    background-color: var(--color-purple);
+    color: var(--color-white);
 }
 
 /* Chạm nhanh không phóng to trang */
