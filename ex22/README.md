@@ -6,7 +6,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex22/>
 
 ## Kỹ thuật chính
 
-- 5 biến màu khai báo trong `:root` và ghi đè trong `.dark`.
+- 5 biến màu của đề khai báo trong `:root` và ghi đè trong `.dark`; chấm tròn dùng biến riêng `--color-knob`.
 - Nút gạt 64 × 32px là `<button role="switch">`; chấm tròn trượt bằng `transform: translateX(32px)`.
 - `classList.toggle('dark', isDark)`; trang bắt đầu ở chế độ Tối nếu máy đang dùng giao diện tối (`matchMedia`).
 - `transition` 0.3s cho màu nền, chữ và viền.
