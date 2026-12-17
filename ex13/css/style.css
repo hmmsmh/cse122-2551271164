@@ -3,6 +3,7 @@
 /* Bảng màu dùng chung cho cả trang */
 :root {
     --color-clock: #000000;
+    --color-clock-line: transparent;
     --color-red: #c62828;
     --color-surface: #FFFFFF;
     --color-page: #f2f2f2;
@@ -31,6 +32,7 @@ body {
     padding: 10px 14px;
     background-color: var(--color-clock);
     border-radius: 6px;
+    box-shadow: 0 0 0 1px var(--color-clock-line);
 }
 
 /* Ảnh chữ số và dấu hai chấm: cao 52px, rộng tự co theo tỉ lệ ảnh gốc */
@@ -85,11 +87,8 @@ body {
         --color-red: #ef9a9a;
         --color-surface: #1e1e1e;
         --color-page: #121212;
-    }
-
-    /* Khung đồng hồ đen cần một đường viền mảnh để tách khỏi nền tối */
-    .clock {
-        box-shadow: 0 0 0 1px #3a3a3a;
+        /* Khung đồng hồ đen cần một đường viền mảnh để tách khỏi nền tối */
+        --color-clock-line: #3a3a3a;
     }
 }
 
@@ -127,6 +126,6 @@ body {
 
 /* Màu vùng chữ được bôi chọn */
 ::selection {
-    background-color: #c62828;
-    color: #ffffff;
+    background-color: var(--color-red);
+    color: var(--color-surface);
 }
