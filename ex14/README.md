@@ -18,6 +18,7 @@ ex14/
 ├── css/style.css
 ├── js/script.js
 ├── images/ (6 ảnh .jpg)
+├── images/ex14-preview.jpg
 └── README.md
 ```
 
@@ -45,7 +46,7 @@ grid.replaceChildren(...wonders.map(createCard));
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 14](../docs/ex14-preview.jpg)
+![Giao diện Bài 14](images/ex14-preview.jpg)
 
 ## Đã kiểm tra
 
