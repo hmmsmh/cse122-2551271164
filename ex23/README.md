@@ -19,6 +19,7 @@ ex23/
 ├── css/style.css
 ├── js/script.js
 ├── images/ (6 ảnh .jpg)
+├── images/ex23-preview.jpg
 └── README.md
 ```
 
@@ -50,7 +51,7 @@ Mở `localhost:3000/ex23/` trên trình duyệt, hoặc mở `ex23/index.html` 
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 23](../docs/ex23-preview.jpg)
+![Giao diện Bài 23](images/ex23-preview.jpg)
 
 ## Đã kiểm tra
 
