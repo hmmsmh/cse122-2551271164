@@ -46,7 +46,7 @@ h1 {
     line-height: 1.2;
     color: var(--color-gold);
     /* lớp 1: viền sáng sát chữ; lớp 2: bóng mờ lệch xuống dưới bên phải */
-    text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px rgba(0, 0, 0, 0.3);
+    text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px var(--color-shadow-title);
 }
 ```
 
