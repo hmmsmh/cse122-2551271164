@@ -17,6 +17,7 @@ ex15/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
+├── images/ex15-preview.jpg
 └── README.md
 ```
 
@@ -50,7 +51,7 @@ function product() {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 15](../docs/ex15-preview.jpg)
+![Giao diện Bài 15](images/ex15-preview.jpg)
 
 ## Đã kiểm tra
 
