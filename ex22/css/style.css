@@ -7,9 +7,11 @@
     --color-card: #f1f5f9;
     --color-line: #e2e8f0;
     --color-accent: #2563eb;
+    /* Chấm tròn của nút gạt: trắng ở cả hai chế độ nên không nằm trong khối .dark */
+    --color-knob: #ffffff;
 }
 
-/* Bảng màu chế độ Tối: ghi đè đúng 5 biến đó khi <body> có class "dark" */
+/* Bảng màu chế độ Tối: ghi đè 5 biến màu đầu tiên khi <body> có class "dark" */
 .dark {
     --color-page: #0f172a;
     --color-text: #e2e8f0;
@@ -70,7 +72,7 @@ body {
     left: 4px;
     width: 24px;
     height: 24px;
-    background-color: #ffffff;
+    background-color: var(--color-knob);
     border-radius: 50%;
     transition: transform 0.3s ease;
 }
@@ -152,8 +154,8 @@ code {
 
 /* Màu vùng chữ được bôi chọn */
 ::selection {
-    background-color: #2563eb;
-    color: #ffffff;
+    background-color: var(--color-accent);
+    color: var(--color-page);
 }
 
 /* Máy đang để giao diện tối: thanh cuộn và ô nhập của trình duyệt cũng dùng màu tối */
