@@ -19,6 +19,7 @@ ex21/
 ├── css/style.css
 ├── js/script.js
 ├── images/ (logo, ảnh nền, 2 ảnh quảng cáo)
+├── images/ex21-preview.jpg
 └── README.md
 ```
 
@@ -54,7 +55,7 @@ Mở `localhost:3000/ex21/` trên trình duyệt, hoặc mở `ex21/index.html` 
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 21](../docs/ex21-preview.jpg)
+![Giao diện Bài 21](images/ex21-preview.jpg)
 
 ## Đã kiểm tra
 
