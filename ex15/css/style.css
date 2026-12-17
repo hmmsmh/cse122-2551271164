@@ -12,6 +12,7 @@
     --color-clear: #dc2626;
     --color-equals: #16a34a;
     --color-white: #FFFFFF;
+    --shadow-body: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
 body {
@@ -38,7 +39,7 @@ main {
     padding: 16px;
     background-color: var(--color-body);
     border-radius: 16px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    box-shadow: var(--shadow-body);
 }
 
 /* Màn hình: nền #022c22, chữ #4ade80, phông monospace, căn phải */
@@ -175,6 +176,6 @@ main {
 
 /* Màu vùng chữ được bôi chọn */
 ::selection {
-    background-color: #0d6efd;
-    color: #ffffff;
+    background-color: var(--color-operator);
+    color: var(--color-white);
 }
