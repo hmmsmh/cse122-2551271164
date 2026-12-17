@@ -19,6 +19,7 @@ ex18/
 ├── css/style.css
 ├── js/script.js
 ├── images/Diendien.jpg
+├── images/ex18-preview.jpg
 └── README.md
 ```
 
@@ -53,7 +54,7 @@ Mở `localhost:3000/ex18/` trên trình duyệt, hoặc mở `ex18/index.html` 
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 18](../docs/ex18-preview.jpg)
+![Giao diện Bài 18](images/ex18-preview.jpg)
 
 ## Đã kiểm tra
 
