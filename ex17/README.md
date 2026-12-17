@@ -17,6 +17,7 @@ ex17/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
+├── images/ex17-preview.jpg
 └── README.md
 ```
 
@@ -52,7 +53,7 @@ function checkConfirm() {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 17](../docs/ex17-preview.jpg)
+![Giao diện Bài 17](images/ex17-preview.jpg)
 
 ## Đã kiểm tra
 
