@@ -8,6 +8,11 @@
     --color-white: #FFFFFF;
     --color-surface: #FFFFFF;
     --color-line: #e0e0e0;
+    --color-black: #000000;
+    --color-title: var(--color-red);
+    --color-menu-line: rgba(255, 255, 255, 0.25);
+    --color-menu-hover: rgba(255, 255, 255, 0.15);
+    --color-shadow: rgba(0, 0, 0, 0.5);
 }
 
 body {
@@ -36,7 +41,7 @@ body {
     background-color: var(--color-red);
     /* Dải đỏ mờ dần che mép trái của ảnh nền */
     background-image:
-        linear-gradient(to left, rgba(198, 40, 40, 0) 520px, var(--color-red) 760px),
+        linear-gradient(to left, transparent 520px, var(--color-red) 760px),
         url("../images/Nen_banner.jpg");
     background-repeat: no-repeat;
     background-position: right center;
@@ -53,7 +58,7 @@ body {
     margin: 0;
     font-size: 22px;
     color: var(--color-white);
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    text-shadow: 1px 1px 3px var(--color-shadow);
 }
 
 /* Vùng 2 - Menu dọc 200px */
@@ -66,7 +71,7 @@ body {
 .menu a {
     display: block;
     padding: 12px 16px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    border-bottom: 1px solid var(--color-menu-line);
     font-size: 14px;
     color: var(--color-white);
     text-decoration: none;
@@ -74,7 +79,7 @@ body {
 }
 
 .menu a:hover {
-    background-color: rgba(255, 255, 255, 0.15);
+    background-color: var(--color-menu-hover);
 }
 
 /* Vùng 3 - Nội dung chính */
@@ -87,7 +92,7 @@ body {
 .main h2 {
     margin: 0 0 14px;
     font-size: 24px;
-    color: var(--color-red);
+    color: var(--color-title);
 }
 
 /* Hộp vàng chứa menu con */
@@ -98,7 +103,7 @@ body {
     margin: 0;
     padding: 11px 16px 11px 36px;
     background-color: var(--color-yellow);
-    color: #000000;
+    color: var(--color-black);
     border-radius: 6px;
 }
 
@@ -174,10 +179,7 @@ body {
         color-scheme: dark;
         --color-surface: #1b1b1f;
         --color-line: #3f3f46;
-    }
-
-    .main h2 {
-        color: #ef9a9a;
+        --color-title: #ef9a9a;
     }
 }
 
@@ -199,10 +201,7 @@ body {
 @media (prefers-contrast: more) {
     :root {
         --color-line: CanvasText;
-    }
-
-    .menu a {
-        border-bottom-color: #ffffff;
+        --color-menu-line: var(--color-white);
     }
 }
 
@@ -220,6 +219,6 @@ body {
 
 /* Màu chữ được bôi chọn */
 ::selection {
-    background-color: #C62828;
-    color: #ffffff;
+    background-color: var(--color-red);
+    color: var(--color-white);
 }
