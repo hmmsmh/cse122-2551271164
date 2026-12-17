@@ -19,6 +19,7 @@ ex19/
 ├── css/style.css
 ├── js/script.js
 ├── images/muine.jpg
+├── images/ex19-preview.jpg
 └── README.md
 ```
 
@@ -52,7 +53,7 @@ h1 {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 19](../docs/ex19-preview.jpg)
+![Giao diện Bài 19](images/ex19-preview.jpg)
 
 ## Đã kiểm tra
 
