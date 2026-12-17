@@ -172,6 +172,6 @@ aside ul {
 
 /* Màu vùng chữ được bôi chọn */
 ::selection {
-    background-color: #E65100;
-    color: #ffffff;
+    background-color: var(--color-orange);
+    color: var(--color-page);
 }
