@@ -17,6 +17,7 @@ ex16/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
+├── images/ex16-preview.jpg
 └── README.md
 ```
 
@@ -47,7 +48,7 @@ function updateCounter() {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 16](../docs/ex16-preview.jpg)
+![Giao diện Bài 16](images/ex16-preview.jpg)
 
 ## Đã kiểm tra
 
