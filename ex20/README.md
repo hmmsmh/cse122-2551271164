@@ -19,6 +19,7 @@ ex20/
 ├── css/style.css
 ├── js/script.js
 ├── images/hoahong.gif
+├── images/ex20-preview.jpg
 └── README.md
 ```
 
@@ -59,7 +60,7 @@ toolbar.addEventListener('click', (event) => {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 20](../docs/ex20-preview.jpg)
+![Giao diện Bài 20](images/ex20-preview.jpg)
 
 ## Đã kiểm tra
 
