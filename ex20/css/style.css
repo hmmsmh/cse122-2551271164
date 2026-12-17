@@ -6,9 +6,15 @@
     --color-frame: #1c2226;
     --color-button: #232b30;
     --color-button-line: #3a444b;
-    --color-active: #0d6efd;
+    --color-blue: #0d6efd;
     --color-text: #e9ecef;
     --color-white: #FFFFFF;
+    --color-gold: #d4af37;
+    --color-gold-light: #f6e27a;
+    --color-gold-dark: #b8860b;
+    --color-glow: #ffd54f;
+    --color-shadow: #9e9e9e;
+    --color-shadow-light: #bdbdbd;
 }
 
 body {
@@ -32,7 +38,7 @@ body {
     display: block;
     width: 100%;
     height: auto;
-    /* đổi hiệu ứng thì ảnh chuyển từ từ trong 0.4 giây chứ không giật */
+    /* đổi hiệu ứng thì ảnh chuyển dần trong 0.4 giây */
     transition: filter 0.4s ease, transform 0.4s ease;
 }
 
@@ -42,8 +48,8 @@ body {
     margin: 14px 0 0;
     font-size: 28px;
     font-style: italic;
-    color: #d4af37;
-    background-image: linear-gradient(90deg, #f6e27a, #d4af37, #b8860b);
+    color: var(--color-gold);
+    background-image: linear-gradient(90deg, var(--color-gold-light), var(--color-gold), var(--color-gold-dark));
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -65,19 +71,19 @@ body {
 }
 
 .frame .glow {
-    filter: drop-shadow(0 0 12px #ffd54f);
+    filter: drop-shadow(0 0 12px var(--color-glow));
 }
 
 .frame .shadow {
-    filter: drop-shadow(5px 5px 3px #9e9e9e);
+    filter: drop-shadow(5px 5px 3px var(--color-shadow));
 }
 
 .frame .bold-shadow {
-    filter: drop-shadow(9px 9px 0 #bdbdbd);
+    filter: drop-shadow(9px 9px 0 var(--color-shadow-light));
 }
 
 .frame .drop-shadow {
-    filter: drop-shadow(10px 10px 8px #0d6efd);
+    filter: drop-shadow(10px 10px 8px var(--color-blue));
 }
 
 .frame .blur {
@@ -127,13 +133,13 @@ body {
 }
 
 .toolbar button:hover {
-    border-color: var(--color-active);
+    border-color: var(--color-blue);
 }
 
 /* Nút đang được chọn sáng màu xanh #0d6efd */
 .toolbar button.active {
-    background-color: var(--color-active);
-    border-color: var(--color-active);
+    background-color: var(--color-blue);
+    border-color: var(--color-blue);
     color: var(--color-white);
 }
 
@@ -142,7 +148,7 @@ body {
     position: absolute;
 }
 
-/* Tiêu đề trang chỉ dành cho trình đọc màn hình, không hiện trên giao diện */
+/* Tiêu đề trang chỉ dành cho trình đọc màn hình */
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -178,7 +184,7 @@ body {
     outline-offset: 2px;
 }
 
-/* Giảm chuyển động theo cài đặt của máy */
+/* Giảm chuyển động */
 @media (prefers-reduced-motion: reduce) {
     .frame img,
     .toolbar button {
@@ -186,7 +192,7 @@ body {
     }
 }
 
-/* Tương phản cao theo cài đặt của máy */
+/* Tương phản cao */
 @media (prefers-contrast: more) {
     :root {
         --color-button-line: #ffffff;
@@ -203,6 +209,6 @@ body {
 
 /* Màu chữ được bôi chọn */
 ::selection {
-    background-color: #0d6efd;
-    color: #ffffff;
+    background-color: var(--color-blue);
+    color: var(--color-white);
 }
