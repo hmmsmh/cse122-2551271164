@@ -35,12 +35,17 @@ function showNumber(n, tensImage, unitsImage) {
 
 // Lời chào theo giờ hệ thống
 function showGreeting(hour) {
+    let text = 'Chào buổi tối';         // từ 18h trở đi
+
     if (hour < 12) {
-        greeting.textContent = 'Chào buổi sáng';       // trước 12h
+        text = 'Chào buổi sáng';        // trước 12h
     } else if (hour < 18) {
-        greeting.textContent = 'Chào buổi chiều';      // 12h - 17h
-    } else {
-        greeting.textContent = 'Chào buổi tối';        // từ 18h trở đi
+        text = 'Chào buổi chiều';       // 12h - 17h
+    }
+
+    // Chỉ ghi lại khi lời chào thật sự đổi, để trình đọc màn hình không đọc lặp mỗi giây
+    if (greeting.textContent !== text) {
+        greeting.textContent = text;
     }
 }
 
