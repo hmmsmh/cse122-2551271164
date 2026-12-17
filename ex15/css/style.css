@@ -143,6 +143,14 @@ main {
     }
 }
 
+/* Thông báo khi trình duyệt tắt JavaScript */
+noscript p {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: var(--color-white);
+    text-align: center;
+}
+
 /* Viền nhận biết khi điều khiển bằng bàn phím */
 :focus-visible {
     outline: 3px solid var(--color-screen-text);
