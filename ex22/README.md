@@ -18,6 +18,7 @@ ex22/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
+├── images/ex22-preview.jpg
 └── README.md
 ```
 
@@ -50,7 +51,7 @@ function setTheme(isDark) {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 22](../docs/ex22-preview.jpg)
+![Giao diện Bài 22](images/ex22-preview.jpg)
 
 ## Đã kiểm tra
 
