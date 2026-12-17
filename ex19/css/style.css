@@ -6,6 +6,8 @@
     --color-orange: #E07B00;
     --color-red: #C62828;
     --color-page: #FFFFFF;
+    --color-shadow-photo: rgba(0, 0, 0, 0.2);
+    --color-shadow-title: rgba(0, 0, 0, 0.3);
 }
 
 body {
@@ -40,7 +42,7 @@ figure {
     width: 100%;
     height: auto;
     border-radius: 8px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 6px 16px var(--color-shadow-photo);
 }
 
 /* Nút bọc ảnh: bỏ kiểu mặc định của nút, con trỏ báo ảnh phóng to được */
@@ -72,7 +74,7 @@ h1 {
     line-height: 1.2;
     color: var(--color-gold);
     /* lớp 1: viền sáng sát chữ; lớp 2: bóng mờ lệch xuống dưới bên phải */
-    text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px rgba(0, 0, 0, 0.3);
+    text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px var(--color-shadow-title);
 }
 
 /* Khung nội dung: viền 2px dashed #E07B00, bo góc 8px */
@@ -154,6 +156,6 @@ h1 {
 
 /* Màu vùng chữ được bôi chọn */
 ::selection {
-    background-color: #E07B00;
-    color: #ffffff;
+    background-color: var(--color-red);
+    color: var(--color-page);
 }
