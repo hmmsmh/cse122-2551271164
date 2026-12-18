@@ -1,65 +1,93 @@
 /* Bài 06 - Bảng danh sách "Các món ngon Hà Nội" */
 
+/* Bảng màu của đề, khai báo một lần để dùng lại */
+:root {
+    --color-page: #FAF3E0;
+    --color-orange: #E65100;
+    --color-white: #FFFFFF;
+    --color-even: #FDF8EF;
+    --color-line: #E0D6C2;
+    --color-text: #111111;
+    --shadow-table: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Nền trang màu kem ấm #FAF3E0 */
 body {
     margin: 0;
     padding: 32px 16px;
-    background: #FAF3E0;            /* nền kem ấm */
-    /* Times New Roman có đủ chữ tiếng Việt; Georgia trên Windows thiếu ấ, ế, ố… nên bị tách dấu */
+    background: var(--color-page);
+    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
-    color: #111111;
+    color: var(--color-text);
 }
 
-.trang {
+.page {
     max-width: 800px;
     margin: 0 auto;
 }
 
+/* Tiêu đề cam đậm #E65100, cỡ 26px, căn giữa */
 h1 {
     margin: 0 0 22px;
     font-size: 26px;
     line-height: 1.15;
-    color: #E65100;
+    color: var(--color-orange);
     text-align: center;
 }
 
 /* Bố cục 2 cột: cột ảnh 220px, cột bảng chiếm phần còn lại */
-.bo-cuc {
+.layout {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
     align-items: start;             /* ảnh và bảng cùng bám mép trên */
 }
 
-.cot-anh img {
+.photo {
+    margin: 0;
+}
+
+.photo img {
     display: block;
     width: 100%;
+    height: auto;
 }
 
 /* Bảng dữ liệu: gộp viền các ô thành một đường kẻ duy nhất */
 table {
     width: 100%;
-    background: #FFFFFF;
+    background: var(--color-white);
     border-collapse: collapse;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    box-shadow: var(--shadow-table);
     line-height: 1.2;
 }
 
-/* Hàng tiêu đề: nền cam, chữ trắng in đậm */
+/* Tên bảng chỉ dành cho trình đọc màn hình, không hiện trên giao diện */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Hàng tiêu đề: nền cam #E65100, chữ trắng in đậm */
 thead tr {
-    background: #E65100;            /* tô cả hàng để không lộ khe trắng giữa hai ô khi phóng to */
+    background: var(--color-orange);    /* tô cả hàng để không lộ khe trắng giữa hai ô khi phóng to */
 }
 
 thead th {
     padding: 9px 12px;
-    background: #E65100;
-    color: #FFFFFF;
+    background: var(--color-orange);
+    color: var(--color-white);
     font-weight: bold;
     text-align: left;
 }
 
 tbody td {
     padding: 9px 12px;
-    border-bottom: 1px solid #E0D6C2;   /* đường kẻ ngang mảnh ngăn cách các dòng */
+    border-bottom: 1px solid var(--color-line);   /* đường kẻ ngang mảnh #E0D6C2 */
 }
 
 /* Cột STT: rộng 60px, căn giữa */
@@ -69,27 +97,38 @@ tbody td:first-child {
     text-align: center;
 }
 
-/* Tô nền xen kẽ: dòng lẻ trắng, dòng chẵn kem nhạt */
+/* Tô nền xen kẽ: dòng lẻ trắng #FFFFFF, dòng chẵn kem nhạt #FDF8EF */
 tbody tr:nth-child(odd) {
-    background: #FFFFFF;
+    background: var(--color-white);
 }
 
 tbody tr:nth-child(even) {
-    background: #FDF8EF;
+    background: var(--color-even);
 }
 
 /* Màn hình nhỏ: ảnh lên trên, bảng xuống dưới */
 @media (max-width: 600px) {
-    .bo-cuc {
+    .layout {
         grid-template-columns: 1fr;
     }
 
-    .cot-anh img {
+    .photo img {
         width: 160px;
         margin: 0 auto;
     }
 
     h1 {
         font-size: 22px;
+    }
+}
+
+/* Bản in: bỏ nền kem và bóng đổ cho đỡ tốn mực */
+@media print {
+    body {
+        background: none;
+    }
+
+    table {
+        box-shadow: none;
     }
 }
