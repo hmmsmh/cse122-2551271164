@@ -12,6 +12,7 @@
     --color-button: #546E7A;
     --color-button-hover: #455A64;
     --color-error-bg: #FDECEA;
+    --color-text: #000000;
 }
 
 /* Nền trang: ảnh Nen.gif lặp */
@@ -32,6 +33,8 @@ body {
     border-radius: 10px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
     text-align: center;
+    color: var(--color-text);
+    color-scheme: light;        /* ô nhập và nút giữ kiểu sáng cả khi máy ở giao diện tối */
 }
 
 /* Tờ lịch */
@@ -157,19 +160,8 @@ body {
     }
 }
 
-/* Chế độ tối theo cài đặt của máy */
+/* Giao diện tối: chỉ ảnh nền tối đi, tờ lịch và biểu mẫu giữ đúng màu của đề */
 @media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --color-red: #EF9A9A;
-        --color-blue: #90CAF9;
-        --color-paper: #1E293B;
-        --color-card: rgba(15, 23, 42, 0.94);
-        --color-line: #475569;
-        --color-input-line: #64748B;
-        --color-error-bg: #4C1D1D;
-    }
-
     /* Làm tối ảnh nền */
     body {
         background-image: linear-gradient(rgba(2, 6, 23, 0.82), rgba(2, 6, 23, 0.82)), url("../images/Nen.gif");
