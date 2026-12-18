@@ -5,7 +5,6 @@
     --color-sea-light: #7ec8e3;
     --color-sea-deep: #0a5c8a;
     --color-text: #1a1a1a;
-    --color-card: rgba(255, 255, 255, 0.95);
     --color-shadow: rgba(0, 0, 0, 0.3);
     --color-navy: #0b3d5c;
     --color-white: #FFFFFF;
@@ -28,7 +27,7 @@ body {
     max-width: 820px;
     margin: 0 auto;                 /* căn giữa khối bài viết */
     padding: 28px;
-    background: var(--color-card);
+    background: var(--color-white);
     border-radius: 10px;
     box-shadow: 0 16px 40px var(--color-shadow);
     display: flow-root;             /* khung ôm trọn ảnh float */
