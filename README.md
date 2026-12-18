@@ -15,18 +15,18 @@
 ```bash
 git clone https://github.com/hmmsmh/cse122-2551271164.git
 cd cse122-2551271164
-npm start   # chạy "npx serve ." rồi mở localhost:3000/ex12/
+npm start   # chạy "npx serve ." rồi mở localhost:3000/exNN/ (NN từ 01 đến 24)
 ```
 
-Không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột phải `ex12/index.html`, chọn **Open with Live Server**.
+Không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột phải tệp `index.html` của bài cần xem, chọn **Open with Live Server**.
 
 ## Cách sử dụng
 
-Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. Từ `ex12`, mỗi thư mục có `README.md` riêng: kỹ thuật, cách dùng, đoạn mã và ảnh chụp. Ví dụ Bài 12: nhập Ngày, Tháng, Năm rồi bấm **In lịch**.
+Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. `ex06` và các bài từ `ex12` trở đi có `README.md` riêng: kỹ thuật, cách dùng, đoạn mã và ảnh chụp. Mọi bài nạp tệp theo cùng một cách:
 
-```js
-// ex12/js/script.js
-const date = new Date(year, month - 1, day);
+```html
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
 ```
 
 ## Cấu trúc
