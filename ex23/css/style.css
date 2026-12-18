@@ -3,6 +3,7 @@
 /* Bảng màu dùng chung cho cả trang */
 :root {
     --color-page: #f8fafc;
+    --color-paper: #f8fafc;
     --color-title: #0f172a;
     --color-muted: #64748b;
     --color-white: #FFFFFF;
@@ -19,8 +20,10 @@ body {
 /* Khung trang: rộng tối đa 1008px, nằm giữa màn hình */
 .page {
     max-width: 1008px;
+    min-height: calc(100dvh - 64px);
     margin: 0 auto;
     padding: 32px 16px;
+    background-color: var(--color-paper);
 }
 
 header {
@@ -102,13 +105,10 @@ h1 {
     }
 }
 
-/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
+/* Giao diện tối: chỉ nền ngoài khung trang tối đi, mọi màu đề quy định giữ nguyên */
 @media (prefers-color-scheme: dark) {
     :root {
-        color-scheme: dark;
         --color-page: #0f172a;
-        --color-title: #f1f5f9;
-        --color-muted: #94a3b8;
     }
 }
 
@@ -147,5 +147,5 @@ h1 {
 /* Màu vùng chữ được bôi chọn */
 ::selection {
     background-color: var(--color-title);
-    color: var(--color-page);
+    color: var(--color-paper);
 }
