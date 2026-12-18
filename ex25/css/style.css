@@ -1,0 +1,21 @@
+/* Bài 25 - Trang du lịch với Navbar & Grid (Bootstrap 6)
+   Bootstrap lo phần lớn giao diện; tệp này chỉ thêm những gì thư viện không có sẵn.
+   CSS của Bootstrap 6 nằm trong @layer nên các quy tắc dưới đây luôn thắng, không cần !important. */
+
+/* Ba ảnh thẻ luôn cao bằng nhau: ảnh được cắt vừa khung thay vì bị bóp méo */
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Bấm "Điểm đến" hoặc "Liên hệ": trang cuộn tới đúng phần, chừa một khoảng phía trên cho dễ nhìn */
+:target {
+    scroll-margin-top: 1rem;
+}
+
+/* Chỉ cuộn mượt khi người dùng không bật "giảm chuyển động" trong hệ điều hành */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
