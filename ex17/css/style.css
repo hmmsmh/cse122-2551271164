@@ -71,6 +71,20 @@ body {
     font-size: 13px;
 }
 
+/* Viền và nền đổi màu mượt, chỉ khi máy không yêu cầu giảm chuyển động */
+@media (prefers-reduced-motion: no-preference) {
+    .field input {
+        transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+}
+
+/* Màn hình cảm ứng: chữ 16px để Safari trên iOS không tự phóng to khi chạm vào ô nhập */
+@media (pointer: coarse) {
+    .field input {
+        font-size: 16px;
+    }
+}
+
 .field input:focus {
     outline: 2px solid var(--color-card-line);
     outline-offset: 1px;
