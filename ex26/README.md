@@ -1,0 +1,79 @@
+# Bài 26 – Form đăng ký CLB Lập trình Web
+
+Biểu mẫu **Đăng ký Câu lạc bộ Lập trình Web** dựng bằng Bootstrap 6; khi gửi hợp lệ, JavaScript hiện dòng kết quả ngay dưới biểu mẫu mà không tải lại trang. Bài thuộc môn CSE122 – Phát triển ứng dụng Web cơ bản, Trường Đại học Thủy lợi.
+
+Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
+
+## Kỹ thuật chính
+
+- Lưới biểu mẫu `row g-5` + `md:col-6`; mỗi ô là một `.form-field`, radio `.radio` và checkbox `.check` đặt thẳng trên `<input>`.
+- `data-bs-validate` chỉ tô đỏ ô bắt buộc sau khi người dùng đã tương tác.
+- `js/script.js`: `preventDefault()`, `checkValidity()`, ghi kết quả bằng `textContent` rồi bỏ lớp `d-none`.
+
+## Cấu trúc thư mục
+
+```text
+ex26/
+├── index.html
+├── css/style.css
+├── js/script.js
+├── images/ex26-preview.jpg
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/hmmsmh/cse122-2551271164.git
+cd cse122-2551271164
+npm start
+```
+
+Mở `localhost:3000/ex26/` trên trình duyệt, hoặc mở `ex26/index.html` bằng Live Server của VS Code.
+
+## Cách sử dụng
+
+1. Điền Họ và tên, Mã sinh viên, Email, chọn Lớp và Kỹ năng rồi bấm **Đăng ký ngay**.
+2. Hộp xanh hiện: “Đăng ký thành công: Họ tên (Mã SV - Lớp) | Kỹ năng: …”.
+3. Bỏ trống ô bắt buộc: trình duyệt chỉ ra ô cần sửa.
+4. Bấm **Nhập lại**: biểu mẫu về ban đầu, hộp kết quả ẩn đi.
+
+Đoạn mã tiêu biểu, trích từ `js/script.js`:
+
+```js
+        const data = new FormData(form);
+
+        // textContent coi mọi thứ người dùng gõ là chữ thường, không chạy như mã HTML
+        result.textContent = `Đăng ký thành công: ${data.get('hoTen')} (${data.get('maSv')} - ${data.get('lop')}) | Kỹ năng: ${data.get('kn')}`;
+        result.classList.remove('d-none');
+```
+
+## Ảnh chụp giao diện
+
+![Giao diện Bài 26](images/ex26-preview.jpg)
+
+## Đã kiểm tra
+
+- [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
+- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Giao diện sáng và tối do Bootstrap tự đổi theo cài đặt của máy; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] Trang không báo lỗi trên console.
+
+## Yêu cầu
+
+- Trình duyệt hiện đại: Chrome, Edge, Firefox hoặc Safari bản mới.
+- Có kết nối mạng để nạp Bootstrap 6 từ CDN jsDelivr.
+- Không cần cài đặt hay build; Node.js chỉ cần khi chạy bằng `npm start`.
+
+## Xử lý sự cố
+
+- Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
+- Ảnh không hiện: mở trang từ đúng thư mục `ex26/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+- Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
+
+## Tác giả
+
+- **Họ và tên:** Vũ Gia Huy
+- **MSSV:** 2551271164
+- **Email:** 2551271164@e.tlu.edu.vn
+- **Repository:** <https://github.com/hmmsmh/cse122-2551271164>
