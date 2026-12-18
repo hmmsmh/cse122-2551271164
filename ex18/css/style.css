@@ -17,7 +17,6 @@ body {
     font-family: "Times New Roman", Times, serif;
     font-size: 16px;
     line-height: 1.8;
-    touch-action: manipulation;
 }
 
 /* Khung trang: rộng tối đa 860px, nằm giữa màn hình */
