@@ -151,7 +151,6 @@ h1 {
     color: var(--color-title);
     cursor: pointer;
     transition: filter 0.2s ease;
-    touch-action: manipulation;
 }
 
 .btn:hover {
