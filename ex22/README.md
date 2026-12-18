@@ -8,7 +8,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex22/>
 
 - 5 biến màu của đề khai báo trong `:root` và ghi đè trong `.dark`; chấm tròn dùng biến riêng `--color-knob`.
 - Nút gạt 64 × 32px là `<button role="switch">`; chấm tròn trượt bằng `transform: translateX(32px)`.
-- `classList.toggle('dark', isDark)`; trang luôn mở ở chế độ Sáng như đề, bấm nút gạt để sang chế độ Tối.
+- `classList.toggle('dark', isDark)`; trang mở theo giao diện sáng/tối của máy (`matchMedia`), cả hai bảng màu đều lấy từ đề.
 - `transition` 0.3s cho màu nền, chữ và viền.
 
 ## Cấu trúc thư mục
@@ -57,7 +57,7 @@ function setTheme(isDark) {
 
 - [x] Màu sắc, kích thước và bố cục theo đúng đặc tả của đề.
 - [x] Không tràn ngang từ 320px đến 1920px.
-- [x] Luôn mở ở chế độ Sáng như đề; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] Có chế độ tối, tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
 - [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
 
 ## Tác giả
