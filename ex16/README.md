@@ -54,7 +54,7 @@ function updateCounter() {
 
 - [x] Màu sắc, kích thước và bố cục theo đúng đặc tả của đề.
 - [x] Không tràn ngang từ 320px đến 1920px.
-- [x] Có chế độ tối, tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] Ở giao diện tối chỉ nền ngoài tối đi, màu của đề giữ nguyên; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
 - [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
 
 ## Tác giả
