@@ -101,6 +101,13 @@ body {
     margin: 0 0 10px 16px;
 }
 
+/* Giao diện tối: chỉ nền ngoài khung trang tối đi, màu của đề giữ nguyên */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #15191c;
+    }
+}
+
 /* Màn hình nhỏ: 2 cột xếp chồng, vạch dọc chuyển thành vạch ngang */
 @media (max-width: 700px) {
     .body {
