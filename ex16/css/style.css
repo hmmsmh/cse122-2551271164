@@ -104,7 +104,6 @@ li {
     padding: 11px 0;
     border-bottom: 1px dashed var(--color-line);
     cursor: pointer;
-    touch-action: manipulation;
 }
 
 /* Ô đánh dấu */
@@ -234,5 +233,4 @@ li {
 /* Chạm nhanh không phóng to trang */
 button,
 input {
-    touch-action: manipulation;
 }
