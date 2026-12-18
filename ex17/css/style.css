@@ -197,5 +197,4 @@ input.valid {
 /* Chạm nhanh không phóng to trang */
 button,
 input {
-    touch-action: manipulation;
 }
