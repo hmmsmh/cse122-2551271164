@@ -114,6 +114,11 @@ form.addEventListener('submit', (event) => {
 form.addEventListener('input', (event) => {
     const field = fields.find((item) => item.input === event.target);
 
+    // Sự kiện đến từ phần tử không thuộc bốn trường thì bỏ qua
+    if (!field) {
+        return;
+    }
+
     successMessage.hidden = true;
     validateField(field);
 
