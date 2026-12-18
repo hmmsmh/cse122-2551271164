@@ -3,28 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 06 - Bảng danh sách 8 món ngon Hà Nội: bảng dữ liệu ngữ nghĩa, gộp viền và tô nền dòng chẵn lẻ xen kẽ.">
+    <meta name="author" content="Vũ Gia Huy - 2551271164">
+    <meta name="theme-color" content="#E65100">
     <title>Bài 06 - Các món ngon Hà Nội</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <main class="trang">
+    <main class="page">
 
         <h1>Các món ngon Hà Nội</h1>
 
         <!-- Bố cục 2 cột: ảnh minh họa bên trái, bảng dữ liệu bên phải -->
-        <div class="bo-cuc">
+        <div class="layout">
 
-            <div class="cot-anh">
-                <img src="images/Bat.gif" alt="Hình minh họa món ăn">
-            </div>
+            <figure class="photo">
+                <img src="images/Bat.gif" alt="Hình minh họa một bát món ăn" width="167" height="160" decoding="async">
+            </figure>
 
-            <!-- Bảng dữ liệu ngữ nghĩa: thead chứa hàng tiêu đề, tbody chứa dữ liệu -->
+            <!-- Bảng dữ liệu ngữ nghĩa: caption đặt tên bảng, thead chứa hàng tiêu đề, tbody chứa dữ liệu -->
             <table>
+                <caption class="visually-hidden">Danh sách 8 món ngon Hà Nội</caption>
                 <thead>
                     <tr>
-                        <th>STT</th>
-                        <th>Tên món ăn</th>
+                        <th scope="col">STT</th>
+                        <th scope="col">Tên món ăn</th>
                     </tr>
                 </thead>
                 <tbody>
