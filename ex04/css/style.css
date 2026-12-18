@@ -1,15 +1,23 @@
 /* Bài 04 - Trang giới thiệu thành phố Đà Nẵng */
 
+/* Bảng màu của bài, khai báo một lần để dùng lại */
+:root {
+    --color-white: #FFFFFF;
+    --color-text: #111111;
+    --color-blue: #1565C0;
+    --color-red: #C62828;
+}
+
 body {
     margin: 0;
     padding: 32px 16px;
-    background: #FFFFFF;
-    /* Times New Roman có đủ chữ tiếng Việt; Georgia trên Windows thiếu ấ, ế, ố… nên bị tách dấu */
+    background: var(--color-white);
+    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
-    color: #111111;
+    color: var(--color-text);
 }
 
-.bai-viet {
+.article {
     max-width: 800px;
     margin: 0 auto;                 /* căn giữa bài viết */
 }
@@ -19,7 +27,7 @@ h1 {
     margin: 0;
     font-size: 26px;
     line-height: 1.3;
-    color: #1565C0;
+    color: var(--color-blue);
     text-align: center;
     text-transform: uppercase;
 }
@@ -31,7 +39,7 @@ h1 span {
 }
 
 /* Ảnh toàn cảnh: rộng hết bài viết, cao tối đa 280px, cắt vừa khung không méo */
-.anh-banner {
+.cover {
     display: block;
     width: 100%;
     max-height: 280px;
@@ -51,17 +59,17 @@ p::first-letter {
     float: left;
     font-size: 3rem;
     font-weight: bold;
-    color: #C62828;
+    color: var(--color-red);
     line-height: 0.85;
     padding: 0.1rem 0.35rem 0 0;
 }
 
 /* Thanh tiêu đề phụ: dải băng nền xanh, chữ trắng, căn lề phải */
-.tieu-de-phu {
+.subheading {
     margin: 16px 0 18px;
     padding: 5px 12px;
-    background: #1565C0;
-    color: #FFFFFF;
+    background: var(--color-blue);
+    color: var(--color-white);
     font-size: 15px;
     font-weight: normal;
     line-height: 1.2;
@@ -74,7 +82,7 @@ p::first-letter {
         font-size: 22px;
     }
 
-    .anh-banner {
+    .cover {
         max-height: 200px;
     }
 
