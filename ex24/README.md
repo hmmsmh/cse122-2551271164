@@ -18,6 +18,7 @@ ex24/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
+├── images/ex24-preview.jpg
 └── README.md
 ```
 
@@ -48,7 +49,7 @@ Mở `localhost:3000/ex24/` trên trình duyệt, hoặc mở `ex24/index.html` 
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 24](../docs/ex24-preview.jpg)
+![Giao diện Bài 24](images/ex24-preview.jpg)
 
 ## Đã kiểm tra
 
