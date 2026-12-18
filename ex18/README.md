@@ -63,6 +63,17 @@ Mở `localhost:3000/ex18/` trên trình duyệt, hoặc mở `ex18/index.html` 
 - [x] Ở giao diện tối chỉ nền ngoài tối đi, màu của đề giữ nguyên; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
 - [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
 
+## Yêu cầu
+
+- Trình duyệt hiện đại: Chrome, Edge, Firefox hoặc Safari bản mới.
+- Không cần cài đặt hay build; Node.js chỉ cần khi chạy bằng `npm start`.
+
+## Xử lý sự cố
+
+- Ảnh không hiện: mở trang từ đúng thư mục `ex18/` và giữ nguyên tên tệp trong `images/` (đường dẫn tương đối, phân biệt chữ hoa và chữ thường).
+- `npm start` báo lỗi: cài Node.js, hoặc mở trang bằng Live Server của VS Code.
+- Thao tác trên trang không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
+
 ## Tác giả
 
 - **Họ và tên:** Vũ Gia Huy
