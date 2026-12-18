@@ -85,7 +85,6 @@ main {
     font-size: 14px;
     color: var(--color-white);
     cursor: pointer;
-    touch-action: manipulation;
 }
 
 .key:hover {
