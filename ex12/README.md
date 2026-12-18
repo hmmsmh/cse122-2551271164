@@ -18,6 +18,7 @@ ex12/
 ├── css/style.css
 ├── js/script.js
 ├── images/Nen.gif
+├── images/ex12-preview.jpg
 └── README.md
 ```
 
@@ -48,7 +49,7 @@ function isValidDate(day, month, year) {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 12](../docs/ex12-preview.jpg)
+![Giao diện Bài 12](images/ex12-preview.jpg)
 
 ## Đã kiểm tra
 
