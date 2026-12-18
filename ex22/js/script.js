@@ -17,6 +17,3 @@ function setTheme(isDark) {
 toggle.addEventListener('click', () => {
     setTheme(!document.body.classList.contains('dark'));
 });
-
-// Mở trang: máy đang để giao diện tối thì bắt đầu ngay ở chế độ Tối
-setTheme(window.matchMedia('(prefers-color-scheme: dark)').matches);
