@@ -22,7 +22,7 @@ Không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột p
 
 ## Cách sử dụng
 
-Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. `ex06` và các bài từ `ex12` trở đi có `README.md` riêng: kỹ thuật, cách dùng, đoạn mã và ảnh chụp. Mọi bài nạp tệp theo cùng một cách:
+Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. Mỗi thư mục bài có `README.md` riêng: kỹ thuật, cách dùng, đoạn mã và ảnh chụp. Mọi bài nạp tệp theo cùng một cách:
 
 ```html
 <link rel="stylesheet" href="css/style.css">
@@ -48,7 +48,7 @@ cse122-2551271164/
 | ![ex17](ex17/images/ex17-preview.jpg) | ![ex18](ex18/images/ex18-preview.jpg) | ![ex19](ex19/images/ex19-preview.jpg) | ![ex20](ex20/images/ex20-preview.jpg) | ![ex21](ex21/images/ex21-preview.jpg) |
 | ![ex22](ex22/images/ex22-preview.jpg) | ![ex23](ex23/images/ex23-preview.jpg) | ![ex24](docs/ex24-preview.jpg) |  |  |
 
-Ảnh Bài 01–11 nằm trong `docs/`.
+Ảnh Bài 01–11 nằm trong thư mục `images/` của từng bài.
 
 ## Danh sách bài tập
 
