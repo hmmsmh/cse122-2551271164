@@ -50,11 +50,24 @@ body {
 /* Ảnh Vạn Lý Trường Thành: nổi bên phải, viền trắng mờ */
 .photo {
     float: right;
-    width: 260px;
-    height: auto;                   /* giữ đúng tỉ lệ ảnh khi thẻ img có width/height */
+    width: 266px;                   /* ảnh 260px + viền 3px mỗi bên */
     margin: 0 0 14px 18px;          /* chừa lề dưới và lề trái để chữ không dính sát ảnh */
+}
+
+.photo img {
+    display: block;
+    box-sizing: border-box;         /* viền nằm trong bề rộng của khung ảnh */
+    width: 100%;
+    height: auto;
     border: 3px solid var(--color-frame);
     border-radius: 4px;
+}
+
+/* Giao diện tối: chỉ nền ngoài khung quảng cáo tối đi, màu của đề giữ nguyên */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #1c1a14;
+    }
 }
 
 /* Màn hình nhỏ: bỏ float, ảnh nằm riêng một hàng phía trên chữ */
@@ -69,8 +82,6 @@ body {
 
     .photo {
         float: none;
-        display: block;
-        box-sizing: border-box;     /* viền nằm trong 100% bề rộng */
         width: 100%;
         margin: 0 0 14px;
     }
