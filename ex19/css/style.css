@@ -7,6 +7,7 @@
     --color-red: #C62828;
     --color-page: #FFFFFF;
     --color-paper: #FFFFFF;
+    --color-text: #000000;
     --color-shadow-photo: rgba(0, 0, 0, 0.2);
     --color-shadow-title: rgba(0, 0, 0, 0.3);
 }
@@ -33,6 +34,7 @@ body {
     margin: 0 auto;
     padding: 32px 16px;
     background-color: var(--color-paper);
+    color: var(--color-text);
 }
 
 /* Thẻ figure bọc ảnh: bỏ lề mặc định của trình duyệt */
