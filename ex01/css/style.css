@@ -1,35 +1,45 @@
 /* Bài 01 - Trang thơ "Bốn mùa" */
 
+/* Bảng màu của bài, khai báo một lần để dùng lại */
+:root {
+    --color-page: #FFFFFF;
+    --color-paper: #FFFDE7;
+    --color-line: #9E9E9E;
+    --color-pink: #FFD9E6;
+    --color-red: #D40000;
+    --color-blue: #0033CC;
+}
+
 body {
     margin: 0;
     padding: 28px 16px;
-    background: #FFFFFF;
-    /* Times New Roman có đủ chữ tiếng Việt; Georgia trên Windows thiếu ấ, ế, ố… nên bị tách dấu */
+    background: var(--color-page);
+    /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
 }
 
 /* Khung bài thơ: nền vàng nhạt, có viền xám, căn giữa trang */
-.khung-tho {
+.poem {
     max-width: 720px;
     margin: 0 auto;
     padding: 26px;
-    background: #FFFDE7;
-    border: 1px solid #9E9E9E;
+    background: var(--color-paper);
+    border: 1px solid var(--color-line);
     text-align: center;             /* căn giữa tiêu đề và mọi câu thơ */
 }
 
 /* Tiêu đề: chữ đỏ in đậm trên dải nền hồng */
-.khung-tho h1 {
+.poem h1 {
     margin: 0 0 24px;
     padding: 8px;
-    background: #FFD9E6;
-    color: #D40000;
+    background: var(--color-pink);
+    color: var(--color-red);
     font-size: 28px;
     font-weight: bold;
 }
 
 /* Ba khổ thơ: in nghiêng */
-.khung-tho p {
+.poem p {
     margin: 0;
     font-size: 18px;
     font-style: italic;
@@ -37,38 +47,38 @@ body {
 }
 
 /* Khổ 1 và khổ 3: xanh dương */
-.kho-xanh {
-    color: #0033CC;
+.stanza-blue {
+    color: var(--color-blue);
 }
 
 /* Khổ 2: đỏ */
-.kho-do {
-    color: #D40000;
+.stanza-red {
+    color: var(--color-red);
 }
 
 /* Đường ngăn khổ: nét xanh, rộng 55%, tự căn giữa nhờ margin auto */
-.khung-tho hr {
+.poem hr {
     width: 55%;
     margin: 20px auto;
     border: 0;
-    border-top: 1px solid #0033CC;
+    border-top: 1px solid var(--color-blue);
 }
 
 /* Màn hình nhỏ: thu lề và cỡ chữ, đường kẻ dài hơn */
 @media (max-width: 600px) {
-    .khung-tho {
+    .poem {
         padding: 16px;
     }
 
-    .khung-tho h1 {
+    .poem h1 {
         font-size: 24px;
     }
 
-    .khung-tho p {
+    .poem p {
         font-size: 16px;
     }
 
-    .khung-tho hr {
+    .poem hr {
         width: 70%;
     }
 }
