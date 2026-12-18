@@ -56,6 +56,16 @@ Mở `localhost:3000/ex10/` trên trình duyệt, hoặc mở `ex10/index.html` 
 - [x] Không tràn ngang ở 375px, 700px và 1100px.
 - [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
 
+## Yêu cầu
+
+- Trình duyệt hiện đại: Chrome, Edge, Firefox hoặc Safari bản mới.
+- Không cần cài đặt hay build; Node.js chỉ cần khi chạy bằng `npm start`.
+
+## Xử lý sự cố
+
+- Ảnh không hiện: mở trang từ đúng thư mục `ex10/` và giữ nguyên tên tệp trong `images/` (đường dẫn tương đối, phân biệt chữ hoa và chữ thường).
+- `npm start` báo lỗi: cài Node.js, hoặc mở trang bằng Live Server của VS Code.
+
 ## Tác giả
 
 Vũ Gia Huy – MSSV 2551271164 – <2551271164@e.tlu.edu.vn>
