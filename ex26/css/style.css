@@ -1,0 +1,20 @@
+/* Bài 26 - Form đăng ký CLB Lập trình Web (Bootstrap 6)
+   Bootstrap lo toàn bộ kiểu dáng của biểu mẫu; tệp này chỉ thêm phần thư viện không có sẵn.
+   CSS của Bootstrap 6 nằm trong @layer nên các quy tắc dưới đây luôn thắng, không cần !important. */
+
+/* Thẻ biểu mẫu rộng tối đa 720px, lớp mx-auto của Bootstrap căn nó ra giữa trang */
+.club-card {
+    max-width: 720px;
+}
+
+/* Tiêu đề thẻ là <h1> để trang có đề mục chính: bỏ khoảng cách dưới và giữ chiều cao dòng
+   của thân trang, nhờ vậy dải tiêu đề cao đúng như khi dùng <div> */
+.club-card .card-header {
+    margin-bottom: 0;
+    line-height: inherit;
+}
+
+/* Ô "Mục tiêu tham gia" chỉ cho kéo giãn theo chiều dọc để không phá bề ngang của lưới */
+.club-card textarea {
+    resize: vertical;
+}
