@@ -7,6 +7,7 @@ const wonders = [
     {
         name: 'Vịnh Hạ Long',
         image: '1-vinh-ha-long.jpg',
+        alt: 'Bãi biển có hàng dừa ở Vịnh Hạ Long',
         width: 1280,
         height: 855,
         description: 'Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.'
@@ -14,6 +15,7 @@ const wonders = [
     {
         name: 'Hang Sơn Đoòng',
         image: '2-son-doong.jpg',
+        alt: 'Cửa hang Sơn Đoòng phủ cây xanh',
         width: 768,
         height: 1024,
         description: 'Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.'
@@ -21,6 +23,7 @@ const wonders = [
     {
         name: 'Thác Bản Giốc',
         image: '3-thac-ban-gioc.jpg',
+        alt: 'Thác Bản Giốc đổ nhiều tầng nước trắng',
         width: 1280,
         height: 960,
         description: 'Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.'
@@ -28,6 +31,7 @@ const wonders = [
     {
         name: 'Fansipan',
         image: '4-fansipan.jpg',
+        alt: 'Biển mây nhìn từ núi Fansipan',
         width: 1280,
         height: 854,
         description: '“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.'
@@ -35,6 +39,7 @@ const wonders = [
     {
         name: 'Đồng bằng sông Cửu Long',
         image: '5-mekong.jpg',
+        alt: 'Ghe thuyền trên sông ở Đồng bằng sông Cửu Long',
         width: 1280,
         height: 853,
         description: 'Vựa lúa, miệt vườn sông nước trù phú miền Nam.'
@@ -42,6 +47,7 @@ const wonders = [
     {
         name: 'Động Phong Nha',
         image: '6-phong-nha.jpg',
+        alt: 'Thạch nhũ trong Động Phong Nha',
         width: 1280,
         height: 763,
         description: 'Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.'
@@ -61,7 +67,7 @@ function createCard(wonder, index) {
         image.loading = 'lazy';     // chỉ ảnh đầu tiên tải ngay, các ảnh sau tải khi sắp hiện ra
     }
     image.src = `images/${wonder.image}`;
-    image.alt = wonder.name;
+    image.alt = wonder.alt;            // mô tả nội dung ảnh, không lặp lại tên thẻ
     image.width = wonder.width;
     image.height = wonder.height;
 
