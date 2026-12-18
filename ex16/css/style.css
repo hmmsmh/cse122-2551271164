@@ -178,18 +178,10 @@ li {
     }
 }
 
-/* Chế độ tối theo cài đặt của máy */
+/* Giao diện tối: chỉ nền ngoài khung ứng dụng tối đi, mọi màu đề quy định giữ nguyên */
 @media (prefers-color-scheme: dark) {
     :root {
-        color-scheme: dark;
-        --color-line: #3b3460;
-        --color-input-line: #4b5563;
-        --color-surface: #1f2937;
         --color-page: #111827;
-        --color-done: #6b7280;
-        --color-delete-bg: #4c1d1d;
-        --color-delete-text: #fca5a5;
-        --color-muted: #9ca3af;
     }
 }
 
