@@ -214,5 +214,4 @@ body {
 /* Chạm nhanh hai lần không làm trình duyệt phóng to trang */
 button,
 input {
-    touch-action: manipulation;
 }
