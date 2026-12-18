@@ -1,46 +1,57 @@
 /* Bài 07 - Trang chương trình khuyến mãi dầu gội Double Rich */
 
+/* Bảng màu của bài, khai báo một lần để dùng lại */
+:root {
+    --color-page: #eceff1;
+    --color-text: #111111;
+    --color-white: #FFFFFF;
+    --color-shadow: rgba(0, 0, 0, 0.15);
+    --color-red: #C8102E;
+    --color-pink: #FBE3E8;
+    --color-line: #e0e0e0;
+}
+
 body {
     margin: 0;
     padding: 32px 16px;
-    background: #eceff1;
+    background: var(--color-page);
     font-family: Arial, Helvetica, sans-serif;
-    color: #111111;
+    color: var(--color-text);
 }
 
 /* Khung trang: thẻ trắng có đổ bóng */
-.khung-km {
+.promo {
     max-width: 860px;
     margin: 0 auto;
-    background: #FFFFFF;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    background: var(--color-white);
+    box-shadow: 0 12px 30px var(--color-shadow);
 }
 
 /* Dải tiêu đề chính: nền đỏ, chữ trắng, căn giữa */
-.khung-km header {
+.promo header {
     padding: 14px;
-    background: #C8102E;
-    color: #FFFFFF;
+    background: var(--color-red);
+    color: var(--color-white);
     text-align: center;
 }
 
-.khung-km header h1 {
+.promo header h1 {
     margin: 0;
     font-size: 22px;
 }
 
 /* Dải tiêu đề phụ: nền hồng nhạt, chữ đỏ in đậm, căn giữa */
-.dai-phu {
+.subtitle {
     padding: 7px;
-    background: #FBE3E8;
-    color: #C8102E;
+    background: var(--color-pink);
+    color: var(--color-red);
     font-size: 16px;
     font-weight: 700;
     text-align: center;
 }
 
 /* Thân trang: 2 cột bằng nhau (1fr), ở giữa là một cột rộng 1px làm vạch kẻ */
-.than-km {
+.body {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
     gap: 22px;
@@ -48,66 +59,67 @@ body {
 }
 
 /* Đặt từng khối vào ô lưới theo hình minh họa */
-.cot-san-pham {
+.column-product {
     grid-column: 3;                 /* ô bên phải, hàng 1 */
     grid-row: 1;
 }
 
-.vach {
+.divider {
     grid-column: 2;                 /* vạch dọc ở cột giữa, chỉ cao bằng hàng 1 */
     grid-row: 1;
-    background: #e0e0e0;
+    background: var(--color-line);
 }
 
-.cot-nhan-giai {
+.column-prize {
     grid-column: 1;                 /* ô bên trái, hàng 2 */
     grid-row: 2;
 }
 
 /* Tiêu đề các mục: màu đỏ, có ký hiệu □ */
-.cot h2 {
+.column h2 {
     margin: 0 0 6px;
     font-size: 15px;
-    color: #C8102E;
+    color: var(--color-red);
 }
 
-.cot ul {
+.column ul {
     margin: 0 0 16px;
     padding-left: 18px;
     font-size: 14px;
     line-height: 1.65;
 }
 
-.cot ul:last-child {
+.column ul:last-child {
     margin-bottom: 0;
 }
 
 /* Ảnh sản phẩm: nổi ở góc phải trên của cột trái */
-.anh-sp {
+.product {
     float: right;
     width: 180px;
+    height: auto;                   /* giữ đúng tỉ lệ ảnh khi thẻ img có width/height */
     margin: 0 0 10px 16px;
 }
 
 /* Màn hình nhỏ: 2 cột xếp chồng, vạch dọc chuyển thành vạch ngang */
 @media (max-width: 700px) {
-    .than-km {
+    .body {
         grid-template-columns: 1fr;
     }
 
     /* Trả các khối về thứ tự tự nhiên: sản phẩm, vạch ngang, nhận giải */
-    .cot-san-pham,
-    .vach,
-    .cot-nhan-giai {
+    .column-product,
+    .divider,
+    .column-prize {
         grid-column: auto;
         grid-row: auto;
     }
 
-    .vach {
+    .divider {
         height: 1px;
     }
 
-    .anh-sp {
+    .product {
         width: 120px;
     }
 }
