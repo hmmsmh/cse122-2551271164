@@ -135,24 +135,6 @@ input.valid {
     }
 }
 
-/* Chế độ tối theo cài đặt của máy */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --color-page: #1c1410;
-        --color-card: #26211d;
-        --color-card-line: #7c4a21;
-        --color-orange: #ea580c;
-        --color-error: #f87171;
-        --color-error-bg: #451a1a;
-        --color-ok: #4ade80;
-        --color-ok-bg: #1f2a22;
-        --color-input-line: #57534e;
-        --color-label: #e5e7eb;
-        --color-muted: #a8a29e;
-    }
-}
-
 /* Viền focus cho bàn phím */
 :focus-visible {
     outline: 3px solid var(--color-orange);
