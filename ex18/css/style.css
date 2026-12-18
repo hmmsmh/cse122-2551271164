@@ -7,6 +7,7 @@
     --color-green-bg: #f4fbf4;
     --color-page: #fffdf7;
     --color-paper: #fffdf7;
+    --color-text: #000000;
 }
 
 body {
@@ -26,6 +27,7 @@ body {
     margin: 0 auto;
     padding: 32px 16px;
     background-color: var(--color-paper);
+    color: var(--color-text);
 }
 
 /* Tiêu đề chính 2 dòng: chữ #E65100, dòng trên cỡ 30px in đậm */
