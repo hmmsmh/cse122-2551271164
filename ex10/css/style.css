@@ -1,36 +1,49 @@
 /* Bài 10 - Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) */
 
+/* Bảng màu của bài, khai báo một lần để dùng lại */
+:root {
+    --color-page: #f1f5f9;
+    --color-text: #334155;
+    --color-white: #FFFFFF;
+    --color-shadow: rgba(15, 23, 42, 0.12);
+    --color-teal: #0f766e;
+    --color-teal-dark: #0d5f59;
+    --color-line: #cbd5e1;
+    --color-ink: #111111;
+    --color-soft: #e2e8f0;
+}
+
 body {
     margin: 0;
     padding: 32px 16px;
-    background: #f1f5f9;
+    background: var(--color-page);
     font-family: Arial, Helvetica, sans-serif;
-    color: #334155;
+    color: var(--color-text);
 }
 
 /* Khung thẻ form: nền trắng, bo góc, đổ bóng */
-.the-form {
+.card {
     max-width: 660px;
     margin: 0 auto;
-    background: #FFFFFF;
+    background: var(--color-white);
     border-radius: 12px;
     overflow: hidden;               /* cắt nền header theo góc bo của thẻ */
-    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+    box-shadow: 0 12px 30px var(--color-shadow);
 }
 
 /* Đầu thẻ form: nền xanh cổ vịt đậm, chữ trắng */
-.the-form header {
+.card header {
     padding: 20px 26px;
-    background: #0f766e;
-    color: #FFFFFF;
+    background: var(--color-teal);
+    color: var(--color-white);
 }
 
-.the-form header h1 {
+.card header h1 {
     margin: 0 0 4px;
     font-size: 22px;
 }
 
-.the-form header p {
+.card header p {
     margin: 0;
     font-size: 14px;
 }
@@ -40,54 +53,54 @@ form {
 }
 
 /* Hàng 2 cột ngang nhau cho các trường ngắn */
-.dong-2-cot {
+.row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
 
-.truong {
+.field {
     margin-bottom: 16px;
 }
 
 /* Nhãn nằm trên ô nhập */
-.truong label {
+.field label {
     display: block;
     margin-bottom: 6px;
     font-size: 13px;
     font-weight: bold;
-    color: #334155;
+    color: var(--color-text);
 }
 
 /* Ô nhập, ô chọn và ô văn bản dùng chung một kiểu */
-.truong input,
-.truong select,
-.truong textarea {
+.field input,
+.field select,
+.field textarea {
     box-sizing: border-box;         /* padding và viền nằm trong 100%, ô không tràn khỏi cột */
     width: 100%;
     padding: 9px 12px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--color-line);
     border-radius: 6px;
-    background: #FFFFFF;
+    background: var(--color-white);
     font-family: inherit;           /* ô nhập dùng cùng phông chữ với trang */
     font-size: 14px;
-    color: #111111;
+    color: var(--color-ink);
 }
 
-.truong textarea {
+.field textarea {
     resize: vertical;               /* chỉ cho kéo giãn theo chiều dọc */
 }
 
 /* Viền nổi bật khi ô đang được chọn */
-.truong input:focus,
-.truong select:focus,
-.truong textarea:focus {
-    outline: 2px solid #0f766e;
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: 2px solid var(--color-teal);
     outline-offset: 1px;
 }
 
 /* Hộp kiểm và nhãn nằm trên cùng một dòng */
-.dong-y {
+.agree {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -95,19 +108,19 @@ form {
     font-size: 14px;
 }
 
-.dong-y input {
+.agree input {
     width: 16px;
     height: 16px;
     margin: 0;
-    accent-color: #0f766e;
+    accent-color: var(--color-teal);
 }
 
-.nhom-nut {
+.actions {
     display: flex;
     gap: 10px;
 }
 
-.nhom-nut button {
+.actions button {
     padding: 11px 22px;
     border: 0;
     border-radius: 6px;
@@ -117,27 +130,27 @@ form {
 }
 
 /* Nút gửi nổi bật, nút nhập lại màu nhạt */
-.nut-gui {
-    background: #0f766e;
-    color: #FFFFFF;
+.send {
+    background: var(--color-teal);
+    color: var(--color-white);
 }
 
-.nut-nhap-lai {
-    background: #e2e8f0;
-    color: #334155;
+.reset {
+    background: var(--color-soft);
+    color: var(--color-text);
 }
 
-.nut-gui:hover {
-    background: #0d5f59;
+.send:hover {
+    background: var(--color-teal-dark);
 }
 
-.nut-nhap-lai:hover {
-    background: #cbd5e1;
+.reset:hover {
+    background: var(--color-line);
 }
 
 /* Màn hình nhỏ: mỗi trường chiếm một hàng */
 @media (max-width: 600px) {
-    .dong-2-cot {
+    .row {
         grid-template-columns: 1fr;
         gap: 0;
     }
