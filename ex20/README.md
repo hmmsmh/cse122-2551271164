@@ -47,9 +47,12 @@ toolbar.addEventListener('click', (event) => {
         return;
     }
 
+    // Nút đang sáng (nếu có) trở về trạng thái thường
     const current = toolbar.querySelector('.active');
-    current.classList.remove('active');
-    current.setAttribute('aria-pressed', 'false');
+    if (current) {
+        current.classList.remove('active');
+        current.setAttribute('aria-pressed', 'false');
+    }
     button.classList.add('active');
     button.setAttribute('aria-pressed', 'true');
 
