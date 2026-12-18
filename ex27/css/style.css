@@ -1,0 +1,9 @@
+/* Bài 27 - Danh lam thắng cảnh với Card, Dialog & Accordion (Bootstrap 6)
+   Bootstrap lo phần lớn giao diện; tệp này chỉ thêm những gì thư viện không có sẵn.
+   CSS của Bootstrap 6 nằm trong @layer nên các quy tắc dưới đây luôn thắng, không cần !important. */
+
+/* Ba ảnh thẻ cao bằng nhau dù ảnh gốc có ảnh dọc, ảnh ngang: ảnh được cắt vừa khung, không bị bóp méo */
+.card-img-top {
+    height: 175px;
+    object-fit: cover;
+}
