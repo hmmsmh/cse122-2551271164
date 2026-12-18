@@ -61,7 +61,6 @@ body {
     border-radius: 16px;
     cursor: pointer;
     transition: background-color 0.3s ease;
-    touch-action: manipulation;
 }
 
 /* Chấm tròn trắng: nằm bên trái ở chế độ Sáng */
