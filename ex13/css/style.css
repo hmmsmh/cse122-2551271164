@@ -7,6 +7,7 @@
     --color-red: #c62828;
     --color-surface: #FFFFFF;
     --color-page: #f2f2f2;
+    --color-text: #000000;
 }
 
 body {
@@ -22,6 +23,7 @@ body {
 .page {
     display: inline-block;
     margin: 40px 16px;
+    color: var(--color-text);
 }
 
 /* Khung đồng hồ: nền đen #000000, các ảnh xếp thành một hàng */
@@ -80,12 +82,9 @@ body {
     }
 }
 
-/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
+/* Giao diện tối: chỉ nền trang tối đi, đồng hồ và hộp lời chào giữ đúng màu của đề */
 @media (prefers-color-scheme: dark) {
     :root {
-        color-scheme: dark;
-        --color-red: #ef9a9a;
-        --color-surface: #1e1e1e;
         --color-page: #121212;
         /* Khung đồng hồ đen cần một đường viền mảnh để tách khỏi nền tối */
         --color-clock-line: #3a3a3a;
