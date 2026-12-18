@@ -12,6 +12,10 @@
     --color-text: #334155;
     --color-muted: #64748b;
     --color-button: #f1f5f9;
+    --color-tag: #eef2ff;
+    --color-heading: #1e293b;
+    --color-shadow: rgba(15, 23, 42, 0.06);
+    --color-shadow-hover: rgba(15, 23, 42, 0.12);
 }
 
 body {
@@ -34,8 +38,8 @@ header {
 
 h1 {
     margin: 0 0 6px;
-    font-size: 26px;
-    color: var(--color-title);
+    font-size: clamp(22px, 5vw, 26px);
+    color: var(--color-heading);
 }
 
 .intro {
@@ -51,7 +55,7 @@ h1 {
     gap: 20px;
 }
 
-/* Thẻ gói: Flexbox dọc đẩy nút xuống đáy */
+/* Thẻ gói: Flexbox dọc */
 .plan {
     display: flex;
     flex-direction: column;
@@ -59,7 +63,7 @@ h1 {
     background-color: var(--color-card);
     border: 1px solid var(--color-line);
     border-radius: 14px;
-    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    box-shadow: 0 10px 30px var(--color-shadow);
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -67,7 +71,7 @@ h1 {
 /* Rê chuột: thẻ nhích lên */
 .plan:hover {
     transform: translateY(-4px);
-    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+    box-shadow: 0 16px 36px var(--color-shadow-hover);
 }
 
 /* Gói nổi bật: viền 2px, nhấc cao 10px */
@@ -85,12 +89,18 @@ h1 {
 .tag {
     align-self: center;
     padding: 3px 14px;
-    background-color: var(--color-page);
+    background-color: var(--color-tag);
     border-radius: 999px;
     font-size: 11px;
     font-weight: bold;
     letter-spacing: 1px;
     color: var(--color-tag-text);
+}
+
+/* Nhãn gói nổi bật */
+.hot .tag {
+    background-color: var(--color-indigo);
+    color: var(--color-card);
 }
 
 .plan h2 {
@@ -101,7 +111,7 @@ h1 {
 /* Giá */
 .price {
     margin: 0 0 16px;
-    font-size: 34px;
+    font-size: clamp(28px, 7vw, 34px);
     font-weight: bold;
     color: var(--color-title);
 }
@@ -112,7 +122,7 @@ h1 {
     color: var(--color-muted);
 }
 
-/* Quyền lợi: flex 1 để các nút thẳng hàng ở đáy */
+/* Quyền lợi: flex 1 đẩy nút xuống đáy */
 .features {
     flex: 1;
     margin: 0 0 20px;
@@ -120,6 +130,12 @@ h1 {
     list-style: none;
     font-size: 13px;
     line-height: 2;
+}
+
+/* Dấu kiểm */
+.features li::before {
+    content: "✓ ";
+    color: var(--color-indigo);
 }
 
 /* Nút gói thường */
@@ -158,7 +174,7 @@ h1 {
     margin: 24px 0 0;
     font-size: 14px;
     text-align: center;
-    color: var(--color-title);
+    color: var(--color-heading);
 }
 
 /* ≤ 768px: 1 cột, bỏ translateY của gói Pro */
@@ -173,28 +189,21 @@ h1 {
     }
 }
 
-/* Chế độ tối theo cài đặt của máy */
+/* Giao diện tối: chỉ nền và tiêu đề trang đổi màu, thẻ gói giữ màu của đề */
 @media (prefers-color-scheme: dark) {
     :root {
-        color-scheme: dark;
         --color-page: #0f172a;
-        --color-tag-text: #a5b4fc;
-        --color-card: #1e293b;
-        --color-line: #334155;
-        --color-title: #f1f5f9;
-        --color-text: #cbd5e1;
-        --color-muted: #94a3b8;
-        --color-button: #334155;
+        --color-heading: #f1f5f9;
     }
 }
 
-/* Viền nhận biết khi điều khiển bằng bàn phím */
+/* Viền focus cho bàn phím */
 :focus-visible {
     outline: 3px solid var(--color-indigo);
     outline-offset: 2px;
 }
 
-/* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
+/* Giảm chuyển động */
 @media (prefers-reduced-motion: reduce) {
     .plan,
     .btn {
@@ -202,7 +211,7 @@ h1 {
     }
 }
 
-/* Tương phản cao theo cài đặt của máy: viền và chữ phụ đậm hẳn lên */
+/* Tương phản cao */
 @media (prefers-contrast: more) {
     :root {
         --color-line: CanvasText;
@@ -211,7 +220,7 @@ h1 {
     }
 }
 
-/* Bản in: bỏ bóng và nút, không cắt đôi thẻ */
+/* Bản in */
 @media print {
     .plan {
         box-shadow: none;
@@ -223,8 +232,8 @@ h1 {
     }
 }
 
-/* Màu vùng chữ được bôi chọn */
+/* Màu bôi chọn */
 ::selection {
-    background-color: #4f46e5;
-    color: #ffffff;
+    background-color: var(--color-indigo);
+    color: var(--color-card);
 }
