@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 29 - Bảng kết quả học tập bằng Bootstrap 6: bảng đáp ứng có sọc, huy hiệu trạng thái và thanh phân trang.">
+  <meta name="author" content="Vũ Gia Huy">
+  <meta name="theme-color" content="#0d6efd">
+  <title>Bài 29 - Bảng dữ liệu sinh viên &amp; Phân trang</title>
+  <link rel="icon" href="data:,">
+  <!-- Bootstrap 6 nạp trước, CSS của bài nạp sau -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1">
+
+  <main class="container py-9">
+    <div class="card shadow-sm">
+      <div class="card-body p-7">
+
+        <!-- Thanh tiêu đề: tên bảng bên trái, huy hiệu học kỳ bên phải -->
+        <div class="d-flex justify-content-between align-items-center mb-5">
+          <h4 class="fw-bold mb-0" id="table-title">Bảng kết quả học tập</h4>
+          <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
+        </div>
+
+        <!-- .table-responsive: màn hình hẹp thì bảng cuộn ngang trong khung, trang không bị vỡ -->
+        <div class="table-responsive">
+          <table class="table table-striped table-hover align-middle" aria-labelledby="table-title">
+            <thead data-bs-theme="dark">
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Mã SV</th>
+                <th scope="col">Họ và tên</th>
+                <th scope="col">Lớp</th>
+                <th scope="col">Điểm TB</th>
+                <th scope="col">Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>2251172001</td><td>Nguyễn Văn An</td><td>64KTPM1</td><td>8.6</td><td><span class="badge theme-success">Đạt</span></td></tr>
+              <tr><td>2</td><td>2251172002</td><td>Trần Thị Bình</td><td>64KTPM1</td><td>7.9</td><td><span class="badge theme-success">Đạt</span></td></tr>
+              <tr><td>3</td><td>2251172003</td><td>Lê Hoàng Cường</td><td>64KTPM2</td><td>6.5</td><td><span class="badge theme-success">Đạt</span></td></tr>
+              <tr><td>4</td><td>2251172004</td><td>Phạm Minh Dũng</td><td>64KTPM2</td><td>4.2</td><td><span class="badge theme-warning">Thi lại</span></td></tr>
+              <tr><td>5</td><td>2251172005</td><td>Hoàng Thu Hà</td><td>64CNTT1</td><td>9.1</td><td><span class="badge theme-success">Đạt</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Phân trang: js/script.js chuyển lớp .active sang trang vừa bấm -->
+        <nav aria-label="Phân trang bảng kết quả">
+          <ul class="pagination justify-content-center mb-0">
+            <li class="page-item disabled"><a class="page-link" href="?page=1" data-step="-1" aria-disabled="true" tabindex="-1">Trước</a></li>
+            <li class="page-item active"><a class="page-link" href="?page=1" aria-current="page">1</a></li>
+            <li class="page-item"><a class="page-link" href="?page=2">2</a></li>
+            <li class="page-item"><a class="page-link" href="?page=3">3</a></li>
+            <li class="page-item"><a class="page-link" href="?page=2" data-step="1">Sau</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/script.js"></script>
+</body>
+</html>

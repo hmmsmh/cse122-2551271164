@@ -1,0 +1,9 @@
+/* Bài 29 - Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)
+   Bootstrap lo toàn bộ kiểu dáng của bảng, huy hiệu và thanh phân trang; tệp này chỉ thêm
+   phần thư viện không có sẵn. CSS của Bootstrap 6 nằm trong @layer nên quy tắc dưới đây
+   luôn thắng, không cần !important. */
+
+/* Mã sinh viên và điểm dùng chữ số cùng bề rộng, nhờ vậy các hàng thẳng cột và dễ so sánh */
+.table td {
+    font-variant-numeric: tabular-nums;
+}
