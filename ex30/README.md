@@ -1,0 +1,76 @@
+# Bài 30 – Bảng điều khiển quản trị Admin Dashboard
+
+Giao diện **CSE.TLU Admin** toàn màn hình dựng bằng Bootstrap 6: thanh bên, 4 thẻ chỉ số có thanh tiến độ và danh sách tiến độ theo chương. Bài thuộc môn CSE122 – Phát triển ứng dụng Web cơ bản, Trường Đại học Thủy lợi.
+
+Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
+
+## Kỹ thuật chính
+
+- Khung `container-fluid px-0` > `row g-0 min-vh-100`: thanh bên 230px, `main.col` chiếm phần còn lại.
+- 4 thẻ chỉ số trên lưới `row g-5` + `md:col-3`; thanh tiến độ cao 6px nhờ biến `--bs-progress-height`.
+- Cùng một lớp `theme-*` tô màu cho nút, huy hiệu và thanh tiến độ; `list-group-flush` khớp khít trong thẻ.
+- Dưới 768px thanh bên trải hết bề ngang và nội dung xuống dưới.
+
+## Cấu trúc thư mục
+
+```text
+ex30/
+├── index.html
+├── css/style.css
+├── images/ex30-preview.jpg
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/hmmsmh/cse122-2551271164.git
+cd cse122-2551271164
+npm start
+```
+
+Mở `localhost:3000/ex30/` trên trình duyệt, hoặc mở `ex30/index.html` bằng Live Server của VS Code.
+
+## Cách sử dụng
+
+1. Mở trang ở màn hình rộng: thanh bên bên trái, nội dung bên phải.
+2. Bấm **Sinh viên**, **Bài tập** hoặc **Báo cáo**: trang cuộn tới khối tương ứng.
+3. Thu hẹp cửa sổ dưới 768px: 4 thẻ chỉ số xếp thành 1 cột.
+
+Đoạn mã tiêu biểu, trích từ `css/style.css`:
+
+```css
+.progress {
+    --bs-progress-height: 6px;
+}
+```
+
+## Ảnh chụp giao diện
+
+![Giao diện Bài 30](images/ex30-preview.jpg)
+
+## Đã kiểm tra
+
+- [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
+- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Trang ghim giao diện sáng (`data-bs-theme="light"`) vì đề dùng các lớp màu cố định; dùng được bằng bàn phím.
+- [x] Trang không báo lỗi trên console.
+- Thuộc tính `style="width: …%"` trên thanh tiến độ là yêu cầu của đề, vì vậy trang có 4 chỗ dùng style nội tuyến.
+
+## Yêu cầu
+
+- Trình duyệt hiện đại: Chrome, Edge, Firefox hoặc Safari bản mới.
+- Có kết nối mạng để nạp Bootstrap 6 từ CDN jsDelivr.
+- Không cần cài đặt hay build; Node.js chỉ cần khi chạy bằng `npm start`.
+
+## Xử lý sự cố
+
+- Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
+- Ảnh không hiện: mở trang từ đúng thư mục `ex30/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+
+## Tác giả
+
+- **Họ và tên:** Vũ Gia Huy
+- **MSSV:** 2551271164
+- **Email:** 2551271164@e.tlu.edu.vn
+- **Repository:** <https://github.com/hmmsmh/cse122-2551271164>
