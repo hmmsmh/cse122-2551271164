@@ -19,7 +19,6 @@ body {
     font-family: "Times New Roman", Times, serif;
     font-size: 17px;
     line-height: 1.7;
-    touch-action: manipulation;
 }
 
 /* Bố cục 2 cột: ảnh trái 300px, chữ phải chiếm phần còn lại */
