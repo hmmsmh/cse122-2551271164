@@ -1,35 +1,44 @@
 /* Bài 11 - Thư viện ảnh danh thắng Việt Nam (figure / figcaption) */
 
+/* Bảng màu của bài, khai báo một lần để dùng lại */
+:root {
+    --color-page: #0f172a;
+    --color-text: #e2e8f0;
+    --color-muted: #94a3b8;
+    --color-card: #1e293b;
+    --color-caption: #cbd5e1;
+}
+
 /* Giao diện nền tối, chữ sáng */
 body {
     margin: 0;
     padding: 32px 16px;
-    background: #0f172a;
-    color: #e2e8f0;
+    background: var(--color-page);
+    color: var(--color-text);
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.thu-vien {
+.gallery {
     max-width: 1000px;
     margin: 0 auto;                 /* căn giữa khung thư viện */
 }
 
-.thu-vien h1 {
+.gallery h1 {
     margin: 0 0 6px;
     font-size: 26px;
     text-align: center;
 }
 
 /* Mô tả phụ: màu xám xanh */
-.mo-ta {
+.intro {
     margin: 0 0 26px;
     font-size: 14px;
-    color: #94a3b8;
+    color: var(--color-muted);
     text-align: center;
 }
 
 /* Lưới ảnh: 3 cột bằng nhau, cách nhau 18px */
-.luoi-anh {
+.grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
@@ -38,7 +47,7 @@ body {
 /* Khung từng ảnh */
 figure {
     margin: 0;                      /* xóa lề 40px mặc định của thẻ figure */
-    background: #1e293b;
+    background: var(--color-card);
     border-radius: 10px;
     overflow: hidden;               /* cắt ảnh theo góc bo của khung */
 }
@@ -54,19 +63,19 @@ figure img {
 figcaption {
     padding: 10px 14px;
     font-size: 13px;
-    color: #cbd5e1;
+    color: var(--color-caption);
 }
 
 /* Máy tính bảng: 2 cột */
 @media (max-width: 800px) {
-    .luoi-anh {
+    .grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 /* Điện thoại: 1 cột */
 @media (max-width: 500px) {
-    .luoi-anh {
+    .grid {
         grid-template-columns: 1fr;
     }
 }
