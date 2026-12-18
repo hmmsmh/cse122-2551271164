@@ -25,6 +25,7 @@ body {
     max-width: 1000px;
     margin: 0 auto;
     background-color: var(--color-surface);
+    color: var(--color-text);
     box-shadow: var(--shadow-page);
 }
 
@@ -68,6 +69,14 @@ header h1 {
     border: 1px solid var(--color-line);
     border-radius: 8px;
     line-height: 1.65;
+    /* Cột dọc: đoạn mô tả giãn ra nên các thẻ cùng hàng cao bằng nhau */
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-page);
 }
 
 /* Ảnh cao 150px, cắt vừa khung nên không bị méo; viền đáy 3px solid #2E7D32 */
@@ -89,6 +98,7 @@ header h1 {
 /* Đoạn mô tả */
 .card p {
     margin: 0 14px 12px;
+    flex: 1;
     font-size: 13px;
     color: var(--color-text);
 }
@@ -123,6 +133,13 @@ header h1 {
 :focus-visible {
     outline: 3px solid var(--color-green);
     outline-offset: 2px;
+}
+
+/* Thẻ nhích lên nhẹ khi rê chuột, chỉ khi máy không yêu cầu giảm chuyển động */
+@media (prefers-reduced-motion: no-preference) {
+    .card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
 }
 
 /* Giảm chuyển động theo cài đặt của máy: không chạy hiệu ứng chuyển tiếp nào */
