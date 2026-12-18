@@ -6,6 +6,7 @@
     --color-green: #2E7D32;
     --color-green-bg: #f4fbf4;
     --color-page: #fffdf7;
+    --color-paper: #fffdf7;
 }
 
 body {
@@ -21,8 +22,10 @@ body {
 /* Khung trang: rộng tối đa 860px, nằm giữa màn hình */
 .page {
     max-width: 860px;
+    min-height: calc(100dvh - 64px);
     margin: 0 auto;
     padding: 32px 16px;
+    background-color: var(--color-paper);
 }
 
 /* Tiêu đề chính 2 dòng: chữ #E65100, dòng trên cỡ 30px in đậm */
@@ -126,13 +129,9 @@ aside ul {
     }
 }
 
-/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
+/* Giao diện tối: chỉ nền ngoài trang báo tối đi, mọi màu đề quy định giữ nguyên */
 @media (prefers-color-scheme: dark) {
     :root {
-        color-scheme: dark;
-        --color-orange: #ff8a3d;
-        --color-green: #66bb6a;
-        --color-green-bg: #16241a;
         --color-page: #17140f;
     }
 }
@@ -173,5 +172,5 @@ aside ul {
 /* Màu vùng chữ được bôi chọn */
 ::selection {
     background-color: var(--color-orange);
-    color: var(--color-page);
+    color: var(--color-paper);
 }
