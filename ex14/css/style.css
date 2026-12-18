@@ -112,14 +112,9 @@ header h1 {
     }
 }
 
-/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
+/* Giao diện tối: chỉ nền ngoài khung trang tối đi, mọi màu đề quy định giữ nguyên */
 @media (prefers-color-scheme: dark) {
     :root {
-        color-scheme: dark;
-        --color-dark-green: #a5d6a7;
-        --color-line: #334033;
-        --color-text: #d7ddd7;
-        --color-surface: #1a1f1a;
         --color-page: #101410;
     }
 }
