@@ -1,0 +1,78 @@
+# Bài 28 – Trình chiếu ảnh Carousel & Tabs
+
+Trang **Khám phá điểm đến** gồm bộ trình chiếu 3 ảnh có hộp chú thích và 3 tab Giới thiệu, Lịch trình, Chi phí (Bootstrap 6). Bài thuộc môn CSE122 – Phát triển ứng dụng Web cơ bản, Trường Đại học Thủy lợi.
+
+Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
+
+## Kỹ thuật chính
+
+- `carousel carousel-overlay` với `data-bs-autoplay="true"`; hàng `carousel-overlay-controls` chứa nút lùi, 3 chấm chỉ mục và nút tiến.
+- Bootstrap 6 bỏ `.carousel-caption`: hộp chú thích tự dựng bằng tiện ích `position-absolute bottom-0 start-50 translate-middle-x`.
+- `nav nav-pills` + `tab-content`, chuyển tab bằng `data-bs-toggle="tab"`; trang không cần tệp JavaScript riêng.
+- Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
+
+## Cấu trúc thư mục
+
+```text
+ex28/
+├── index.html
+├── css/style.css
+├── images/ (3 ảnh .jpg)
+├── images/ex28-preview.jpg
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/hmmsmh/cse122-2551271164.git
+cd cse122-2551271164
+npm start
+```
+
+Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` bằng Live Server của VS Code.
+
+## Cách sử dụng
+
+1. Mở trang: ảnh tự chuyển; rê chuột vào ảnh thì tạm dừng.
+2. Bấm nút ‹ › hoặc 3 chấm chỉ mục để chuyển ảnh.
+3. Bấm **Lịch trình** hoặc **Chi phí** để đổi nội dung khung bên dưới; dùng được phím mũi tên trái, phải.
+
+Đoạn mã tiêu biểu, trích từ `css/style.css`:
+
+```css
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
+```
+
+## Ảnh chụp giao diện
+
+![Giao diện Bài 28](images/ex28-preview.jpg)
+
+## Đã kiểm tra
+
+- [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
+- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Giao diện sáng và tối do Bootstrap tự đổi theo cài đặt của máy; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] Trang không báo lỗi trên console.
+
+## Yêu cầu
+
+- Trình duyệt hiện đại: Chrome, Edge, Firefox hoặc Safari bản mới.
+- Có kết nối mạng để nạp Bootstrap 6 từ CDN jsDelivr.
+- Không cần cài đặt hay build; Node.js chỉ cần khi chạy bằng `npm start`.
+
+## Xử lý sự cố
+
+- Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
+- Ảnh không hiện: mở trang từ đúng thư mục `ex28/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+- Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
+
+## Tác giả
+
+- **Họ và tên:** Vũ Gia Huy
+- **MSSV:** 2551271164
+- **Email:** 2551271164@e.tlu.edu.vn
+- **Repository:** <https://github.com/hmmsmh/cse122-2551271164>
