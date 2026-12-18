@@ -16,7 +16,6 @@ body {
     /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
     text-align: center;
-    touch-action: manipulation;
 }
 
 /* Khung chính: rộng vừa bằng khung đồng hồ */
