@@ -34,7 +34,6 @@ Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao t
 ```text
 cse122-2551271164/
 ├── exNN/          # index.html, css/, js/, images/, README.md
-├── docs/          # ảnh chụp exNN-preview.jpg
 ├── package.json   # npm start
 ├── .gitignore
 └── README.md
@@ -44,9 +43,9 @@ cse122-2551271164/
 
 | | | | | |
 |-|-|-|-|-|
-| ![ex12](docs/ex12-preview.jpg) | ![ex13](docs/ex13-preview.jpg) | ![ex14](ex14/images/ex14-preview.jpg) | ![ex15](ex15/images/ex15-preview.jpg) | ![ex16](ex16/images/ex16-preview.jpg) |
+| ![ex12](ex12/images/ex12-preview.jpg) | ![ex13](ex13/images/ex13-preview.jpg) | ![ex14](ex14/images/ex14-preview.jpg) | ![ex15](ex15/images/ex15-preview.jpg) | ![ex16](ex16/images/ex16-preview.jpg) |
 | ![ex17](ex17/images/ex17-preview.jpg) | ![ex18](ex18/images/ex18-preview.jpg) | ![ex19](ex19/images/ex19-preview.jpg) | ![ex20](ex20/images/ex20-preview.jpg) | ![ex21](ex21/images/ex21-preview.jpg) |
-| ![ex22](ex22/images/ex22-preview.jpg) | ![ex23](ex23/images/ex23-preview.jpg) | ![ex24](docs/ex24-preview.jpg) |  |  |
+| ![ex22](ex22/images/ex22-preview.jpg) | ![ex23](ex23/images/ex23-preview.jpg) | ![ex24](ex24/images/ex24-preview.jpg) |  |  |
 
 Ảnh Bài 01–11 nằm trong thư mục `images/` của từng bài.
 
