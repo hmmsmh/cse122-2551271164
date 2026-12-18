@@ -6,6 +6,7 @@
     --color-orange: #E07B00;
     --color-red: #C62828;
     --color-page: #FFFFFF;
+    --color-paper: #FFFFFF;
     --color-shadow-photo: rgba(0, 0, 0, 0.2);
     --color-shadow-title: rgba(0, 0, 0, 0.3);
 }
@@ -26,9 +27,12 @@ body {
     grid-template-columns: 300px 1fr;
     gap: 20px;
     align-items: start;
+    align-content: start;
     max-width: 860px;
+    min-height: calc(100dvh - 64px);
     margin: 0 auto;
     padding: 32px 16px;
+    background-color: var(--color-paper);
 }
 
 /* Thẻ figure bọc ảnh: bỏ lề mặc định của trình duyệt */
@@ -74,7 +78,7 @@ h1 {
     line-height: 1.2;
     color: var(--color-gold);
     /* lớp 1: viền sáng sát chữ; lớp 2: bóng mờ lệch xuống dưới bên phải */
-    text-shadow: 1px 1px 0 var(--color-page), 3px 3px 5px var(--color-shadow-title);
+    text-shadow: 1px 1px 0 var(--color-paper), 3px 3px 5px var(--color-shadow-title);
 }
 
 /* Khung nội dung: viền 2px dashed #E07B00, bo góc 8px */
@@ -109,11 +113,9 @@ h1 {
     }
 }
 
-/* Chế độ tối: theo cài đặt của máy, chỉ đổi giá trị các biến màu */
+/* Giao diện tối: chỉ nền ngoài trang giấy tối đi, mọi màu đề quy định giữ nguyên */
 @media (prefers-color-scheme: dark) {
     :root {
-        color-scheme: dark;
-        --color-red: #ef5350;
         --color-page: #15120c;
     }
 }
@@ -157,5 +159,5 @@ h1 {
 /* Màu vùng chữ được bôi chọn */
 ::selection {
     background-color: var(--color-red);
-    color: var(--color-page);
+    color: var(--color-paper);
 }
