@@ -18,6 +18,7 @@ ex13/
 ├── css/style.css
 ├── js/script.js
 ├── images/ (00.gif … 09.gif, haicham.gif)
+├── images/ex13-preview.jpg
 └── README.md
 ```
 
@@ -47,7 +48,7 @@ function showNumber(n, tensImage, unitsImage) {
 
 ## Ảnh chụp giao diện
 
-![Giao diện Bài 13](../docs/ex13-preview.jpg)
+![Giao diện Bài 13](images/ex13-preview.jpg)
 
 ## Đã kiểm tra
 
