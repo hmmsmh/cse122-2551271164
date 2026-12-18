@@ -8,19 +8,22 @@
     --color-pink: #FFD9E6;
     --color-red: #D40000;
     --color-blue: #0033CC;
+    --color-text: #000000;
 }
 
 body {
     margin: 0;
     padding: 28px 16px;
     background: var(--color-page);
+    color: var(--color-text);
     /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
 }
 
 /* Khung bài thơ: nền vàng nhạt, có viền xám, căn giữa trang */
 .poem {
-    max-width: 720px;
+    box-sizing: border-box;         /* 640px đã gồm cả padding và viền */
+    max-width: 640px;
     margin: 0 auto;
     padding: 26px;
     background: var(--color-paper);
@@ -30,7 +33,7 @@ body {
 
 /* Tiêu đề: chữ đỏ in đậm trên dải nền hồng */
 .poem h1 {
-    margin: 0 0 24px;
+    margin: 0 -26px 24px;           /* lề âm: dải nền hồng trải hết bề ngang khung */
     padding: 8px;
     background: var(--color-pink);
     color: var(--color-red);
@@ -64,6 +67,13 @@ body {
     border-top: 1px solid var(--color-blue);
 }
 
+/* Giao diện tối: chỉ nền ngoài khung thơ tối đi, màu của đề giữ nguyên */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #1b1b1b;
+    }
+}
+
 /* Màn hình nhỏ: thu lề và cỡ chữ, đường kẻ dài hơn */
 @media (max-width: 600px) {
     .poem {
@@ -71,6 +81,7 @@ body {
     }
 
     .poem h1 {
+        margin: 0 -16px 24px;
         font-size: 24px;
     }
 
