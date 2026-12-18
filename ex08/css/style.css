@@ -1,6 +1,20 @@
 /* Bài 08 - Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" */
 
-/* Cuộn mượt khi bấm liên kết neo (#tinh-yeu, #top...) */
+/* Bảng màu của bài, khai báo một lần để dùng lại */
+:root {
+    --color-page: #eef3f8;
+    --color-text: #222222;
+    --color-white: #FFFFFF;
+    --color-shadow: rgba(15, 23, 42, 0.12);
+    --color-blue: #1668C1;
+    --color-menu: #f7fafd;
+    --color-menu-line: #e3ebf3;
+    --color-muted: #888888;
+    --color-line: #dbe4ee;
+    --color-note: #666666;
+}
+
+/* Cuộn mượt khi bấm liên kết neo (#love, #top...) */
 html {
     scroll-behavior: smooth;
 }
@@ -8,32 +22,32 @@ html {
 body {
     margin: 0;
     padding: 24px 16px;
-    background: #eef3f8;
+    background: var(--color-page);
     font-family: Arial, Helvetica, sans-serif;
-    color: #222222;
+    color: var(--color-text);
 }
 
-.trang {
+.page {
     max-width: 1040px;
     margin: 0 auto;
-    background: #FFFFFF;
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    background: var(--color-white);
+    box-shadow: 0 8px 24px var(--color-shadow);
 }
 
 /* Tiêu đề trang: chữ xanh, có gạch chân màu */
-.dau-trang {
+.masthead {
     padding: 14px 22px;
-    border-bottom: 3px solid #1668C1;
+    border-bottom: 3px solid var(--color-blue);
 }
 
-.dau-trang h1 {
+.masthead h1 {
     margin: 0;
     font-size: 26px;
-    color: #1668C1;
+    color: var(--color-blue);
 }
 
 /* Bố cục chính: menu dọc 210px bên trái, nội dung chiếm phần còn lại */
-.bo-cuc {
+.layout {
     display: grid;
     grid-template-columns: 210px 1fr;
 }
@@ -41,8 +55,8 @@ body {
 /* Menu dọc */
 .menu {
     padding: 16px;
-    background: #f7fafd;
-    border-right: 1px solid #e3ebf3;
+    background: var(--color-menu);
+    border-right: 1px solid var(--color-menu-line);
 }
 
 .menu h2 {
@@ -50,7 +64,7 @@ body {
     font-size: 11px;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: #888888;
+    color: var(--color-muted);
 }
 
 .menu ul {
@@ -63,7 +77,7 @@ body {
     display: block;
     padding: 5px 0;
     font-size: 16px;
-    color: #1668C1;
+    color: var(--color-blue);
     text-decoration: none;
 }
 
@@ -76,78 +90,79 @@ main {
     padding: 22px;
 }
 
-.chuyen-muc {
+.topic {
     scroll-margin-top: 12px;        /* chừa khoảng trống phía trên khi nhảy tới bằng liên kết neo */
 }
 
 /* Thanh tiêu đề chuyên mục: nền xanh, chữ trắng, bo góc nhẹ */
-.thanh-cm {
+.topic-title {
     margin: 6px 0 12px;
     padding: 6px 12px;
-    background: #1668C1;
-    color: #FFFFFF;
+    background: var(--color-blue);
+    color: var(--color-white);
     font-size: 16px;
     font-weight: normal;
     border-radius: 3px;
 }
 
 /* Mỗi bài viết: chữ bên trái (1fr), ảnh minh họa 140px bên phải */
-.bai {
+.post {
     display: grid;
     grid-template-columns: 1fr 140px;
     gap: 20px;
     align-items: start;
     padding: 12px 0;
-    border-bottom: 1px dashed #dbe4ee;   /* đường kẻ mảnh ngăn cách các bài */
+    border-bottom: 1px dashed var(--color-line);   /* đường kẻ mảnh ngăn cách các bài */
 }
 
-.bai h3 {
+.post h3 {
     margin: 0 0 4px;
     font-size: 15px;
-    color: #1668C1;
+    color: var(--color-blue);
 }
 
-.bai p {
+.post p {
     margin: 0;
     font-size: 13.5px;
     line-height: 1.6;
 }
 
-.bai img {
+.post img {
     display: block;
     width: 140px;
+    height: auto;                   /* giữ đúng tỉ lệ ảnh khi thẻ img có width/height */
     border-radius: 6px;
 }
 
-.dang-cap-nhat {
+.updating {
     margin: 0;
     padding: 12px 0;
     font-size: 13.5px;
     font-style: italic;
-    color: #666666;
-    border-bottom: 1px dashed #dbe4ee;
+    color: var(--color-note);
+    border-bottom: 1px dashed var(--color-line);
 }
 
 /* Liên kết "Về đầu trang": căn phải ở cuối mỗi chuyên mục */
-.ve-dau {
+.back-top {
     margin: 8px 0 12px;
     font-size: 13px;
     text-align: right;
 }
 
-.ve-dau a {
-    color: #1668C1;
+.back-top a {
+    color: var(--color-blue);
 }
 
 /* Màn hình nhỏ: menu chuyển lên trên, nằm ngang */
 @media (max-width: 760px) {
-    .bo-cuc {
+    .layout {
         grid-template-columns: 1fr;
     }
 
     .menu {
         border-right: 0;
-        border-bottom: 1px solid #e3ebf3;
+        border-bottom: 1px solid var(--color-menu-line);
     }
 
     .menu ul {
@@ -160,12 +175,12 @@ main {
         padding: 16px;
     }
 
-    .bai {
+    .post {
         grid-template-columns: 1fr 100px;
         gap: 12px;
     }
 
-    .bai img {
+    .post img {
         width: 100px;
     }
 }
