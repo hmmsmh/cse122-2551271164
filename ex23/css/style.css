@@ -58,7 +58,6 @@ h1 {
     overflow: hidden;
     border-radius: 12px;
     box-shadow: 0 8px 20px var(--color-shadow);
-    touch-action: manipulation;
 }
 
 /* Ảnh cao 180px, cắt vừa khung nên không bị méo */
