@@ -10,6 +10,7 @@ const secondTens = document.getElementById('second-tens');
 const secondUnits = document.getElementById('second-units');
 
 const greeting = document.getElementById('greeting');
+const clock = document.getElementById('clock');
 
 // Tải sẵn 10 ảnh chữ số để lúc đổi số không bị chớp
 for (let digit = 0; digit <= 9; digit++) {
@@ -35,12 +36,12 @@ function showNumber(n, tensImage, unitsImage) {
 
 // Lời chào theo giờ hệ thống
 function showGreeting(hour) {
-    let text = 'Chào buổi tối';         // từ 18h trở đi
+    let text = 'Chào buổi tối!';        // từ 18h trở đi
 
     if (hour < 12) {
-        text = 'Chào buổi sáng';        // trước 12h
+        text = 'Chào buổi sáng!';       // trước 12h
     } else if (hour < 18) {
-        text = 'Chào buổi chiều';       // 12h - 17h
+        text = 'Chào buổi chiều!';      // 12h - 17h
     }
 
     // Chỉ ghi lại khi lời chào thật sự đổi, để trình đọc màn hình không đọc lặp mỗi giây
@@ -57,7 +58,13 @@ function tick() {
     showNumber(now.getMinutes(), minuteTens, minuteUnits);
     showNumber(now.getSeconds(), secondTens, secondUnits);
     showGreeting(now.getHours());
+    // Nhãn đọc trọn giờ:phút:giây cho trình đọc màn hình
+    clock.setAttribute('aria-label', `Bây giờ là ${now.toLocaleTimeString('vi-VN', { hour12: false })}`);
 }
 
 tick();                      // hiện giờ ngay khi mở trang
-setInterval(tick, 1000);     // sau đó cứ mỗi giây đồng hồ tự nhảy một lần
+// Chờ tới đúng đầu giây kế tiếp rồi mới bật setInterval, để đồng hồ không lệch nhịp với giờ hệ thống
+setTimeout(() => {
+    tick();
+    setInterval(tick, 1000);
+}, 1000 - (Date.now() % 1000));
