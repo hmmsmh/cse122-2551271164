@@ -18,13 +18,13 @@
         <h1 class="visually-hidden">Phòng thí nghiệm hiệu ứng ảnh với CSS3 và SVG Filter</h1>
 
         <!-- Khung trưng bày: ảnh hoa hồng và dòng chữ nghệ thuật. Lớp của <img> quyết định hiệu ứng đang dùng -->
-        <figure class="frame">
+        <figure class="khung-anh">
             <img src="images/hoahong.gif" alt="Một bông hoa hồng có cành và lá" width="400" height="400" decoding="async" class="gray">
             <figcaption class="metallic-text">Special For You</figcaption>
         </figure>
 
         <!-- Thanh điều khiển 13 nút hiệu ứng; data-effect là tên lớp CSS sẽ gắn vào ảnh. Mặc định chọn Gray -->
-        <div class="toolbar" role="group" aria-label="Chọn hiệu ứng cho ảnh">
+        <div class="thanh-nut" role="group" aria-label="Chọn hiệu ứng cho ảnh">
             <button type="button" class="active" data-effect="gray" aria-pressed="true">Gray</button>
             <button type="button" data-effect="xray" aria-pressed="false">Xray</button>
             <button type="button" data-effect="invert" aria-pressed="false">Invert</button>
@@ -44,9 +44,9 @@
 
     </main>
 
-    <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave); thẻ svg không chiếm chỗ trên trang, CSS gọi bằng filter: url(#wave) -->
+    <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave); thẻ svg không chiếm chỗ trên trang, CSS gọi bằng filter: url(#song) -->
     <svg class="svg-filters" width="0" height="0" aria-hidden="true" focusable="false">
-        <filter id="wave">
+        <filter id="song">
             <!-- feTurbulence sinh nhiễu dạng sóng, feDisplacementMap dùng nhiễu đó để xô lệch các điểm ảnh -->
             <feTurbulence type="turbulence" baseFrequency="0.015 0.05" numOctaves="2" result="noise"/>
             <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G"/>

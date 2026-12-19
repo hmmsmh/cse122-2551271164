@@ -26,7 +26,7 @@ body {
 }
 
 /* Khung trưng bày ảnh ở giữa: nền tối #1c2226, bo góc 12px */
-.frame {
+.khung-anh {
     max-width: 400px;
     margin: 0 auto;
     padding: 18px;
@@ -35,7 +35,7 @@ body {
     text-align: center;
 }
 
-.frame img {
+.khung-anh img {
     display: block;
     width: 100%;
     height: auto;
@@ -59,59 +59,59 @@ body {
 /* 13 hiệu ứng: mỗi hiệu ứng là một lớp gắn vào thẻ <img> */
 
 /* Nhóm filter */
-.frame .gray {
+.khung-anh .gray {
     filter: grayscale(1);
 }
 
-.frame .xray {
+.khung-anh .xray {
     filter: grayscale(1) invert(1);
 }
 
-.frame .invert {
+.khung-anh .invert {
     filter: invert(1);
 }
 
-.frame .glow {
+.khung-anh .glow {
     filter: drop-shadow(0 0 12px var(--color-glow));
 }
 
-.frame .shadow {
+.khung-anh .shadow {
     filter: drop-shadow(5px 5px 3px var(--color-shadow));
 }
 
-.frame .bold-shadow {
+.khung-anh .bold-shadow {
     filter: drop-shadow(9px 9px 0 var(--color-shadow-light));
 }
 
-.frame .drop-shadow {
+.khung-anh .drop-shadow {
     filter: drop-shadow(10px 10px 8px var(--color-blue));
 }
 
-.frame .blur {
+.khung-anh .blur {
     filter: blur(3px);
 }
 
-.frame .wave {
-    filter: url("#wave");
+.khung-anh .wave {
+    filter: url("#song");
 }
 
 /* Mask và Alpha: đề gợi ý chung một công thức opacity(.4) - ảnh chỉ còn đậm 40%, lộ nền tối phía sau */
-.frame .mask,
-.frame .alpha {
+.khung-anh .mask,
+.khung-anh .alpha {
     filter: opacity(0.4);
 }
 
 /* Nhóm transform */
-.frame .flip-h {
+.khung-anh .flip-h {
     transform: scaleX(-1);
 }
 
-.frame .flip-v {
+.khung-anh .flip-v {
     transform: scaleY(-1);
 }
 
 /* Thanh điều khiển 13 nút, tự xuống dòng và căn giữa */
-.toolbar {
+.thanh-nut {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -120,7 +120,7 @@ body {
     margin: 24px auto 0;
 }
 
-.toolbar button {
+.thanh-nut button {
     padding: 7px 14px;
     background-color: var(--color-button);
     border: 1px solid var(--color-button-line);
@@ -132,12 +132,12 @@ body {
     transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.toolbar button:hover {
+.thanh-nut button:hover {
     border-color: var(--color-blue);
 }
 
 /* Nút đang được chọn sáng màu xanh #0d6efd */
-.toolbar button.active {
+.thanh-nut button.active {
     background-color: var(--color-blue);
     border-color: var(--color-blue);
     color: var(--color-white);
@@ -160,11 +160,11 @@ body {
 
 /* Điện thoại: nút nhỏ lại để mỗi hàng chứa được nhiều nút hơn */
 @media (max-width: 480px) {
-    .toolbar {
+    .thanh-nut {
         gap: 8px;
     }
 
-    .toolbar button {
+    .thanh-nut button {
         padding: 6px 10px;
         font-size: 14px;
     }
@@ -186,8 +186,8 @@ body {
 
 /* Giảm chuyển động */
 @media (prefers-reduced-motion: reduce) {
-    .frame img,
-    .toolbar button {
+    .khung-anh img,
+    .thanh-nut button {
         transition: none;
     }
 }
@@ -202,7 +202,7 @@ body {
 
 /* Bản in */
 @media print {
-    .toolbar {
+    .thanh-nut {
         display: none;
     }
 }
