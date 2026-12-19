@@ -18,12 +18,12 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.gallery {
+.thu-vien {
     max-width: 1000px;
     margin: 0 auto;                 /* căn giữa khung thư viện */
 }
 
-.gallery h1 {
+.thu-vien h1 {
     margin: 0 0 6px;
     font-size: 26px;
     text-align: center;
@@ -38,7 +38,7 @@ body {
 }
 
 /* Lưới ảnh: 3 cột bằng nhau, cách nhau 18px */
-.grid {
+.luoi-anh {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
@@ -68,14 +68,14 @@ figcaption {
 
 /* Máy tính bảng: 2 cột */
 @media (max-width: 800px) {
-    .grid {
+    .luoi-anh {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 /* Điện thoại: 1 cột */
 @media (max-width: 500px) {
-    .grid {
+    .luoi-anh {
         grid-template-columns: 1fr;
     }
 }
