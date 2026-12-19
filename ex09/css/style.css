@@ -21,7 +21,7 @@ body {
 }
 
 /* Khung thẻ CV: lưới 2 cột, cột trái 280px, cột phải chiếm phần còn lại */
-.cv {
+.the-cv {
     display: grid;
     grid-template-columns: 280px 1fr;
     max-width: 860px;
@@ -33,7 +33,7 @@ body {
 }
 
 /* Cột trái: nền xanh chuyển sắc, chữ trắng */
-.sidebar {
+.cot-trai {
     padding: 28px 22px;
     background: linear-gradient(180deg, var(--color-blue), var(--color-blue-dark));
     color: var(--color-white);
@@ -87,12 +87,12 @@ body {
 }
 
 /* Cột phải */
-.main {
+.cot-phai {
     padding: 28px 30px;
 }
 
 /* Tiêu đề mục: chữ xanh, có đường gạch chân ngăn cách */
-.main h3 {
+.cot-phai h3 {
     margin: 0 0 6px;
     padding-bottom: 6px;
     font-size: 16px;
@@ -100,7 +100,7 @@ body {
     border-bottom: 2px solid var(--color-line);
 }
 
-.main p {
+.cot-phai p {
     margin: 0 0 18px;
     font-size: 14px;
     line-height: 1.7;
@@ -125,7 +125,7 @@ body {
     font-size: 13px;
 }
 
-.main a {
+.cot-phai a {
     color: var(--color-blue);
 }
 
@@ -138,11 +138,11 @@ body {
 
 /* Màn hình nhỏ: 2 cột xếp chồng thành 1 cột */
 @media (max-width: 700px) {
-    .cv {
+    .the-cv {
         grid-template-columns: 1fr;
     }
 
-    .main {
+    .cot-phai {
         padding: 22px 20px;
     }
 }
