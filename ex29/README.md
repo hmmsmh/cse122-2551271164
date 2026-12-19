@@ -8,7 +8,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex29/>
 
 - `table-responsive` > `table table-striped table-hover align-middle`; đầu bảng tối nhờ `<thead data-bs-theme="dark">`.
 - Huy hiệu `badge theme-success` (Đạt) và `badge theme-warning` (Thi lại); `badge-lg` cho huy hiệu học kỳ.
-- `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu.
+- `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu, và ghi số trang lên thanh địa chỉ (`?page=2`) bằng `history.replaceState`.
 - Khi in ra giấy (`@media print`), thanh phân trang ẩn đi và bảng hiện đủ bề ngang.
 
 ## Cấu trúc thư mục
@@ -35,14 +35,14 @@ Mở `localhost:3000/ex29/` trên trình duyệt, hoặc mở `ex29/index.html` 
 ## Cách sử dụng
 
 1. Bấm trang **2** hoặc **3**: ô đang chọn chuyển sang trang đó.
-2. Bấm **Trước** / **Sau** để lùi hoặc tiến một trang.
+2. Bấm **Trước** / **Sau** để lùi hoặc tiến một trang; tải lại trang vẫn ở đúng trang đang xem.
 3. Thu hẹp cửa sổ xuống 375px: bảng cuộn ngang trong khung, trang không bị vỡ.
 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
 
 ```js
-    const showPage = (index) => {
-        if (index < 0 || index >= pages.length) return;    // không có trang trước trang 1, sau trang cuối
+    const showPage = (index, remember = true) => {
+        if (!(index >= 0 && index < pages.length)) return;  // ngoài khoảng 1..3 hoặc không phải số: bỏ qua
 
         pages.forEach((item, i) => {
             const link = item.querySelector('.page-link');
@@ -55,6 +55,13 @@ Mở `localhost:3000/ex29/` trên trình duyệt, hoặc mở `ex29/index.html` 
 
         setDisabled(previous, index === 0);
         setDisabled(next, index === pages.length - 1);
+
+        // Ghi số trang lên thanh địa chỉ mà không tải lại và không thêm bước vào lịch sử duyệt
+        if (remember) {
+            const url = new URL(location.href);
+            url.searchParams.set('page', index + 1);
+            history.replaceState(null, '', url);
+        }
     };
 ```
 
