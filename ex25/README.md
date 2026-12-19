@@ -8,7 +8,8 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex25/>
 
 - `navbar lg:navbar-expand` kèm `<dialog class="drawer drawer-end">`: menu nằm ngang từ 1024px, hẹp hơn thì trượt ra từ bên phải.
 - Lưới `row g-7` + `md:col-4`; thẻ `card h-100` cao bằng nhau, ảnh cao 180px với `object-fit: cover`.
-- `js/script.js` đóng drawer sau khi chọn một mục menu.
+- `js/script.js` đánh dấu mục menu vừa chọn (`.active`, `aria-current`) và đóng drawer sau khi chọn.
+- Rê chuột vào thẻ: thẻ nhấc lên và ảnh phóng nhẹ bằng `transform`, chỉ khi máy không bật giảm chuyển động.
 
 ## Cấu trúc thư mục
 
