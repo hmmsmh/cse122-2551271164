@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex05/>
 - `list-style-type: square` và `circle` cho hai danh sách.
 - Nhãn mục `display: inline-block` nền hồng `#FFC0CB`.
 - Bảng màu của đề khai báo bằng biến CSS trong `:root`.
+- Khi máy ở chế độ tối, nền ngoài tối đi và nội dung nằm trên một tờ giấy trắng, màu của đề giữ nguyên.
 
 ## Cấu trúc thư mục
 
