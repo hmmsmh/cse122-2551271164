@@ -7,3 +7,18 @@
 .table td {
     font-variant-numeric: tabular-nums;
 }
+
+/* In bảng ra giấy: bỏ thanh phân trang và bóng đổ, bảng hiện đủ bề ngang thay vì cuộn */
+@media print {
+    .pagination {
+        display: none;
+    }
+
+    .card {
+        box-shadow: none;
+    }
+
+    .table-responsive {
+        overflow: visible;
+    }
+}
