@@ -8,6 +8,30 @@
     object-fit: cover;
 }
 
+/* Khung thẻ cắt phần ảnh tràn ra khi ảnh được phóng to */
+.card {
+    overflow: hidden;
+}
+
+/* Rê chuột hoặc Tab vào nút "Xem thêm": thẻ nhấc lên và ảnh phóng nhẹ.
+   Chỉ bật khi người dùng không chọn "giảm chuyển động" trong hệ điều hành */
+@media (prefers-reduced-motion: no-preference) {
+    .card,
+    .card-img-top {
+        transition: transform 0.25s ease;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: translateY(-4px);
+    }
+
+    .card:hover .card-img-top,
+    .card:focus-within .card-img-top {
+        transform: scale(1.04);
+    }
+}
+
 /* Bấm "Điểm đến" hoặc "Liên hệ": trang cuộn tới đúng phần, chừa một khoảng phía trên cho dễ nhìn */
 :target {
     scroll-margin-top: 1rem;
