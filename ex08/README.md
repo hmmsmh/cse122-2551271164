@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex08/>
 - `scroll-behavior: smooth` và `scroll-margin-top` cho việc cuộn.
 - CSS Grid `210px 1fr` cho bố cục, mỗi bài viết là lưới `1fr 140px`.
 - Bảng màu khai báo bằng biến CSS trong `:root`.
+- `<nav aria-label>`, viền `:focus-visible` cho liên kết và `<footer>` cuối trang.
 
 ## Cấu trúc thư mục
 
