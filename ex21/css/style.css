@@ -38,9 +38,10 @@ body {
     gap: 16px;
     padding: 16px 20px;
     background-color: var(--color-red);
-    /* Dải đỏ mờ dần che mép trái của ảnh nền */
+    /* Dải đỏ che mép trái ảnh nền; mốc tính theo bề rộng ảnh */
+    --photo: 760px;
     background-image:
-        linear-gradient(to left, transparent 520px, var(--color-red) 760px),
+        linear-gradient(to left, transparent calc(var(--photo) - 240px), var(--color-red) var(--photo)),
         url("../images/Nen_banner.jpg");
     background-repeat: no-repeat;
     background-position: right center;
@@ -105,6 +106,16 @@ body {
     border-radius: 6px;
 }
 
+/* Mục menu con là liên kết; rê chuột thì gạch chân */
+.submenu a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.submenu a:hover {
+    text-decoration: underline;
+}
+
 /* Phần nội dung */
 .content {
     margin-top: 20px;
@@ -125,7 +136,7 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 14px;
-    padding: 16px 12px;
+    padding: 16px 11px;     /* còn 138px: ảnh 136px + viền */
     background-color: var(--color-surface);
 }
 
@@ -177,7 +188,7 @@ body {
     outline-offset: 2px;
 }
 
-/* Giao diện tối: chỉ đổi nền vùng nội dung và đường kẻ, các màu đề quy định (đỏ, vàng) giữ nguyên */
+/* Giao diện tối: chỉ đổi nền nội dung và đường kẻ */
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
@@ -186,15 +197,7 @@ body {
     }
 }
 
-/* Giảm chuyển động theo cài đặt của máy */
-@media (prefers-reduced-motion: reduce) {
-    * {
-        transition: none;
-        animation: none;
-    }
-}
-
-/* Tương phản cao theo cài đặt của máy */
+/* Tương phản cao */
 @media (prefers-contrast: more) {
     :root {
         --color-line: CanvasText;
@@ -214,7 +217,7 @@ body {
     }
 }
 
-/* Màu chữ được bôi chọn */
+/* Chữ bôi chọn */
 ::selection {
     background-color: var(--color-red);
     color: var(--color-white);

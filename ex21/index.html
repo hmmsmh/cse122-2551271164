@@ -19,16 +19,16 @@
 
         <!-- Vùng 1 - Banner: logo bên trái, tiêu đề bên cạnh -->
         <header class="banner">
-            <img src="images/LogoTT.gif" alt="Logo TT của trung tâm" width="96" height="96" decoding="async">
+            <img src="images/LogoTT.gif" alt="Logo TT của trung tâm" width="64" height="64" decoding="async">
             <h1>Hệ thống bài tập Lập trình Web</h1>
         </header>
 
-        <!-- Vùng 2 - Menu dọc bên trái: 4 mục liên kết -->
+        <!-- Vùng 2 - Menu dọc bên trái: 4 mục dẫn tới các bài cùng chủ đề trong bộ bài tập -->
         <nav class="menu" aria-label="Chuyên mục">
-            <a href="https://developer.mozilla.org/docs/Web/HTML">Ngôn ngữ HTML</a>
-            <a href="https://developer.mozilla.org/docs/Web/JavaScript">Ngôn ngữ JavaScript</a>
-            <a href="https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects">Các đối tượng trong JavaScript</a>
-            <a href="https://developer.mozilla.org/docs/Web/CSS/CSS_grid_layout">CSS và bố cục hiện đại</a>
+            <a href="../ex01/index.html">Ngôn ngữ HTML</a>
+            <a href="../ex12/index.html">Ngôn ngữ JavaScript</a>
+            <a href="../ex13/index.html">Các đối tượng trong JavaScript</a>
+            <a href="../ex18/index.html">CSS và bố cục hiện đại</a>
         </nav>
 
         <!-- Vùng 3 - Nội dung chính: hộp vàng chứa menu con và phần nội dung -->
@@ -36,12 +36,12 @@
             <h2 id="content-title">Bài tập HTML cơ bản</h2>
 
             <ul class="submenu" aria-label="Chủ đề bài tập">
-                <li>Đảo chuỗi</li>
-                <li>Phân tích chuỗi</li>
-                <li>Tìm và thay thế</li>
+                <li><a href="#content">Đảo chuỗi</a></li>
+                <li><a href="#content">Phân tích chuỗi</a></li>
+                <li><a href="#content">Tìm và thay thế</a></li>
             </ul>
 
-            <div class="content">
+            <div class="content" id="content">
                 <p>Thiết kế trang web có nội dung như sau:</p>
                 <p class="center">Trung Tâm Tin học – ĐH KHTN<br>Chào mừng các bạn đến với ngôn ngữ HTML</p>
             </div>
