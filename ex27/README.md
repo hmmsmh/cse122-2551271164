@@ -21,6 +21,7 @@ ex27/
 ├── js/script.js
 ├── images/ (3 ảnh .jpg)
 ├── images/ex27-preview.jpg
+├── images/ex27-state.jpg
 └── README.md
 ```
 
@@ -58,6 +59,10 @@ Mở `localhost:3000/ex27/` trên trình duyệt, hoặc mở `ex27/index.html` 
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 27](images/ex27-preview.jpg)
+
+Hộp thoại chi tiết đang mở:
+
+![Hộp thoại chi tiết đang mở](images/ex27-state.jpg)
 
 ## Đã kiểm tra
 

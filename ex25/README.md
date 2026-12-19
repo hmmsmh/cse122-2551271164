@@ -20,6 +20,7 @@ ex25/
 ├── js/script.js
 ├── images/ (3 ảnh .jpg)
 ├── images/ex25-preview.jpg
+├── images/ex25-state.jpg
 └── README.md
 ```
 
@@ -51,6 +52,10 @@ Mở `localhost:3000/ex25/` trên trình duyệt, hoặc mở `ex25/index.html` 
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 25](images/ex25-preview.jpg)
+
+Màn hình 390px: menu mở dạng drawer:
+
+![Màn hình 390px: menu mở dạng drawer](images/ex25-state.jpg)
 
 ## Đã kiểm tra
 

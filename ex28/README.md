@@ -19,6 +19,7 @@ ex28/
 ├── css/style.css
 ├── images/ (3 ảnh .jpg)
 ├── images/ex28-preview.jpg
+├── images/ex28-state.jpg
 └── README.md
 ```
 
@@ -50,6 +51,10 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 28](images/ex28-preview.jpg)
+
+Ảnh thứ hai và tab Lịch trình:
+
+![Ảnh thứ hai và tab Lịch trình](images/ex28-state.jpg)
 
 ## Đã kiểm tra
 

@@ -18,6 +18,7 @@ ex26/
 ├── css/style.css
 ├── js/script.js
 ├── images/ex26-preview.jpg
+├── images/ex26-state.jpg
 └── README.md
 ```
 
@@ -51,6 +52,10 @@ Mở `localhost:3000/ex26/` trên trình duyệt, hoặc mở `ex26/index.html` 
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 26](images/ex26-preview.jpg)
+
+Sau khi gửi biểu mẫu hợp lệ:
+
+![Sau khi gửi biểu mẫu hợp lệ](images/ex26-state.jpg)
 
 ## Đã kiểm tra
 

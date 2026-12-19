@@ -20,6 +20,7 @@ ex30/
 ├── css/style.css
 ├── js/script.js
 ├── images/ex30-preview.jpg
+├── images/ex30-state.jpg
 └── README.md
 ```
 
@@ -50,6 +51,10 @@ Mở `localhost:3000/ex30/` trên trình duyệt, hoặc mở `ex30/index.html` 
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 30](images/ex30-preview.jpg)
+
+Màn hình 390px: thanh bên nằm trên, các thẻ chỉ số xếp một cột:
+
+![Màn hình 390px: thanh bên nằm trên, các thẻ chỉ số xếp một cột](images/ex30-state.jpg)
 
 ## Đã kiểm tra
 

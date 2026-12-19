@@ -19,6 +19,7 @@ ex29/
 ├── css/style.css
 ├── js/script.js
 ├── images/ex29-preview.jpg
+├── images/ex29-state.jpg
 └── README.md
 ```
 
@@ -68,6 +69,10 @@ Mở `localhost:3000/ex29/` trên trình duyệt, hoặc mở `ex29/index.html` 
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 29](images/ex29-preview.jpg)
+
+Màn hình 390px, đang ở trang 2: bảng cuộn ngang trong khung:
+
+![Màn hình 390px, đang ở trang 2: bảng cuộn ngang trong khung](images/ex29-state.jpg)
 
 ## Đã kiểm tra
 
