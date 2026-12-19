@@ -86,6 +86,13 @@ body {
     text-decoration: underline;
 }
 
+/* Viền nhận biết khi đi tới liên kết bằng phím Tab */
+.contact a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
 /* Cột phải */
 .cot-phai {
     padding: 28px 30px;
