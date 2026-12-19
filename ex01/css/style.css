@@ -11,7 +11,13 @@
     --color-text: #000000;
 }
 
+/* Flexbox trên <body> đưa khung thơ ra giữa màn hình theo cả hai chiều */
 body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: 100vh;
     margin: 0;
     padding: 28px 16px;
     background: var(--color-page);
@@ -21,41 +27,43 @@ body {
 }
 
 /* Khung bài thơ: nền vàng nhạt, có viền xám, căn giữa trang */
+main {
+    width: 100%;
+    max-width: 640px;               /* khung rộng 640px, màn hình hẹp hơn thì co theo */
+}
+
 .khung-tho {
-    box-sizing: border-box;         /* 640px đã gồm cả padding và viền */
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 26px;
+    padding: 24px;
     background: var(--color-paper);
     border: 1px solid var(--color-line);
     text-align: center;             /* căn giữa tiêu đề và mọi câu thơ */
 }
 
-/* Tiêu đề: chữ đỏ in đậm trên dải nền hồng */
+/* Tiêu đề: chữ đỏ in đậm trên dải băng hồng đầu bài */
 .khung-tho h1 {
-    margin: 0 -26px 24px;           /* lề âm: dải nền hồng trải hết bề ngang khung */
-    padding: 8px;
+    margin: 0 0 20px;
+    padding: 6px 0;
     background: var(--color-pink);
     color: var(--color-red);
-    font-size: 28px;
+    font-size: 26px;
     font-weight: bold;
 }
 
-/* Ba khổ thơ: in nghiêng */
-.khung-tho p {
+/* Ba khổ thơ dùng chung lớp .kho: in nghiêng, dòng cao 1.7 */
+.kho {
     margin: 0;
     font-size: 18px;
     font-style: italic;
     line-height: 1.7;
 }
 
-/* Khổ 1 và khổ 3: xanh dương */
-.kho-xanh {
+/* Khổ 1 và khổ 3 thêm lớp .xanh: xanh dương */
+.xanh {
     color: var(--color-blue);
 }
 
-/* Khổ 2: đỏ */
-.kho-do {
+/* Khổ 2 thêm lớp .do: tái dùng định dạng khổ thơ, chỉ đổi màu chữ sang đỏ */
+.do {
     color: var(--color-red);
 }
 
@@ -81,11 +89,10 @@ body {
     }
 
     .khung-tho h1 {
-        margin: 0 -16px 24px;
         font-size: 24px;
     }
 
-    .khung-tho p {
+    .kho {
         font-size: 16px;
     }
 
