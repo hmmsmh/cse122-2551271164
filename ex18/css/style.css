@@ -45,19 +45,19 @@ h1 span {
 }
 
 /* Khung bài báo: 2 cột tỉ lệ 2fr 1fr, cách nhau 24px */
-.columns {
+.cot-bai {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 24px;
 }
 
-.columns p {
+.cot-bai p {
     margin: 0 0 12px;
     text-align: justify;
 }
 
 /* Drop Cap: chỉ chữ cái đầu của đoạn văn đầu tiên được phóng to, màu #E65100, cỡ 3rem */
-.columns p:first-of-type::first-letter {
+.cot-bai p:first-of-type::first-letter {
     float: left;
     margin-right: 8px;
     font-size: 3rem;
@@ -72,7 +72,7 @@ figure {
 }
 
 /* Ảnh ở cột phải: rộng vừa cột, bo góc 8px */
-.columns img {
+.cot-bai img {
     display: block;
     width: 100%;
     height: auto;
@@ -114,11 +114,11 @@ aside ul {
 
 /* Máy tính bảng và điện thoại: bài báo còn 1 cột, ảnh nằm dưới chữ */
 @media (max-width: 640px) {
-    .columns {
+    .cot-bai {
         grid-template-columns: 1fr;
     }
 
-    .columns img {
+    .cot-bai img {
         max-width: 360px;
     }
 }

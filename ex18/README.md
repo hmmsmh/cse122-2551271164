@@ -42,7 +42,7 @@ Mở `localhost:3000/ex18/` trên trình duyệt, hoặc mở `ex18/index.html` 
 Đoạn mã tiêu biểu, trích từ `css/style.css`:
 
 ```css
-.columns p:first-of-type::first-letter {
+.cot-bai p:first-of-type::first-letter {
     float: left;
     margin-right: 8px;
     font-size: 3rem;
