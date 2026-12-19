@@ -20,7 +20,7 @@ body {
 }
 
 /* Khung trang: thẻ trắng có đổ bóng */
-.promo {
+.khung-km {
     max-width: 860px;
     margin: 0 auto;
     background: var(--color-white);
@@ -28,20 +28,20 @@ body {
 }
 
 /* Dải tiêu đề chính: nền đỏ, chữ trắng, căn giữa */
-.promo header {
+.khung-km header {
     padding: 14px;
     background: var(--color-red);
     color: var(--color-white);
     text-align: center;
 }
 
-.promo header h1 {
+.khung-km header h1 {
     margin: 0;
     font-size: 22px;
 }
 
 /* Dải tiêu đề phụ: nền hồng nhạt, chữ đỏ in đậm, căn giữa */
-.subtitle {
+.dai-phu {
     padding: 7px;
     background: var(--color-pink);
     color: var(--color-red);
