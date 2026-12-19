@@ -10,6 +10,9 @@
   },
   "scripts": {
     "start": "npx serve .",
-    "serve": "npx serve ."
+    "serve": "npx serve .",
+    "lint:html": "npx html-validate \"ex*/index.html\"",
+    "lint:css": "npx csstree-validator .",
+    "lint": "npm run lint:html && npm run lint:css"
   }
 }
