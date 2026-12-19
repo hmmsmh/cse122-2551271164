@@ -9,6 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex16/>
 - Mảng trạng thái `tasks` gồm các đối tượng `{ id, name, done }`.
 - DOM API `createElement`, `append`, `remove`, `classList.toggle`; nội dung ghi bằng `textContent`.
 - Dùng `<form>` với sự kiện `submit` nên bấm **Thêm** hay nhấn Enter đều được; một trình lắng nghe `click` chung cho cả danh sách.
+- Danh sách được ghi nhớ bằng `localStorage`, tải lại trang không mất; việc đã xong có dấu ✓ trong ô, không chỉ đổi màu.
 
 ## Cấu trúc thư mục
 
@@ -40,9 +41,14 @@ Mở `localhost:3000/ex16/` trên trình duyệt, hoặc mở `ex16/index.html` 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
 
 ```js
-function updateCounter() {
-    const remaining = tasks.filter((task) => !task.done).length;
-    counter.textContent = `Còn ${remaining} việc chưa hoàn thành`;
+function toggleTask(id, item) {
+    const task = tasks.find((current) => current.id === id);
+    if (!task) return;      // dòng không còn trong mảng (trang bị can thiệp): bỏ qua
+
+    task.done = !task.done;
+    item.classList.toggle('done', task.done);
+    item.querySelector('.o-kiem').setAttribute('aria-pressed', task.done);
+    updateCounter();
 }
 ```
 
