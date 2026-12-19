@@ -86,6 +86,12 @@ h1 {
     text-decoration: underline;
 }
 
+/* Viền nhận biết khi đi tới liên kết bằng phím Tab */
+.copyright a:focus-visible {
+    outline: 2px solid var(--color-rose);
+    outline-offset: 3px;
+}
+
 /* Giao diện tối: nền ngoài tối đi, nội dung nằm trên một tờ giấy trắng nên màu của đề giữ nguyên */
 @media (prefers-color-scheme: dark) {
     :root {
