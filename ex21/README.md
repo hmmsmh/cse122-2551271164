@@ -6,7 +6,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex21/>
 
 ## Kỹ thuật chính
 
-- Bản đồ vùng `"banner banner banner"` / `"menu main ads"` với 3 cột `200px 1fr 160px`.
+- Bản đồ vùng `"banner banner banner"` / `"menu main qc"` với 3 cột `200px 1fr 160px`.
 - Menu nền chuyển sắc `#C62828 → #8E0000`; banner có logo và ảnh nền.
 - `@media (max-width: 768px)` gộp về 1 cột chỉ bằng cách khai báo lại bản đồ vùng.
 - JavaScript: phím mũi tên lên, xuống, Home, End chuyển giữa các liên kết của menu.
@@ -48,7 +48,7 @@ Mở `localhost:3000/ex21/` trên trình duyệt, hoặc mở `ex21/index.html` 
     grid-template-rows: auto 1fr;
     grid-template-areas:
         "banner banner banner"
-        "menu   main   ads";
+        "menu   main   qc";
     min-height: 100dvh;
 }
 ```
