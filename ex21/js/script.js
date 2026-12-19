@@ -3,9 +3,9 @@
 
 // Menu dọc: ngoài phím Tab, có thể dùng mũi tên lên / xuống và Home / End để chuyển giữa 4 liên kết
 const menu = document.querySelector('.menu');
-const links = [...menu.querySelectorAll('a')];
+const links = menu ? [...menu.querySelectorAll('a')] : [];     // trang thiếu menu thì danh sách rỗng
 
-menu.addEventListener('keydown', (event) => {
+menu?.addEventListener('keydown', (event) => {
     const current = links.indexOf(document.activeElement);
     const targets = { ArrowDown: current + 1, ArrowUp: current - 1, Home: 0, End: links.length - 1 };
 
