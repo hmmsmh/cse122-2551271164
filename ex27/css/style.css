@@ -7,3 +7,16 @@
     height: 175px;
     object-fit: cover;
 }
+
+/* Rê chuột hoặc Tab vào nút "Chi tiết": thẻ nhấc nhẹ lên.
+   Chỉ bật khi người dùng không chọn "giảm chuyển động" trong hệ điều hành */
+@media (prefers-reduced-motion: no-preference) {
+    .card {
+        transition: transform 0.25s ease;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: translateY(-4px);
+    }
+}
