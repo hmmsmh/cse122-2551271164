@@ -3,6 +3,7 @@
 /* Bảng màu của bài, khai báo một lần để dùng lại */
 :root {
     --color-page: #f4f4f4;
+    --color-ink: #000000;
     --color-gold: #C9A227;
     --color-gold-dark: #A8861B;
     --color-white: #FFFFFF;
@@ -17,6 +18,7 @@ body {
     background: var(--color-page);
     /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
+    color: var(--color-ink);
 }
 
 /* Khung quảng cáo: nền vàng mù tạt chuyển sắc, chữ trắng */
