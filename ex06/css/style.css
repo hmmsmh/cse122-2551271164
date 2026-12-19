@@ -36,7 +36,7 @@ h1 {
 }
 
 /* Bố cục 2 cột: cột ảnh 220px, cột bảng chiếm phần còn lại */
-.layout {
+.bo-cuc {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
@@ -108,7 +108,7 @@ tbody tr:nth-child(even) {
 
 /* Màn hình nhỏ: ảnh lên trên, bảng xuống dưới */
 @media (max-width: 600px) {
-    .layout {
+    .bo-cuc {
         grid-template-columns: 1fr;
     }
 
