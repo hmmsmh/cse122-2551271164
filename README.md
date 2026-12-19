@@ -18,11 +18,11 @@ cd cse122-2551271164
 npm start   # chạy "npx serve ." rồi mở localhost:3000/exNN/ (NN từ 01 đến 30)
 ```
 
-Không cần build. Cách khác: mở thư mục bằng VS Code, bấm chuột phải tệp `index.html` của bài cần xem, chọn **Open with Live Server**.
+Không cần build. Cách khác: mở `index.html` của bài bằng **Live Server** trong VS Code.
 
 ## Cách sử dụng
 
-Bấm tên bài trong bảng cuối trang để mở bản demo; cột “Thao tác” ghi cách dùng. Mỗi thư mục bài có `README.md` riêng: kỹ thuật, cách dùng, đoạn mã và ảnh chụp. Mọi bài nạp tệp theo cùng một cách:
+Bấm tên bài trong bảng cuối trang để mở demo. Mỗi thư mục bài có `README.md` riêng: kỹ thuật, cách dùng, đoạn mã và ảnh chụp. Mọi bài nạp tệp theo cùng một cách:
 
 ```html
 <link rel="stylesheet" href="css/style.css">
@@ -48,14 +48,22 @@ cse122-2551271164/
 | ![ex22](ex22/images/ex22-preview.jpg) | ![ex23](ex23/images/ex23-preview.jpg) | ![ex24](ex24/images/ex24-preview.jpg) | ![ex25](ex25/images/ex25-preview.jpg) | ![ex26](ex26/images/ex26-preview.jpg) |
 | ![ex27](ex27/images/ex27-preview.jpg) | ![ex28](ex28/images/ex28-preview.jpg) | ![ex29](ex29/images/ex29-preview.jpg) | ![ex30](ex30/images/ex30-preview.jpg) |  |
 
-Bài 01–11: ảnh trong `images/` của từng bài.
 
-## Danh sách bài tập
-
-Bài 01–11 (HTML và CSS; demo ghi trong README của bài): [Trang thơ](ex01/), [Tour Trung Hoa](ex02/), [Vịnh Hạ Long](ex03/), [Đà Nẵng](ex04/), [Hoa tươi Nhân Ái](ex05/), [Món ngon Hà Nội](ex06/), [Double Rich](ex07/), [Cổng thông tin](ex08/), [CV Online](ex09/), [Biểu mẫu liên hệ](ex10/), [Thư viện ảnh](ex11/).
+## Danh sách 30 bài tập
 
 | Bài | Demo | Thao tác |
 |-|-|-|
+| 01 | [Trang thơ](https://hmmsmh.github.io/cse122-2551271164/ex01/) | Đọc bài thơ |
+| 02 | [Tour Trung Hoa](https://hmmsmh.github.io/cse122-2551271164/ex02/) | Ảnh nổi bên phải |
+| 03 | [Vịnh Hạ Long](https://hmmsmh.github.io/cse122-2551271164/ex03/) | Chữ cái đầu rơi |
+| 04 | [Đà Nẵng](https://hmmsmh.github.io/cse122-2551271164/ex04/) | Rê chuột vào ảnh |
+| 05 | [Hoa tươi Nhân Ái](https://hmmsmh.github.io/cse122-2551271164/ex05/) | Hai kiểu danh sách |
+| 06 | [Món ngon Hà Nội](https://hmmsmh.github.io/cse122-2551271164/ex06/) | Rê chuột vào bảng |
+| 07 | [Double Rich](https://hmmsmh.github.io/cse122-2551271164/ex07/) | Bố cục 2 cột |
+| 08 | [Cổng thông tin](https://hmmsmh.github.io/cse122-2551271164/ex08/) | Bấm một chuyên mục |
+| 09 | [CV Online](https://hmmsmh.github.io/cse122-2551271164/ex09/) | Bấm email |
+| 10 | [Biểu mẫu liên hệ](https://hmmsmh.github.io/cse122-2551271164/ex10/) | Điền rồi bấm gửi |
+| 11 | [Thư viện ảnh](https://hmmsmh.github.io/cse122-2551271164/ex11/) | Rê chuột vào thẻ ảnh |
 | 12 | [In lịch tờ](https://hmmsmh.github.io/cse122-2551271164/ex12/) | Nhập ngày, bấm **In lịch** |
 | 13 | [Đồng hồ số](https://hmmsmh.github.io/cse122-2551271164/ex13/) | Tự chạy theo giờ máy |
 | 14 | [6 kỳ quan](https://hmmsmh.github.io/cse122-2551271164/ex14/) | Thẻ dựng từ mảng JS |
