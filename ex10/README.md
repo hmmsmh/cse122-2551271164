@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex10/>
 - Kiểu ô nhập HTML5: `email`, `tel`, `select`, `textarea`, `checkbox`; thuộc tính `required`.
 - Hàng hai cột bằng CSS Grid `1fr 1fr`.
 - Bảng màu khai báo bằng biến CSS trong `:root`.
+- `autocomplete` cho họ tên, email, số điện thoại; `aria-describedby` nối biểu mẫu với dòng mô tả.
 
 ## Cấu trúc thư mục
 
