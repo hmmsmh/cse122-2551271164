@@ -24,7 +24,7 @@ body {
 }
 
 /* Khung biểu mẫu: rộng 560px, viền #fed7aa, bo góc 12px, nền #FFFFFF */
-.signup {
+.the-dk {
     box-sizing: border-box;
     width: 560px;
     max-width: calc(100% - 32px);
@@ -36,7 +36,7 @@ body {
     box-shadow: var(--shadow-card);
 }
 
-.signup h1 {
+.the-dk h1 {
     margin: 0 0 2px;
     font-size: 19px;
     color: var(--color-orange);
@@ -91,35 +91,35 @@ body {
 }
 
 /* Ô nhập trạng thái lỗi: viền 2px solid #dc2626, nền #fef2f2 */
-input.invalid {
+input.loi {
     border: 2px solid var(--color-error);
     background-color: var(--color-error-bg);
 }
 
 /* Ô nhập trạng thái đúng: viền 2px solid #16a34a, nền #ffffff */
-input.valid {
+input.ok {
     border: 2px solid var(--color-ok);
     background-color: var(--color-ok-bg);
 }
 
 /* Dòng thông báo dưới ô: luôn giữ chỗ một dòng để biểu mẫu không giật khi hiện chữ */
-.message {
+.tb {
     min-height: 14px;
     margin-top: 6px;
     font-size: 12px;
     line-height: 14px;
 }
 
-.message.invalid {
+.tb.loi {
     color: var(--color-error);
 }
 
-.message.valid {
+.tb.ok {
     color: var(--color-ok);
 }
 
 /* Nút Đăng ký: nền #c2410c, chữ #FFFFFF, rộng 100%, bo góc 8px */
-.signup button {
+.the-dk button {
     width: 100%;
     margin-top: 6px;
     padding: 10px;
@@ -132,7 +132,7 @@ input.valid {
     cursor: pointer;
 }
 
-.signup button:hover {
+.the-dk button:hover {
     filter: brightness(1.1);
 }
 
@@ -144,7 +144,7 @@ input.valid {
 
 /* Điện thoại: thu hẹp phần đệm của khung */
 @media (max-width: 480px) {
-    .signup {
+    .the-dk {
         padding: 20px 16px;
     }
 }
@@ -179,11 +179,11 @@ input.valid {
         background: none;
     }
 
-    .signup {
+    .the-dk {
         box-shadow: none;
     }
 
-    .signup button {
+    .the-dk button {
         display: none;
     }
 }
