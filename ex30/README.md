@@ -9,6 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 - Khung `container-fluid px-0` > `row g-0 min-vh-100`: thanh bên 230px, `main.col` chiếm phần còn lại.
 - 4 thẻ chỉ số trên lưới `row g-5` + `md:col-3`; thanh tiến độ cao 6px nhờ biến `--bs-progress-height`.
 - Cùng một lớp `theme-*` tô màu cho nút, huy hiệu và thanh tiến độ; `list-group-flush` khớp khít trong thẻ.
+- `js/script.js` tô sáng mục vừa bấm trong thanh bên (đổi các lớp `active bg-primary rounded` và `fg-opacity-50`).
 - Dưới 768px thanh bên trải hết bề ngang và nội dung xuống dưới.
 
 ## Cấu trúc thư mục
@@ -17,6 +18,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 ex30/
 ├── index.html
 ├── css/style.css
+├── js/script.js
 ├── images/ex30-preview.jpg
 └── README.md
 ```
@@ -34,7 +36,7 @@ Mở `localhost:3000/ex30/` trên trình duyệt, hoặc mở `ex30/index.html` 
 ## Cách sử dụng
 
 1. Mở trang ở màn hình rộng: thanh bên bên trái, nội dung bên phải.
-2. Bấm **Sinh viên**, **Bài tập** hoặc **Báo cáo**: trang cuộn tới khối tương ứng.
+2. Bấm **Sinh viên**, **Bài tập** hoặc **Báo cáo**: trang cuộn tới khối tương ứng và mục đó được tô sáng.
 3. Thu hẹp cửa sổ dưới 768px: 4 thẻ chỉ số xếp thành 1 cột.
 
 Đoạn mã tiêu biểu, trích từ `css/style.css`:
@@ -67,6 +69,7 @@ Mở `localhost:3000/ex30/` trên trình duyệt, hoặc mở `ex30/index.html` 
 
 - Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
 - Ảnh không hiện: mở trang từ đúng thư mục `ex30/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+- Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
 ## Tác giả
 
