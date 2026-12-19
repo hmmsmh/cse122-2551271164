@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex11/>
 - CSS Grid `repeat(3, 1fr)`, `gap: 18px`.
 - Ảnh cao 170px, `object-fit: cover` nên không méo.
 - Bảng màu của đề khai báo bằng biến CSS trong `:root`.
+- Rê chuột: thẻ ảnh nhấc lên bằng `transform: translateY(-4px)`; ba ảnh hàng dưới dùng `loading="lazy"`.
 
 ## Cấu trúc thư mục
 
