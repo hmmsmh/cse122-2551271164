@@ -40,7 +40,7 @@ Mở trang là thấy bài viết. Dưới 600px ảnh chiếm trọn một hàn
 
 ```css
 /* Chữ cái đầu rơi (Drop Cap) của mỗi đoạn thân bài */
-p.body-text::first-letter {
+p.than-bai::first-letter {
     float: left;
     font-size: 3rem;
     font-weight: bold;

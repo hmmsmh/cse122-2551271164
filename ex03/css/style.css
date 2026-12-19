@@ -23,7 +23,7 @@ body {
 }
 
 /* Khung bài viết: thẻ trắng bo góc, đổ bóng sâu */
-.article {
+.bai-viet {
     max-width: 820px;
     margin: 0 auto;                 /* căn giữa khối bài viết */
     padding: 28px;
@@ -33,7 +33,7 @@ body {
     display: flow-root;             /* khung ôm trọn ảnh float */
 }
 
-.article h1 {
+.bai-viet h1 {
     margin: 0 0 18px;
     font-size: 26px;
     line-height: 1.15;
@@ -53,14 +53,14 @@ body {
 }
 
 /* Hai đoạn thân bài: căn đều hai bên */
-.body-text {
+.than-bai {
     margin: 0 0 14px;
     line-height: 1.8;
     text-align: justify;
 }
 
 /* Chữ cái đầu rơi (Drop Cap) của mỗi đoạn thân bài */
-p.body-text::first-letter {
+p.than-bai::first-letter {
     float: left;
     font-size: 3rem;
     font-weight: bold;
@@ -80,11 +80,11 @@ p.body-text::first-letter {
 
 /* Màn hình nhỏ: ảnh không nổi nữa mà chiếm trọn một hàng */
 @media (max-width: 600px) {
-    .article {
+    .bai-viet {
         padding: 20px;
     }
 
-    .article h1 {
+    .bai-viet h1 {
         font-size: 22px;
     }
 
