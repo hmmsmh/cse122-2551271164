@@ -8,8 +8,9 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex04/>
 
 - Tiêu đề hai dòng nhờ `<span>` đặt `display: block`, `text-transform: uppercase`.
 - Ảnh `object-fit: cover` với `max-height: 280px` nên không bị méo.
-- Chữ cái đầu rơi bằng `p::first-letter`.
+- Chữ cái đầu rơi bằng `p::first-letter`, giới hạn trong bài viết (`.article p::first-letter`).
 - Bảng màu của đề khai báo bằng biến CSS trong `:root`.
+- Rê chuột vào ảnh: ảnh phóng nhẹ bằng `transform: scale(1.02)`; khi máy ở chế độ tối, bài viết nằm trên một tờ giấy trắng.
 
 ## Cấu trúc thư mục
 
