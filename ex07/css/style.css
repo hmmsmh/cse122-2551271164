@@ -82,6 +82,12 @@ body {
     color: var(--color-red);
 }
 
+/* Ô vuông □ đầu mỗi mục do CSS vẽ: cùng cỡ, thẳng hàng trên mọi trình duyệt, trình đọc màn hình bỏ qua */
+.column h2::before {
+    content: "□" / "";
+    margin-right: 6px;
+}
+
 .column ul {
     margin: 0 0 16px;
     padding-left: 18px;
