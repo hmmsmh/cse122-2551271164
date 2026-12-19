@@ -8,6 +8,13 @@
     font-variant-numeric: tabular-nums;
 }
 
+/* Màn hình hẹp: giữ mỗi ô trên một dòng để bảng cuộn ngang trong khung .table-responsive,
+   thay vì bẻ họ tên thành ba dòng */
+.table th,
+.table td {
+    white-space: nowrap;
+}
+
 /* In bảng ra giấy: bỏ thanh phân trang và bóng đổ, bảng hiện đủ bề ngang thay vì cuộn */
 @media print {
     .pagination {
