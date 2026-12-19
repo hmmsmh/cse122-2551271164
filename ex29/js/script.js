@@ -1,6 +1,7 @@
 /* Bài 29 - Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) */
 
 // Bấm trang 1, 2, 3 (hoặc "Trước", "Sau") thì lớp .active chuyển sang trang tương ứng.
+// Số trang đang xem được ghi lên thanh địa chỉ (?page=2), nhờ vậy tải lại hay gửi liên kết vẫn mở đúng trang.
 const pagination = document.querySelector('.pagination');
 
 if (pagination) {
@@ -19,8 +20,8 @@ if (pagination) {
     };
 
     // Chuyển sang trang có chỉ số index (0 là trang 1)
-    const showPage = (index) => {
-        if (index < 0 || index >= pages.length) return;    // không có trang trước trang 1, sau trang cuối
+    const showPage = (index, remember = true) => {
+        if (!(index >= 0 && index < pages.length)) return;  // ngoài khoảng 1..3 hoặc không phải số: bỏ qua
 
         pages.forEach((item, i) => {
             const link = item.querySelector('.page-link');
@@ -33,6 +34,13 @@ if (pagination) {
 
         setDisabled(previous, index === 0);
         setDisabled(next, index === pages.length - 1);
+
+        // Ghi số trang lên thanh địa chỉ mà không tải lại và không thêm bước vào lịch sử duyệt
+        if (remember) {
+            const url = new URL(location.href);
+            url.searchParams.set('page', index + 1);
+            history.replaceState(null, '', url);
+        }
     };
 
     // Một trình nghe duy nhất trên <ul> xử lý mọi lần bấm vào các mục bên trong
@@ -48,4 +56,8 @@ if (pagination) {
 
         showPage(target);
     });
+
+    // Mở trang bằng địa chỉ có sẵn ?page=2 hoặc ?page=3: chọn đúng trang đó
+    const opened = Number(new URLSearchParams(location.search).get('page'));
+    if (opened) showPage(opened - 1, false);
 }
