@@ -6,6 +6,7 @@
     --color-orange: #E65100;
     --color-white: #FFFFFF;
     --color-even: #FDF8EF;
+    --color-hover: #F6E9CF;
     --color-line: #E0D6C2;
     --color-text: #111111;
     --shadow-table: 0 8px 20px rgba(0, 0, 0, 0.08);
@@ -104,6 +105,11 @@ tbody tr:nth-child(odd) {
 
 tbody tr:nth-child(even) {
     background: var(--color-even);
+}
+
+/* Rê chuột vào một dòng: dòng đó đậm nền hơn, dễ dóng theo hàng ngang */
+tbody tr:hover {
+    background: var(--color-hover);
 }
 
 /* Màn hình nhỏ: ảnh lên trên, bảng xuống dưới */
