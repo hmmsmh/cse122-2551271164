@@ -39,7 +39,7 @@ Mở `localhost:3000/ex10/` trên trình duyệt, hoặc mở `ex10/index.html` 
 
 ```css
 /* Hàng 2 cột ngang nhau cho các trường ngắn */
-.row {
+.dong-2-cot {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;

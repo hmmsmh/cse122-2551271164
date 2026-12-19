@@ -22,7 +22,7 @@ body {
 }
 
 /* Khung thẻ form: nền trắng, bo góc, đổ bóng */
-.card {
+.the-form {
     max-width: 660px;
     margin: 0 auto;
     background: var(--color-white);
@@ -32,18 +32,18 @@ body {
 }
 
 /* Đầu thẻ form: nền xanh cổ vịt đậm, chữ trắng */
-.card header {
+.the-form header {
     padding: 20px 26px;
     background: var(--color-teal);
     color: var(--color-white);
 }
 
-.card header h1 {
+.the-form header h1 {
     margin: 0 0 4px;
     font-size: 22px;
 }
 
-.card header p {
+.the-form header p {
     margin: 0;
     font-size: 14px;
 }
@@ -53,7 +53,7 @@ form {
 }
 
 /* Hàng 2 cột ngang nhau cho các trường ngắn */
-.row {
+.dong-2-cot {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
@@ -157,7 +157,7 @@ form {
 
 /* Màn hình nhỏ: mỗi trường chiếm một hàng */
 @media (max-width: 600px) {
-    .row {
+    .dong-2-cot {
         grid-template-columns: 1fr;
         gap: 0;
     }
