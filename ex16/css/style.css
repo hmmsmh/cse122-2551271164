@@ -97,7 +97,7 @@ header p {
 }
 
 /* Một mục: ô đánh dấu - tên việc - nút Xoá */
-li {
+#task-list li {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -125,13 +125,22 @@ li {
     overflow-wrap: anywhere;
 }
 
-/* Việc đã hoàn thành */
-.done .o-kiem {
+/* Việc đã hoàn thành: ô tô tím và có dấu ✓, nhờ vậy không chỉ dựa vào màu để phân biệt */
+li.done .o-kiem {
     background-color: var(--color-purple);
     border-color: var(--color-purple);
 }
 
-.done .ten-viec {
+li.done .o-kiem::after {
+    content: "✓" / "";
+    display: block;
+    color: var(--color-surface);
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 18px;
+}
+
+li.done .ten-viec {
     text-decoration: line-through;
     color: var(--color-done);
 }
@@ -188,14 +197,6 @@ li {
 :focus-visible {
     outline: 3px solid var(--color-purple-light);
     outline-offset: 2px;
-}
-
-/* Giảm chuyển động */
-@media (prefers-reduced-motion: reduce) {
-    * {
-        transition: none;
-        animation: none;
-    }
 }
 
 /* Tương phản cao */

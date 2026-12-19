@@ -7,13 +7,25 @@ const input = document.getElementById('new-task');
 const list = document.getElementById('task-list');
 const counter = document.querySelector('.chan-trang');
 
+const STORAGE_KEY = 'ex16-tasks';     // tên ô nhớ trong localStorage
+
+// Đọc danh sách đã lưu ở lần mở trước; chưa lưu, dữ liệu hỏng hay bị chặn thì trả về null
+function readSavedTasks() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        return Array.isArray(saved) ? saved : null;
+    } catch {
+        return null;
+    }
+}
+
 // Mảng trạng thái: mỗi công việc là một đối tượng { id, name, done }
-let tasks = [
+let tasks = readSavedTasks() ?? [
     { id: 1, name: 'Đọc chương HTML5 cơ bản', done: true },
     { id: 2, name: 'Làm bài tập CSS Grid', done: false },
     { id: 3, name: 'Quay video OBS nộp bài', done: false }
 ];
-let nextId = 4;     // mã số dành cho công việc thêm tiếp theo
+let nextId = Math.max(0, ...tasks.map((task) => task.id)) + 1;     // mã số cho việc thêm tiếp theo
 
 // Dựng một dòng <li> cho một công việc
 function createTaskItem(task) {
@@ -41,10 +53,16 @@ function createTaskItem(task) {
     return item;
 }
 
-// Đếm lại số việc chưa hoàn thành
+// Gọi sau mỗi thao tác: đếm lại số việc chưa hoàn thành và ghi nhớ danh sách cho lần mở sau
 function updateCounter() {
     const remaining = tasks.filter((task) => !task.done).length;
     counter.textContent = `Còn ${remaining} việc chưa hoàn thành`;
+
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
+    } catch {
+        /* localStorage bị chặn: trang vẫn chạy, chỉ không ghi nhớ */
+    }
 }
 
 // Thêm việc mới vào cuối danh sách
@@ -67,6 +85,7 @@ function deleteTask(id, item) {
 // Bật / tắt trạng thái hoàn thành
 function toggleTask(id, item) {
     const task = tasks.find((current) => current.id === id);
+    if (!task) return;      // dòng không còn trong mảng (trang bị can thiệp): bỏ qua
 
     task.done = !task.done;
     item.classList.toggle('done', task.done);
