@@ -42,8 +42,8 @@ Mở `localhost:3000/ex23/` trên trình duyệt, hoặc mở `ex23/index.html` 
 Đoạn mã tiêu biểu, trích từ `css/style.css`:
 
 ```css
-.photo:hover img,
-.photo:focus-visible img,
+.o-anh:hover img,
+.o-anh:focus-visible img,
 .zoomed img {
     transform: scale(1.12);
 }
