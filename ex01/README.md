@@ -7,7 +7,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex01/>
 ## Kỹ thuật chính
 
 - Thẻ ngữ nghĩa `<main>`, `<article>`, `<h1>`, `<p>`; `<br>` ngắt dòng thơ, `<hr>` ngăn khổ.
-- Khung `max-width: 640px` căn giữa bằng `margin: 0 auto`.
+- Khung `.khung-tho` rộng 640px, căn giữa màn hình bằng Flexbox trên `<body>`; ba khổ thơ dùng lớp `kho xanh` và `kho do` như bảng thông số của đề.
 - Đường kẻ `<hr>` rộng 55% màu `#0033CC`.
 - Bảng màu của đề khai báo bằng biến CSS trong `:root`.
 
