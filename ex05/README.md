@@ -40,7 +40,7 @@ Mở trang là thấy hai cột. Dưới 600px hai cột xếp chồng thành m�
 
 ```css
 /* Lưới 2 cột: cột ảnh cố định 220px, cột nội dung chiếm phần còn lại (1fr) */
-.layout {
+.bo-cuc-2-cot {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
