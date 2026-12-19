@@ -32,7 +32,7 @@ main {
 }
 
 /* Vỏ máy tính: rộng 320px, nền #111827, bo góc 16px, đổ bóng sâu */
-.calculator {
+.may-tinh {
     box-sizing: border-box;
     width: 320px;
     max-width: 100%;
@@ -43,7 +43,7 @@ main {
 }
 
 /* Màn hình: nền #022c22, chữ #4ade80, phông monospace, căn phải */
-.screen {
+.man-hinh {
     margin-bottom: 12px;
     padding: 11px 16px 10px;
     background-color: var(--color-screen);
@@ -55,7 +55,7 @@ main {
 }
 
 /* Dòng trên: biểu thức đang nhập, chữ nhỏ và mờ hơn */
-.expression {
+.phep-tinh {
     min-height: 18px;
     font-size: 13px;
     line-height: 18px;
@@ -63,7 +63,7 @@ main {
 }
 
 /* Dòng dưới: kết quả cỡ lớn 34px */
-.result {
+.ket-qua {
     font-size: 34px;
     font-weight: bold;
     line-height: 1.2;
@@ -176,7 +176,7 @@ noscript p {
         background: none;
     }
 
-    .calculator {
+    .may-tinh {
         box-shadow: none;
     }
 }
