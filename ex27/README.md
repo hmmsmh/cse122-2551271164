@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 - Hộp thoại là thẻ `<dialog class="dialog">` gốc: trình duyệt tự lo nền mờ, phím Esc và giữ tiêu điểm.
 - `js/script.js` nghe `show.bs.dialog`, đọc `data-title` / `data-info` của nút vừa bấm (`event.relatedTarget`).
 - Accordion dựng trên `<details name="ac">`: mở mục này thì mục kia tự đóng, không cần JavaScript.
+- Rê chuột vào thẻ: thẻ nhấc lên bằng `transform: translateY(-4px)`.
 
 ## Cấu trúc thư mục
 
