@@ -54,12 +54,12 @@ const wonders = [
     }
 ];
 
-const grid = document.querySelector('.wonders');
+const grid = document.querySelector('.luoi-ky-quan');
 
-// Dựng một thẻ <article class="card"> từ một đối tượng kỳ quan
+// Dựng một thẻ <article class="the"> từ một đối tượng kỳ quan
 function createCard(wonder, index) {
     const card = document.createElement('article');
-    card.className = 'card';
+    card.className = 'the';
 
     const image = document.createElement('img');
     image.decoding = 'async';

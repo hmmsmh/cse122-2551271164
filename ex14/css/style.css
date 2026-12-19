@@ -42,7 +42,7 @@ header h1 {
 }
 
 /* Đoạn dẫn nhập: chữ #1b5e20, in nghiêng, viền dưới #e0e6df */
-.intro {
+.dan-nhap {
     padding: 14px 24px;
     border-bottom: 1px solid var(--color-line);
     font-style: italic;
@@ -50,7 +50,7 @@ header h1 {
 }
 
 /* Lưới 6 kỳ quan: 3 cột bằng nhau, cách nhau 18px */
-.wonders {
+.luoi-ky-quan {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
@@ -58,12 +58,12 @@ header h1 {
 }
 
 /* Khi JavaScript bị tắt: dòng thông báo trải hết bề ngang lưới */
-.wonders noscript {
+.luoi-ky-quan noscript {
     grid-column: 1 / -1;
 }
 
 /* Mỗi thẻ kỳ quan: viền 1px solid #e0e6df, bo góc 8px */
-.card {
+.the {
     overflow: hidden;
     border: 1px solid var(--color-line);
     border-radius: 8px;
@@ -73,13 +73,13 @@ header h1 {
     flex-direction: column;
 }
 
-.card:hover {
+.the:hover {
     transform: translateY(-3px);
     box-shadow: var(--shadow-page);
 }
 
 /* Ảnh cao 150px, cắt vừa khung nên không bị méo; viền đáy 3px solid #2E7D32 */
-.card img {
+.the img {
     display: block;
     width: 100%;
     height: 150px;
@@ -88,14 +88,14 @@ header h1 {
 }
 
 /* Tên kỳ quan có đánh số 1. đến 6. */
-.card h2 {
+.the h2 {
     margin: 12px 14px 0;
     font-size: 16px;
     color: var(--color-dark-green);
 }
 
 /* Đoạn mô tả */
-.card p {
+.the p {
     margin: 0 14px 12px;
     flex: 1;
     font-size: 13px;
@@ -104,7 +104,7 @@ header h1 {
 
 /* Máy tính bảng: 2 cột */
 @media (max-width: 768px) {
-    .wonders {
+    .luoi-ky-quan {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -115,7 +115,7 @@ header h1 {
         font-size: 20px;
     }
 
-    .wonders {
+    .luoi-ky-quan {
         grid-template-columns: 1fr;
         padding: 16px;
     }
@@ -136,7 +136,7 @@ header h1 {
 
 /* Thẻ nhích lên nhẹ khi rê chuột, chỉ khi máy không yêu cầu giảm chuyển động */
 @media (prefers-reduced-motion: no-preference) {
-    .card {
+    .the {
         transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 }
@@ -167,7 +167,7 @@ header h1 {
         box-shadow: none;
     }
 
-    .card {
+    .the {
         break-inside: avoid;
     }
 }
