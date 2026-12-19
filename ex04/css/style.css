@@ -2,6 +2,8 @@
 
 /* Bảng màu của bài, khai báo một lần để dùng lại */
 :root {
+    --color-page: #FFFFFF;
+    --color-sheet: #FFFFFF;
     --color-white: #FFFFFF;
     --color-text: #111111;
     --color-blue: #1565C0;
@@ -11,7 +13,7 @@
 body {
     margin: 0;
     padding: 32px 16px;
-    background: var(--color-white);
+    background: var(--color-page);
     /* Times New Roman có đủ chữ tiếng Việt nên dấu không bị lệch */
     font-family: "Times New Roman", Times, serif;
     color: var(--color-text);
@@ -55,7 +57,7 @@ p {
 }
 
 /* Chữ cái đầu mỗi đoạn: Drop Cap màu đỏ */
-p::first-letter {
+.article p::first-letter {
     float: left;
     font-size: 3rem;
     font-weight: bold;
@@ -74,6 +76,30 @@ p::first-letter {
     font-weight: normal;
     line-height: 1.2;
     text-align: right;
+}
+
+/* Rê chuột vào ảnh: ảnh phóng nhẹ bằng transform, chỉ khi người dùng không bật "giảm chuyển động" */
+@media (prefers-reduced-motion: no-preference) {
+    .anh-banner {
+        transition: transform 0.3s ease;
+    }
+
+    .anh-banner:hover {
+        transform: scale(1.02);
+    }
+}
+
+/* Giao diện tối: nền ngoài tối đi, nội dung nằm trên một tờ giấy trắng nên màu của đề giữ nguyên */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #15191c;
+    }
+
+    .article {
+        padding: 24px;
+        background: var(--color-sheet);
+        border-radius: 8px;
+    }
 }
 
 /* Màn hình nhỏ: thu chữ tiêu đề và hạ chiều cao ảnh */
