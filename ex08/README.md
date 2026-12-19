@@ -6,7 +6,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex08/>
 
 ## Kỹ thuật chính
 
-- Liên kết neo `href="#love"` tới `id="love"`, `href="#top"` về đầu trang.
+- Liên kết neo `href="#tinh-yeu"` tới `id="tinh-yeu"`, `href="#top"` về đầu trang.
 - `scroll-behavior: smooth` và `scroll-margin-top` cho việc cuộn.
 - CSS Grid `210px 1fr` cho bố cục, mỗi bài viết là lưới `1fr 140px`.
 - Bảng màu khai báo bằng biến CSS trong `:root`.
