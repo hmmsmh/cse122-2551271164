@@ -52,7 +52,7 @@ h1 {
 }
 
 /* Mỗi ô ảnh: bo góc 12px, đổ bóng mềm */
-.photo {
+.o-anh {
     position: relative;
     margin: 0;
     overflow: hidden;
@@ -61,7 +61,7 @@ h1 {
 }
 
 /* Ảnh cao 180px, cắt vừa khung nên không bị méo */
-.photo img {
+.o-anh img {
     display: block;
     width: 100%;
     height: 180px;
@@ -70,14 +70,14 @@ h1 {
 }
 
 /* Rê chuột vào ô ảnh: ảnh phóng to 1.12 lần; chọn bằng phím Tab hoặc chạm (lớp zoomed) cũng vậy */
-.photo:hover img,
-.photo:focus-visible img,
+.o-anh:hover img,
+.o-anh:focus-visible img,
 .zoomed img {
     transform: scale(1.12);
 }
 
 /* Lớp phủ tên địa danh: bám đáy ô ảnh, nền chuyển sắc từ trong suốt sang đen mờ */
-.caption {
+.lop-phu {
     position: absolute;
     left: 0;
     right: 0;
@@ -121,7 +121,7 @@ h1 {
 
 /* Giảm chuyển động theo cài đặt của máy: kết quả vẫn hiện, chỉ không chạy dần */
 @media (prefers-reduced-motion: reduce) {
-    .photo img {
+    .o-anh img {
         transition: none;
     }
 }
@@ -132,14 +132,14 @@ h1 {
         --color-muted: CanvasText;
     }
 
-    .caption {
+    .lop-phu {
         background: var(--color-caption);
     }
 }
 
 /* Bản in: bỏ bóng, không cắt đôi ô ảnh */
 @media print {
-    .photo {
+    .o-anh {
         box-shadow: none;
         break-inside: avoid;
     }
