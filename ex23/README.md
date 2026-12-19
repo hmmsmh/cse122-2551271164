@@ -9,7 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex23/>
 - Lưới `repeat(3, 1fr)`; ô ảnh `overflow: hidden`, bo góc 12px, ảnh cao 180px với `object-fit: cover`.
 - `transform: scale(1.12)` khi `:hover`, chuyển mượt nhờ `transition` 0.4s.
 - Lớp phủ `position: absolute` với nền `linear-gradient`.
-- JavaScript: ô ảnh nhận tiêu điểm bằng phím Tab; trên màn hình cảm ứng, chạm để phóng to.
+- JavaScript: ô ảnh nhận tiêu điểm bằng phím Tab và có `aria-label`; chạm bằng ngón tay hoặc bút thì ô phóng to, kể cả trên máy vừa có chuột vừa có màn hình cảm ứng (xét `pointerType` ở từng lần chạm).
 
 ## Cấu trúc thư mục
 
