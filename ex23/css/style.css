@@ -2,8 +2,8 @@
 
 /* Bảng màu dùng chung cho cả trang */
 :root {
-    --color-page: #f8fafc;
     --color-paper: #f8fafc;
+    --color-page: var(--color-paper);   /* nền ngoài mặc định trùng màu khung; chế độ tối chỉ đổi nền ngoài */
     --color-text: #000000;
     --color-title: #0f172a;
     --color-muted: #64748b;
@@ -86,6 +86,8 @@ h1 {
     background: linear-gradient(to bottom, transparent, var(--color-caption));
     font-size: 15px;
     color: var(--color-white);
+    /* Bóng chữ giữ độ tương phản khi tên dài xuống dòng, dòng trên nằm ở phần nền còn nhạt */
+    text-shadow: 0 1px 2px var(--color-caption);
 }
 
 /* Máy tính bảng: 2 cột */
