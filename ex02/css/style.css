@@ -54,7 +54,7 @@ body {
     margin: 0 0 14px 18px;          /* chừa lề dưới và lề trái để chữ không dính sát ảnh */
 }
 
-.photo img {
+.anh-noi {
     display: block;
     box-sizing: border-box;         /* viền nằm trong bề rộng của khung ảnh */
     width: 100%;
