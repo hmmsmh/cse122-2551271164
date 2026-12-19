@@ -3,6 +3,7 @@
 /* Bảng màu của bài, khai báo một lần để dùng lại */
 :root {
     --color-page: #FFFFFF;
+    --color-sheet: #FFFFFF;
     --color-text: #111111;
     --color-rose: #C2185B;
     --color-pink: #FFC0CB;
@@ -83,6 +84,19 @@ h1 {
 .copyright a {
     color: var(--color-link);
     text-decoration: underline;
+}
+
+/* Giao diện tối: nền ngoài tối đi, nội dung nằm trên một tờ giấy trắng nên màu của đề giữ nguyên */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page: #1c1517;
+    }
+
+    .page {
+        padding: 24px;
+        background: var(--color-sheet);
+        border-radius: 8px;
+    }
 }
 
 /* Màn hình nhỏ: 2 cột xếp chồng thành 1 cột, ảnh thu về 220px và nằm giữa */
