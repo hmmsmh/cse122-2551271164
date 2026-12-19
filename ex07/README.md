@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex07/>
 - Đặt từng khối vào ô lưới bằng `grid-column` và `grid-row`.
 - Ảnh sản phẩm `float: right` trong cột.
 - Bảng màu của đề khai báo bằng biến CSS trong `:root`.
+- Ô vuông □ đầu mỗi mục do CSS vẽ bằng `::before`, nhờ vậy cùng cỡ và thẳng hàng trên mọi trình duyệt.
 
 ## Cấu trúc thư mục
 
