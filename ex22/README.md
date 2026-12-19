@@ -6,9 +6,9 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex22/>
 
 ## Kỹ thuật chính
 
-- 5 biến màu của đề khai báo trong `:root` và ghi đè trong `.dark`; chấm tròn dùng biến riêng `--color-knob`.
+- 5 biến màu của đề (`--nen`, `--chu`, `--the`, `--vien`, `--nhan`) khai báo trong `:root` và ghi đè trong `body.toi`.
 - Nút gạt 64 × 32px là `<button role="switch">`; chấm tròn trượt bằng `transform: translateX(32px)`.
-- `classList.toggle('dark', isDark)`; trang mở theo giao diện sáng/tối của máy (`matchMedia`), cả hai bảng màu đều lấy từ đề.
+- `classList.toggle('toi', isDark)`; trang luôn mở ở chế độ Sáng, lựa chọn của người dùng được nhớ bằng `localStorage`.
 - `transition` 0.3s cho màu nền, chữ và viền.
 
 ## Cấu trúc thư mục
@@ -36,16 +36,29 @@ Mở `localhost:3000/ex22/` trên trình duyệt, hoặc mở `ex22/index.html` 
 
 1. Bấm nút gạt để đổi chế độ; dòng ghi chú cuối trang báo chế độ đang bật.
 2. Dùng bàn phím: nhấn Tab tới nút gạt rồi nhấn phím cách.
+3. Tải lại trang: chế độ đã chọn lần trước được giữ nguyên; lần mở đầu tiên luôn là chế độ Sáng.
 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
 
 ```js
 function setTheme(isDark) {
-    document.body.classList.toggle('dark', isDark);
+    document.body.classList.toggle('toi', isDark);
 
-    // Báo trạng thái bật / tắt cho trình đọc màn hình và đổi dòng ghi chú cuối trang
-    toggle.setAttribute('aria-checked', isDark);
-    note.textContent = `Đây là giao diện ở chế độ ${isDark ? 'TỐI' : 'SÁNG'} (đang bật).`;
+    // Báo trạng thái và hành động sắp tới của nút gạt cho trình đọc màn hình
+    toggle.setAttribute('aria-checked', String(isDark));
+    toggle.setAttribute('aria-label', isDark ? 'Tắt chế độ tối' : 'Bật chế độ tối');
+
+    // Đổi dòng ghi chú cuối trang
+    note.textContent = isDark
+        ? 'Đây là giao diện ở chế độ TỐI (đang bật).'
+        : 'Đây là giao diện ở chế độ SÁNG (mặc định).';
+
+    // Ghi nhớ lựa chọn cho lần mở trang sau; không ghi được thì bỏ qua, trang vẫn chạy
+    try {
+        localStorage.setItem(STORAGE_KEY, isDark ? 'toi' : 'sang');
+    } catch {
+        /* localStorage bị chặn */
+    }
 }
 ```
 
