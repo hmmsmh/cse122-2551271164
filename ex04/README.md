@@ -40,7 +40,7 @@ Mở trang là thấy bài viết. Dưới 600px tiêu đề nhỏ lại và ả
 
 ```css
 /* Ảnh toàn cảnh: rộng hết bài viết, cao tối đa 280px, cắt vừa khung không méo */
-.cover {
+.anh-banner {
     display: block;
     width: 100%;
     max-height: 280px;
