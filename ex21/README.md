@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex21/>
 - Menu nền chuyển sắc `#C62828 → #8E0000`; banner có logo và ảnh nền.
 - `@media (max-width: 768px)` gộp về 1 cột chỉ bằng cách khai báo lại bản đồ vùng.
 - JavaScript: phím mũi tên lên, xuống, Home, End chuyển giữa các liên kết của menu.
+- Bốn mục menu dẫn tới các bài cùng chủ đề trong repo (`../ex01/`, `../ex12/`, `../ex13/`, `../ex18/`); ba mục menu con là liên kết nhảy tới khung nội dung.
 
 ## Cấu trúc thư mục
 
@@ -63,6 +64,7 @@ Mở `localhost:3000/ex21/` trên trình duyệt, hoặc mở `ex21/index.html` 
 - [x] Không tràn ngang từ 320px đến 1920px.
 - [x] Có chế độ tối, tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
 - [x] HTML và CSS hợp lệ, trang không báo lỗi trên console.
+- [x] `npm run lint` (html-validate và csstree-validator) không báo lỗi.
 
 ## Yêu cầu
 
