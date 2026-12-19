@@ -7,6 +7,7 @@
     --color-muted: #94a3b8;
     --color-card: #1e293b;
     --color-caption: #cbd5e1;
+    --color-shadow: rgba(0, 0, 0, 0.45);
 }
 
 /* Giao diện nền tối, chữ sáng */
@@ -64,6 +65,31 @@ figcaption {
     padding: 10px 14px;
     font-size: 13px;
     color: var(--color-caption);
+}
+
+/* Chân trang: dòng ghi chú nhỏ màu xám xanh, cùng bề rộng với thư viện */
+.site-footer {
+    max-width: 1000px;
+    margin: 26px auto 0;
+    font-size: 13px;
+    color: var(--color-muted);
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* Rê chuột: thẻ ảnh nhấc nhẹ lên, chỉ khi người dùng không bật "giảm chuyển động" */
+@media (prefers-reduced-motion: no-preference) {
+    figure {
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    figure:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px var(--color-shadow);
+    }
 }
 
 /* Máy tính bảng: 2 cột */
