@@ -21,7 +21,7 @@ body {
 }
 
 /* Khung bài thơ: nền vàng nhạt, có viền xám, căn giữa trang */
-.poem {
+.khung-tho {
     box-sizing: border-box;         /* 640px đã gồm cả padding và viền */
     max-width: 640px;
     margin: 0 auto;
@@ -32,7 +32,7 @@ body {
 }
 
 /* Tiêu đề: chữ đỏ in đậm trên dải nền hồng */
-.poem h1 {
+.khung-tho h1 {
     margin: 0 -26px 24px;           /* lề âm: dải nền hồng trải hết bề ngang khung */
     padding: 8px;
     background: var(--color-pink);
@@ -42,7 +42,7 @@ body {
 }
 
 /* Ba khổ thơ: in nghiêng */
-.poem p {
+.khung-tho p {
     margin: 0;
     font-size: 18px;
     font-style: italic;
@@ -50,17 +50,17 @@ body {
 }
 
 /* Khổ 1 và khổ 3: xanh dương */
-.stanza-blue {
+.kho-xanh {
     color: var(--color-blue);
 }
 
 /* Khổ 2: đỏ */
-.stanza-red {
+.kho-do {
     color: var(--color-red);
 }
 
 /* Đường ngăn khổ: nét xanh, rộng 55%, tự căn giữa nhờ margin auto */
-.poem hr {
+.khung-tho hr {
     width: 55%;
     margin: 20px auto;
     border: 0;
@@ -76,20 +76,20 @@ body {
 
 /* Màn hình nhỏ: thu lề và cỡ chữ, đường kẻ dài hơn */
 @media (max-width: 600px) {
-    .poem {
+    .khung-tho {
         padding: 16px;
     }
 
-    .poem h1 {
+    .khung-tho h1 {
         margin: 0 -16px 24px;
         font-size: 24px;
     }
 
-    .poem p {
+    .khung-tho p {
         font-size: 16px;
     }
 
-    .poem hr {
+    .khung-tho hr {
         width: 70%;
     }
 }

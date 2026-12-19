@@ -39,7 +39,7 @@ Mở trang là thấy bài thơ. Thu hẹp cửa sổ dưới 600px: lề và c�
 
 ```css
 /* Đường ngăn khổ: nét xanh, rộng 55%, tự căn giữa nhờ margin auto */
-.poem hr {
+.khung-tho hr {
     width: 55%;
     margin: 20px auto;
     border: 0;
