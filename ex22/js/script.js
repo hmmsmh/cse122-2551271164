@@ -1,22 +1,47 @@
 /* Bài 22 - Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS */
 'use strict';
 
-const toggle = document.querySelector('.switch');
+const STORAGE_KEY = 'ex22-theme';      // tên ô nhớ trong localStorage
+const toggle = document.querySelector('.cong-gat');
 const note = document.querySelector('.note');
 
-// Đặt chế độ: thêm class "dark" cho <body> khi isDark là true, bỏ đi khi là false
-function setTheme(isDark) {
-    document.body.classList.toggle('dark', isDark);
-
-    // Báo trạng thái bật / tắt cho trình đọc màn hình và đổi dòng ghi chú cuối trang
-    toggle.setAttribute('aria-checked', isDark);
-    note.textContent = `Đây là giao diện ở chế độ ${isDark ? 'TỐI' : 'SÁNG'} (đang bật).`;
+// Đọc lựa chọn đã lưu. Trình duyệt chặn localStorage (chế độ riêng tư...) thì coi như chưa lưu gì
+function readSavedTheme() {
+    try {
+        return localStorage.getItem(STORAGE_KEY);
+    } catch {
+        return null;
+    }
 }
 
-// Bấm nút gạt: đảo chế độ đang dùng
-toggle.addEventListener('click', () => {
-    setTheme(!document.body.classList.contains('dark'));
-});
+// Đặt chế độ: thêm class "toi" cho <body> khi isDark là true, bỏ đi khi là false
+function setTheme(isDark) {
+    document.body.classList.toggle('toi', isDark);
 
-// Mở trang: máy đang để giao diện tối thì bắt đầu ngay ở chế độ Tối
-setTheme(window.matchMedia('(prefers-color-scheme: dark)').matches);
+    // Báo trạng thái và hành động sắp tới của nút gạt cho trình đọc màn hình
+    toggle.setAttribute('aria-checked', String(isDark));
+    toggle.setAttribute('aria-label', isDark ? 'Tắt chế độ tối' : 'Bật chế độ tối');
+
+    // Đổi dòng ghi chú cuối trang
+    note.textContent = isDark
+        ? 'Đây là giao diện ở chế độ TỐI (đang bật).'
+        : 'Đây là giao diện ở chế độ SÁNG (mặc định).';
+
+    // Ghi nhớ lựa chọn cho lần mở trang sau; không ghi được thì bỏ qua, trang vẫn chạy
+    try {
+        localStorage.setItem(STORAGE_KEY, isDark ? 'toi' : 'sang');
+    } catch {
+        /* localStorage bị chặn */
+    }
+}
+
+// Chỉ chạy khi trang có đủ nút gạt và dòng ghi chú
+if (toggle && note) {
+    // Bấm nút gạt: đảo chế độ đang dùng
+    toggle.addEventListener('click', () => {
+        setTheme(!document.body.classList.contains('toi'));
+    });
+
+    // Mở trang: mặc định là chế độ Sáng theo đề; chỉ mở Tối khi lần trước người dùng đã chọn Tối
+    setTheme(readSavedTheme() === 'toi');
+}
