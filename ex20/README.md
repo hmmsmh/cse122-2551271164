@@ -7,7 +7,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex20/>
 ## Kỹ thuật chính
 
 - `filter`: `grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`; `transform`: `scaleX(-1)`, `scaleY(-1)`.
-- Bộ lọc `<svg><filter id="wave">` với `feTurbulence` và `feDisplacementMap`.
+- Bộ lọc `<svg><filter id="song">` với `feTurbulence` và `feDisplacementMap`.
 - Chữ ánh kim: `linear-gradient` kết hợp `background-clip: text`.
 - JavaScript đổi class của ảnh theo `data-effect` của nút và cập nhật `aria-pressed`.
 
@@ -41,9 +41,11 @@ Mở `localhost:3000/ex20/` trên trình duyệt, hoặc mở `ex20/index.html` 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
 
 ```js
-toolbar.addEventListener('click', (event) => {
+toolbar?.addEventListener('click', (event) => {
     const button = event.target.closest('button');
-    if (!button) {
+
+    // Bấm vào khoảng trống giữa các nút, hoặc trang thiếu ảnh: không làm gì
+    if (!button || !image) {
         return;
     }
 
