@@ -2,10 +2,10 @@
 'use strict';
 
 // Lấy các phần tử cần dùng trên trang
-const form = document.querySelector('.add-form');
+const form = document.querySelector('.thanh-nhap');
 const input = document.getElementById('new-task');
 const list = document.getElementById('task-list');
-const counter = document.querySelector('.counter');
+const counter = document.querySelector('.chan-trang');
 
 // Mảng trạng thái: mỗi công việc là một đối tượng { id, name, done }
 let tasks = [
@@ -23,17 +23,17 @@ function createTaskItem(task) {
 
     const checkbox = document.createElement('button');
     checkbox.type = 'button';
-    checkbox.className = 'checkbox';
+    checkbox.className = 'o-kiem';
     checkbox.setAttribute('aria-label', `Đánh dấu hoàn thành: ${task.name}`);
     checkbox.setAttribute('aria-pressed', task.done);
 
     const name = document.createElement('span');
-    name.className = 'task-name';
+    name.className = 'ten-viec';
     name.textContent = task.name;
 
     const deleteButton = document.createElement('button');
     deleteButton.type = 'button';
-    deleteButton.className = 'delete-button';
+    deleteButton.className = 'nut-xoa';
     deleteButton.textContent = 'Xoá';
     deleteButton.setAttribute('aria-label', `Xoá việc: ${task.name}`);
 
@@ -70,7 +70,7 @@ function toggleTask(id, item) {
 
     task.done = !task.done;
     item.classList.toggle('done', task.done);
-    item.querySelector('.checkbox').setAttribute('aria-pressed', task.done);
+    item.querySelector('.o-kiem').setAttribute('aria-pressed', task.done);
     updateCounter();
 }
 
@@ -95,7 +95,7 @@ list.addEventListener('click', (event) => {
     }
     const id = Number(item.dataset.id);
 
-    if (event.target.closest('.delete-button')) {
+    if (event.target.closest('.nut-xoa')) {
         deleteTask(id, item);
     } else {
         toggleTask(id, item);
