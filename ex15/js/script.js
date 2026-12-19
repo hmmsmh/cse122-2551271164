@@ -1,8 +1,8 @@
 /* Bài 15 - Máy tính bỏ túi đơn giản (Calculator) */
 'use strict';
 
-const expressionLine = document.querySelector('.expression');
-const resultLine = document.querySelector('.result');
+const expressionLine = document.querySelector('.phep-tinh');
+const resultLine = document.querySelector('.ket-qua');
 const keypad = document.querySelector('.keypad');
 
 // Trạng thái: biểu thức đang nhập (expr), dòng kết quả, vừa bấm "=" hay chưa
@@ -110,22 +110,22 @@ function handleKey(key) {
         }
         press(key);
     }
-    expressionLine.textContent = expr;
-    resultLine.textContent = result;
+    if (expressionLine) expressionLine.textContent = expr;
+    if (resultLine) resultLine.textContent = result;
 }
 
-// Bấm chuột: một trình lắng nghe chung cho 19 nút
-keypad.addEventListener('click', (event) => {
+// Bấm chuột: một trình nghe chung cho 19 nút
+keypad?.addEventListener('click', (event) => {
     const button = event.target.closest('button');
     if (button) {
         handleKey(button.dataset.key);
     }
 });
 
-// Gõ bàn phím; bỏ qua phím tắt Ctrl, Alt
+// Gõ phím; bỏ qua tổ hợp Ctrl, Alt
 document.addEventListener('keydown', (event) => {
     const key = KEYBOARD_KEYS[event.key] || event.key;
-    const hasButton = [...keypad.children].some((button) => button.dataset.key === key);
+    const hasButton = [...(keypad?.children ?? [])].some((button) => button.dataset.key === key);
 
     if (hasButton && !event.ctrlKey && !event.metaKey && !event.altKey) {
         event.preventDefault();     // không để Enter bấm lại nút đang được chọn
