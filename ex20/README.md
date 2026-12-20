@@ -20,6 +20,7 @@ ex20/
 ├── js/script.js
 ├── images/hoahong.gif
 ├── images/ex20-preview.jpg
+├── images/ex20-state.jpg
 └── README.md
 ```
 
@@ -66,6 +67,10 @@ toolbar?.addEventListener('click', (event) => {
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 20](images/ex20-preview.jpg)
+
+Hiệu ứng Wave (bộ lọc SVG `#song`) đang được chọn:
+
+![Hiệu ứng Wave (bộ lọc SVG #song) đang được chọn](images/ex20-state.jpg)
 
 ## Đã kiểm tra
 
