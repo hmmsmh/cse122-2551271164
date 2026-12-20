@@ -11,6 +11,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 - `js/script.js` nghe `show.bs.dialog`, đọc `data-title` / `data-info` của nút vừa bấm (`event.relatedTarget`); mỗi nút **Chi tiết** có nhãn kèm tên địa danh (ví dụ “Chi tiết Động Phong Nha”) để trình đọc màn hình phân biệt.
 - Accordion dựng trên `<details name="ac">`: mở mục này thì mục kia tự đóng, không cần JavaScript.
 - Rê chuột vào thẻ: thẻ nhấc lên bằng `transform: translateY(-4px)`.
+- Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
 
 ## Cấu trúc thư mục
 
