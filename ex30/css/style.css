@@ -12,8 +12,9 @@
     --bs-progress-height: 6px;
 }
 
-/* Rê chuột vào một mục chưa chọn: chữ rõ lên và có nền mờ, báo rằng mục này bấm được */
-.sidebar .nav-link:not(.active):hover {
+/* Rê chuột hoặc dùng phím Tab tới một mục chưa chọn: chữ rõ lên và có nền mờ, báo rằng mục này bấm được */
+.sidebar .nav-link:not(.active):hover,
+.sidebar .nav-link:not(.active):focus-visible {
     color: var(--bs-fg);
     background-color: color-mix(in oklch, var(--bs-fg) 10%, transparent);
     border-radius: 6px;

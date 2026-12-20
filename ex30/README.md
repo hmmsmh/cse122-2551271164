@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 - 4 thẻ chỉ số trên lưới `row g-5` + `md:col-3`; thanh tiến độ cao 6px nhờ biến `--bs-progress-height`.
 - Cùng một lớp `theme-*` tô màu cho nút, huy hiệu và thanh tiến độ; `list-group-flush` khớp khít trong thẻ.
 - `js/script.js` tô sáng mục vừa bấm trong thanh bên (đổi các lớp `active bg-primary rounded` và `fg-opacity-50`).
+- Rê chuột hoặc dùng phím Tab tới một mục chưa chọn: mục đó sáng lên giống nhau (`:hover` và `:focus-visible` dùng chung một quy tắc).
 - Dưới 768px thanh bên trải hết bề ngang và nội dung xuống dưới.
 
 ## Cấu trúc thư mục
