@@ -21,6 +21,9 @@ if (form && result) {
             if (field) field.value = field.value.trim();
         }
 
+        // Bỏ lời nhắc cũ trước khi kiểm tra lại, nếu không ô đã sửa vẫn bị coi là sai
+        for (const field of form.elements) field.setCustomValidity?.('');
+
         // Còn trường bắt buộc chưa hợp lệ: ẩn kết quả cũ và để trình duyệt chỉ ra ô cần sửa
         if (!form.checkValidity()) {
             hideResult();
@@ -35,10 +38,34 @@ if (form && result) {
         result.classList.remove('d-none');
     });
 
+    // Lời nhắc tiếng Việt cho từng ô, thay cho câu mặc định theo ngôn ngữ của trình duyệt
+    const messages = {
+        hoTen: 'Vui lòng nhập họ và tên.',
+        maSv: 'Vui lòng nhập mã sinh viên.',
+        email: 'Vui lòng nhập email, ví dụ sv@tlu.edu.vn.',
+        commitment: 'Vui lòng đánh dấu cam kết trước khi đăng ký.'
+    };
+
     // Khi còn ô chưa hợp lệ, trình duyệt chặn việc gửi và phát sự kiện "invalid" trên ô đó.
     // Sự kiện này không nổi bọt nên phải bắt ở pha capture; lúc đó thông báo cũ không còn đúng nữa.
-    form.addEventListener('invalid', hideResult, true);
+    form.addEventListener('invalid', (event) => {
+        hideResult();
+        const field = event.target;
+        if (field.validity.typeMismatch) {
+            field.setCustomValidity('Email chưa đúng dạng, ví dụ sv@tlu.edu.vn.');
+        } else if (field.validity.valueMissing && messages[field.id]) {
+            field.setCustomValidity(messages[field.id]);
+        }
+    }, true);
 
-    // Bấm "Nhập lại": trình duyệt tự đưa các ô về giá trị ban đầu, ở đây chỉ cần ẩn thông báo
-    form.addEventListener('reset', hideResult);
+    // Người dùng sửa ô: xoá lời nhắc riêng để trình duyệt kiểm tra lại giá trị mới
+    const clearMessage = (event) => event.target.setCustomValidity?.('');
+    form.addEventListener('input', clearMessage);
+    form.addEventListener('change', clearMessage);
+
+    // Bấm "Nhập lại": trình duyệt tự đưa các ô về giá trị ban đầu, ở đây ẩn thông báo và lời nhắc
+    form.addEventListener('reset', () => {
+        hideResult();
+        for (const field of form.elements) field.setCustomValidity?.('');
+    });
 }
