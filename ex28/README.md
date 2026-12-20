@@ -8,7 +8,8 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 
 - `carousel carousel-overlay` với `data-bs-autoplay="true"`; hàng `carousel-overlay-controls` chứa nút lùi, 3 chấm chỉ mục và nút tiến.
 - Bootstrap 6 bỏ `.carousel-caption`: hộp chú thích tự dựng bằng tiện ích `position-absolute bottom-0 start-50 translate-middle-x`.
-- `nav nav-pills` + `tab-content`, chuyển tab bằng `data-bs-toggle="tab"`; trang không cần tệp JavaScript riêng.
+- `nav nav-pills` + `tab-content`, chuyển tab bằng `data-bs-toggle="tab"`.
+- `js/script.js` dùng `Tab` của Bootstrap: địa chỉ có `#t2` hoặc `#t3` mở đúng tab; đổi tab thì `history.replaceState` ghi lại `#t…`.
 - Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
 
 ## Cấu trúc thư mục
@@ -17,6 +18,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 ex28/
 ├── index.html
 ├── css/style.css
+├── js/script.js
 ├── images/ (3 ảnh .jpg)
 ├── images/ex28-preview.jpg
 ├── images/ex28-state.jpg
@@ -38,6 +40,7 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 1. Mở trang: ảnh tự chuyển; rê chuột vào ảnh thì tạm dừng.
 2. Bấm nút ‹ › hoặc 3 chấm chỉ mục để chuyển ảnh.
 3. Bấm **Lịch trình** hoặc **Chi phí** để đổi nội dung khung bên dưới; dùng được phím mũi tên trái, phải.
+4. Mở `ex28/#t3`: trang hiện sẵn tab **Chi phí**; chép địa chỉ sau khi đổi tab là mở lại đúng tab đó.
 
 Đoạn mã tiêu biểu, trích từ `css/style.css`:
 
