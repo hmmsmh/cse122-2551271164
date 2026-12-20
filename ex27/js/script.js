@@ -6,6 +6,11 @@ const dialog = document.getElementById('md');
 const title = document.getElementById('mdTitle');
 const body = document.getElementById('mdBody');
 
+// Ba nút cùng chữ "Chi tiết": thêm tên địa danh vào nhãn để trình đọc màn hình phân biệt được
+for (const button of document.querySelectorAll('[data-bs-target="#md"][data-title]')) {
+    button.setAttribute('aria-label', `Chi tiết ${button.dataset.title}`);
+}
+
 if (dialog && title && body) {
     dialog.addEventListener('show.bs.dialog', (event) => {
         const button = event.relatedTarget;

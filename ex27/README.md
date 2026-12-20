@@ -8,7 +8,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 
 - Lưới `row g-7` + `sm:col-6 lg:col-4`: 1, 2 rồi 3 cột; nút **Chi tiết** dính đáy thẻ nhờ `mt-auto`.
 - Hộp thoại là thẻ `<dialog class="dialog">` gốc: trình duyệt tự lo nền mờ, phím Esc và giữ tiêu điểm; `aria-labelledby` và `aria-describedby` giúp trình đọc màn hình đọc cả tên lẫn lịch trình khi hộp mở.
-- `js/script.js` nghe `show.bs.dialog`, đọc `data-title` / `data-info` của nút vừa bấm (`event.relatedTarget`).
+- `js/script.js` nghe `show.bs.dialog`, đọc `data-title` / `data-info` của nút vừa bấm (`event.relatedTarget`); mỗi nút **Chi tiết** có nhãn kèm tên địa danh (ví dụ “Chi tiết Động Phong Nha”) để trình đọc màn hình phân biệt.
 - Accordion dựng trên `<details name="ac">`: mở mục này thì mục kia tự đóng, không cần JavaScript.
 - Rê chuột vào thẻ: thẻ nhấc lên bằng `transform: translateY(-4px)`.
 
