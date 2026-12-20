@@ -5,7 +5,7 @@ const expressionLine = document.querySelector('.phep-tinh');
 const resultLine = document.querySelector('.ket-qua');
 const keypad = document.querySelector('.keypad');
 
-// Trạng thái: biểu thức đang nhập (expr), dòng kết quả, vừa bấm "=" hay chưa
+// Biểu thức đang nhập, dòng kết quả, vừa bấm "=" hay chưa
 let expr = '';
 let result = '0';
 let justEvaluated = false;
@@ -13,49 +13,45 @@ let justEvaluated = false;
 // Phím trên bàn phím máy tính → ký hiệu của nút
 const KEYBOARD_KEYS = { '*': '×', '/': '÷', '-': '−', ',': '.', '(': '()', ')': '()', Enter: '=', Escape: 'C', c: 'C' };
 
-// Tính biểu thức bằng cách tự phân tích, không dùng eval
-let tokens = [];    // số, phép tính, ngoặc, %
-let pos = 0;        // phần tử đang đọc
-
-// Bước 1 - cộng trừ các tích
-function sum() {
-    let value = product();
-    while (tokens[pos] === '+' || tokens[pos] === '−') {
-        value = tokens[pos++] === '+' ? value + product() : value - product();
-    }
-    return value;
-}
-
-// Bước 2 - nhân chia, tính trước cộng trừ
-function product() {
-    let value = factor();
-    while (tokens[pos] === '×' || tokens[pos] === '÷') {
-        value = tokens[pos++] === '×' ? value * factor() : value / factor();
-    }
-    return value;
-}
-
-// Bước 3 - số, số âm hoặc biểu thức trong ngoặc; dấu % phía sau chia cho 100
-function factor() {
-    const token = tokens[pos++];
-    if (token === '−') {
-        return -factor();
-    }
-    let value = Number(token);
-    if (token === '(') {
-        value = sum();
-        pos += tokens[pos] === ')' ? 1 : 0;     // thiếu ")" ở cuối vẫn tính
-    }
-    while (tokens[pos] === '%') {
-        value /= 100;
-        pos++;
-    }
-    return value;
-}
-
+// Tự phân tích biểu thức, không dùng eval; tokens, pos là biến cục bộ
 function calculate(text) {
-    tokens = text.match(/\d+\.?\d*|[+−×÷%()]/g) || [];
-    pos = 0;
+    const tokens = text.match(/\d+\.?\d*|[+−×÷%()]/g) || [];
+    let pos = 0;
+
+    // Bước 1 - cộng trừ các tích
+    const sum = () => {
+        let value = product();
+        while (tokens[pos] === '+' || tokens[pos] === '−') {
+            value = tokens[pos++] === '+' ? value + product() : value - product();
+        }
+        return value;
+    };
+
+    // Bước 2 - nhân chia, tính trước cộng trừ
+    const product = () => {
+        let value = factor();
+        while (tokens[pos] === '×' || tokens[pos] === '÷') {
+            value = tokens[pos++] === '×' ? value * factor() : value / factor();
+        }
+        return value;
+    };
+
+    // Bước 3 - số, số âm hoặc (biểu thức); dấu % phía sau chia cho 100
+    const factor = () => {
+        const token = tokens[pos++];
+        if (token === '−') return -factor();
+        let value = Number(token);
+        if (token === '(') {
+            value = sum();
+            pos += tokens[pos] === ')' ? 1 : 0;     // thiếu ")" ở cuối vẫn tính
+        }
+        while (tokens[pos] === '%') {
+            value /= 100;
+            pos++;
+        }
+        return value;
+    };
+
     const value = sum();
     return pos === tokens.length ? value : NaN;     // còn thừa phần tử: viết sai
 }
@@ -102,7 +98,7 @@ function handleKey(key) {
             justEvaluated = true;
         }
     } else {
-        // Vừa bấm "=": gõ phép tính thì tính tiếp từ kết quả cũ, phím khác thì bắt đầu lại
+        // Vừa bấm "=": phép tính thì tính tiếp từ kết quả, phím khác thì làm lại
         if (justEvaluated) {
             expr = '+−×÷%'.includes(key) && result !== 'Lỗi' ? result : '';
             result = '0';
@@ -128,7 +124,7 @@ document.addEventListener('keydown', (event) => {
     const hasButton = [...(keypad?.children ?? [])].some((button) => button.dataset.key === key);
 
     if (hasButton && !event.ctrlKey && !event.metaKey && !event.altKey) {
-        event.preventDefault();     // không để Enter bấm lại nút đang được chọn
+        event.preventDefault();     // Enter không bấm lại nút đang chọn
         handleKey(key);
     }
 });

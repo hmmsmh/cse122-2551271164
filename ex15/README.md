@@ -7,7 +7,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex15/>
 ## Kỹ thuật chính
 
 - Bàn phím `grid-template-columns: repeat(4, 1fr)`, nút 0 dùng `grid-column: span 2`.
-- Bộ phân tích biểu thức gồm 3 hàm `sum()`, `product()`, `factor()`: nhân chia trước, cộng trừ sau, có ngoặc và phần trăm.
+- Bộ phân tích biểu thức gồm 3 hàm `sum()`, `product()`, `factor()` đặt trong `calculate()`: nhân chia trước, cộng trừ sau, có ngoặc và phần trăm; danh sách phần tử và vị trí đọc là biến cục bộ, không dùng biến toàn cục.
 - Một trình lắng nghe `click` chung cho 19 nút; gõ được từ bàn phím (Enter, Escape, `*`, `/`).
 
 ## Cấu trúc thư mục
@@ -40,13 +40,13 @@ Mở `localhost:3000/ex15/` trên trình duyệt, hoặc mở `ex15/index.html` 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
 
 ```js
-function product() {
-    let value = factor();
-    while (tokens[pos] === '×' || tokens[pos] === '÷') {
-        value = tokens[pos++] === '×' ? value * factor() : value / factor();
-    }
-    return value;
-}
+    const product = () => {
+        let value = factor();
+        while (tokens[pos] === '×' || tokens[pos] === '÷') {
+            value = tokens[pos++] === '×' ? value * factor() : value / factor();
+        }
+        return value;
+    };
 ```
 
 ## Ảnh chụp giao diện
