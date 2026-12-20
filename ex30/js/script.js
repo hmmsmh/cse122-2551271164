@@ -35,3 +35,10 @@ if (sidebar) {
     const opened = links.find((link) => link.hash && link.hash === location.hash);
     if (opened) markCurrent(opened);
 }
+
+// Thanh tiến độ của 4 thẻ chỉ số: trình đọc màn hình đọc cả con số trên thẻ chứ không chỉ phần trăm,
+// ví dụ "Điểm TB: 7.8 (78%)" thay vì "78%"
+for (const bar of document.querySelectorAll('#stats [role="progressbar"]')) {
+    const value = bar.parentElement.querySelector('h3')?.textContent.trim();
+    if (value) bar.setAttribute('aria-valuetext', `${value} (${bar.getAttribute('aria-valuenow')}%)`);
+}
