@@ -18,6 +18,7 @@ ex15/
 ├── css/style.css
 ├── js/script.js
 ├── images/ex15-preview.jpg
+├── images/ex15-state.jpg
 └── README.md
 ```
 
@@ -52,6 +53,10 @@ Mở `localhost:3000/ex15/` trên trình duyệt, hoặc mở `ex15/index.html` 
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 15](images/ex15-preview.jpg)
+
+Sau khi bấm `1 2 + 8 × 3 =`:
+
+![Sau khi bấm 1 2 + 8 × 3 =](images/ex15-state.jpg)
 
 ## Đã kiểm tra
 
