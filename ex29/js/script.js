@@ -55,6 +55,12 @@ if (pagination) {
         const target = step ? current + step : pages.indexOf(link.closest('.page-item'));
 
         showPage(target);
+
+        // Nút vừa bấm bị khoá (ví dụ bấm "Sau" tới trang cuối): chuyển tiêu điểm sang trang đang xem,
+        // để người dùng bàn phím không bị đứng trên một nút đã tắt
+        if (link.getAttribute('aria-disabled') === 'true') {
+            pagination.querySelector('[aria-current="page"]')?.focus();
+        }
     });
 
     // Mở trang bằng địa chỉ có sẵn ?page=2 hoặc ?page=3: chọn đúng trang đó
