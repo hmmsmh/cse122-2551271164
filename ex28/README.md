@@ -11,6 +11,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 - `nav nav-pills` + `tab-content`, chuyển tab bằng `data-bs-toggle="tab"`.
 - `js/script.js` dùng `Tab` của Bootstrap: địa chỉ có `#t2` hoặc `#t3` mở đúng tab; đổi tab thì `history.replaceState` ghi lại `#t…`; máy bật giảm chuyển động thì tạo `Carousel` với `autoplay: false`; mỗi ảnh được gắn nhãn “1 / 3: Vịnh Hạ Long”… theo mẫu carousel của WAI-ARIA.
 - Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
+- Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
 
 ## Cấu trúc thư mục
 
