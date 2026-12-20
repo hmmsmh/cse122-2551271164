@@ -63,7 +63,13 @@ figure {
 }
 
 .enlarged .zoom {
+    width: 100%;
     cursor: zoom-out;
+}
+
+/* Ảnh lớn đã chiếm hàng trên: tiêu đề và khung chữ cũng trải hết bề ngang ở hàng dưới */
+.enlarged + article {
+    grid-column: 1 / -1;
 }
 
 .layout .enlarged img {

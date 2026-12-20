@@ -20,6 +20,7 @@ ex19/
 ├── js/script.js
 ├── images/muine.jpg
 ├── images/ex19-preview.jpg
+├── images/ex19-state.jpg
 └── README.md
 ```
 
@@ -54,6 +55,10 @@ h1 {
 ## Ảnh chụp giao diện
 
 ![Giao diện Bài 19](images/ex19-preview.jpg)
+
+Ảnh đang phóng to, tiêu đề và khung chữ trải hết bề ngang bên dưới:
+
+![Ảnh đang phóng to, tiêu đề và khung chữ trải hết bề ngang bên dưới](images/ex19-state.jpg)
 
 ## Đã kiểm tra
 
