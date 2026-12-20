@@ -1,7 +1,14 @@
 /* Bài 28 - Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) */
 
 // Cùng địa chỉ với thẻ <script> trong trang nên trình duyệt dùng lại đúng một bản Bootstrap
-import { Tab } from 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js';
+import { Carousel, Tab } from 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js';
+
+// Máy đặt chế độ giảm chuyển động: ảnh không tự chuyển nữa, người xem tự bấm ‹ › hoặc chấm chỉ mục.
+// Bootstrap chỉ tạo carousel tự chạy khi trang tải xong, nên tạo trước ở đây với autoplay: false.
+const slider = document.getElementById('trinh');
+if (slider && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    Carousel.getOrCreateInstance(slider, { autoplay: false });
+}
 
 const tabs = [...document.querySelectorAll('[data-bs-toggle="tab"]')];
 
