@@ -7,6 +7,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex29/>
 ## Kỹ thuật chính
 
 - `table-responsive` > `table table-striped table-hover align-middle`; đầu bảng tối nhờ `<thead data-bs-theme="dark">`.
+- `<caption class="visually-hidden">` đặt tên và tóm tắt bảng cho trình đọc màn hình; tiêu đề cột có `scope="col"`.
 - Huy hiệu `badge theme-success` (Đạt) và `badge theme-warning` (Thi lại); `badge-lg` cho huy hiệu học kỳ.
 - `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu, và ghi số trang lên thanh địa chỉ (`?page=2`) bằng `history.replaceState`.
 - Khi in ra giấy (`@media print`), thanh phân trang ẩn đi và bảng hiện đủ bề ngang.
