@@ -53,6 +53,8 @@ if (form && result) {
         const field = event.target;
         if (field.validity.typeMismatch) {
             field.setCustomValidity('Email chưa đúng dạng, ví dụ sv@tlu.edu.vn.');
+        } else if (field.validity.patternMismatch) {
+            field.setCustomValidity('Mã sinh viên gồm đúng 10 chữ số, ví dụ 2251172001.');
         } else if (field.validity.valueMissing && messages[field.id]) {
             field.setCustomValidity(messages[field.id]);
         }
