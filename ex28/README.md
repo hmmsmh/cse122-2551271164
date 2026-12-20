@@ -9,7 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 - `carousel carousel-overlay` với `data-bs-autoplay="true"`; hàng `carousel-overlay-controls` chứa nút lùi, 3 chấm chỉ mục và nút tiến.
 - Bootstrap 6 bỏ `.carousel-caption`: hộp chú thích tự dựng bằng tiện ích `position-absolute bottom-0 start-50 translate-middle-x`.
 - `nav nav-pills` + `tab-content`, chuyển tab bằng `data-bs-toggle="tab"`.
-- `js/script.js` dùng `Tab` của Bootstrap: địa chỉ có `#t2` hoặc `#t3` mở đúng tab; đổi tab thì `history.replaceState` ghi lại `#t…`; máy bật giảm chuyển động thì tạo `Carousel` với `autoplay: false`.
+- `js/script.js` dùng `Tab` của Bootstrap: địa chỉ có `#t2` hoặc `#t3` mở đúng tab; đổi tab thì `history.replaceState` ghi lại `#t…`; máy bật giảm chuyển động thì tạo `Carousel` với `autoplay: false`; mỗi ảnh được gắn nhãn “1 / 3: Vịnh Hạ Long”… theo mẫu carousel của WAI-ARIA.
 - Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
 
 ## Cấu trúc thư mục

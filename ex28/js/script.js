@@ -10,6 +10,17 @@ if (slider && matchMedia('(prefers-reduced-motion: reduce)').matches) {
     Carousel.getOrCreateInstance(slider, { autoplay: false });
 }
 
+// Cho trình đọc màn hình biết đây là bộ trình chiếu và đang ở ảnh thứ mấy, tên gì
+if (slider) {
+    slider.setAttribute('aria-roledescription', 'carousel');
+    const slides = slider.querySelectorAll('.carousel-item');
+    slides.forEach((slide, i) => {
+        slide.setAttribute('role', 'group');
+        slide.setAttribute('aria-roledescription', 'slide');
+        slide.setAttribute('aria-label', `${i + 1} / ${slides.length}: ${slide.querySelector('h5')?.textContent ?? ''}`);
+    });
+}
+
 const tabs = [...document.querySelectorAll('[data-bs-toggle="tab"]')];
 
 // Địa chỉ có sẵn #t1, #t2 hoặc #t3 (ví dụ gửi link "ex28/#t3"): mở đúng tab đó
