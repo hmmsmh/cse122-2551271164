@@ -38,7 +38,7 @@ Mở `localhost:3000/ex29/` trên trình duyệt, hoặc mở `ex29/index.html` 
 
 1. Bấm trang **2** hoặc **3**: ô đang chọn chuyển sang trang đó.
 2. Bấm **Trước** / **Sau** để lùi hoặc tiến một trang; tải lại trang vẫn ở đúng trang đang xem.
-3. Thu hẹp cửa sổ xuống 375px: bảng cuộn ngang trong khung, trang không bị vỡ.
+3. Thu hẹp cửa sổ xuống 375px: bảng cuộn ngang trong khung, trang không bị vỡ; huy hiệu học kỳ xuống dòng dưới tiêu đề thay vì dính sát vào chữ.
 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
 
