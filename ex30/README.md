@@ -13,6 +13,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 - Rê chuột hoặc dùng phím Tab tới một mục chưa chọn: mục đó sáng lên giống nhau (`:hover` và `:focus-visible` dùng chung một quy tắc).
 - Thanh tiến độ có `aria-valuetext` lấy từ con số trên thẻ (ví dụ “7.8 (78%)”), trình đọc màn hình không chỉ đọc phần trăm.
 - Dưới 768px thanh bên trải hết bề ngang và nội dung xuống dưới; hàng tiêu đề có `gap` nên nút **+ Thêm bài tập** luôn cách chữ 1rem khi tiêu đề xuống hai dòng.
+- 4 thẻ chỉ số là `<article class="card">`, khối tiến độ là `<section class="card">`.
 
 ## Cấu trúc thư mục
 
