@@ -25,6 +25,7 @@ ex28/
 ├── images/ (3 ảnh .jpg)
 ├── images/ex28-preview.jpg
 ├── images/ex28-state.jpg
+├── images/ex28-dark.jpg
 └── README.md
 ```
 
@@ -61,6 +62,10 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 Ảnh thứ hai và tab Lịch trình:
 
 ![Ảnh thứ hai và tab Lịch trình](images/ex28-state.jpg)
+
+Chế độ tối (theo cài đặt của máy): nền trang, nút ‹ › và khung tab đổi sang tối, ảnh và chú thích giữ nguyên:
+
+![Chế độ tối (theo cài đặt của máy): nền trang, nút ‹ › và khung tab đổi sang tối, ảnh và chú thích giữ nguyên](images/ex28-dark.jpg)
 
 ## Đã kiểm tra
 
