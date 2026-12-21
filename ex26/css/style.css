@@ -23,3 +23,11 @@
 .club-card textarea {
     resize: vertical;
 }
+
+/* Bootstrap 6 (alpha) chỉ đổi mũi tên của ô chọn sang màu sáng khi có data-bs-theme="dark";
+   trang này theo chế độ tối của máy nên mũi tên đen gần như biến mất trên nền tối. Dùng lại đúng ảnh mũi tên sáng của thư viện */
+@media (prefers-color-scheme: dark) {
+    select.form-control {
+        background-image: var(--bs-control-select-bg-dark);
+    }
+}
