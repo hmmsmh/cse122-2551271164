@@ -13,6 +13,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 - Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
 - Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
 - Mỗi ảnh trình chiếu là `<figure class="carousel-item">` với chú thích `<figcaption>`; lề mặc định của figure được đặt về 0.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`.
 
 ## Cấu trúc thư mục
 

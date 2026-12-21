@@ -2,18 +2,24 @@
    Bootstrap lo phần lớn giao diện; tệp này chỉ thêm những gì thư viện không có sẵn.
    CSS của Bootstrap 6 nằm trong @layer nên các quy tắc dưới đây luôn thắng, không cần !important. */
 
+/* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
+:root {
+    --page-width: 900px;  /* bề ngang tối đa của nội dung, theo đề */
+    --slide-height: 360px;  /* chiều cao khung ảnh trình chiếu, theo đề */
+}
+
 /* Nội dung gọn trong một cột rộng tối đa 900px, nằm giữa trang */
 .container {
-    max-width: 900px;
+    max-width: var(--page-width);
 }
 
 /* Ba ảnh trình chiếu cao 360px: ảnh dọc hay ảnh ngang đều được cắt vừa khung, không bị bóp méo */
 .carousel-item img {
-    height: 360px;
+    height: var(--slide-height);
     object-fit: cover;
 }
 
-/* Mỗi ảnh là một <figure>: bỏ lề dưới mặc định của figure để khung ảnh vẫn cao đúng 360px */
+/* Mỗi ảnh là một <figure>: bỏ lề dưới mặc định của figure để khung ảnh vẫn cao đúng --slide-height */
 .carousel-item {
     margin: 0;
 }
