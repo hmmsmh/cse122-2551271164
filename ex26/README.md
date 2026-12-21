@@ -12,6 +12,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
 - Mã sinh viên phải gồm đúng 10 chữ số (`pattern="[0-9]{10}"`).
 - Lời nhắc lỗi tiếng Việt cho từng ô bằng `setCustomValidity()`, tự xoá khi người dùng sửa ô.
 - Khung biểu mẫu là `<section class="card …">`: đúng ngữ nghĩa một khối nội dung, giao diện không đổi.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`.
 
 ## Cấu trúc thư mục
 
