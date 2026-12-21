@@ -63,9 +63,9 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 
 ![Ảnh thứ hai và tab Lịch trình](images/ex28-state.jpg)
 
-Chế độ tối (theo cài đặt của máy): nền trang, nút ‹ › và khung tab đổi sang tối, ảnh và chú thích giữ nguyên:
+Chế độ tối (theo cài đặt của máy): nền trang và khung tab đổi sang tối; nút ‹ › và chấm chỉ mục giữ kiểu sáng (`data-bs-theme="light"`) để vẫn nổi trên ảnh tối như hang Sơn Đoòng:
 
-![Chế độ tối (theo cài đặt của máy): nền trang, nút ‹ › và khung tab đổi sang tối, ảnh và chú thích giữ nguyên](images/ex28-dark.jpg)
+![Chế độ tối (theo cài đặt của máy): nền trang và khung tab đổi sang tối; nút ‹ › và chấm chỉ mục giữ kiểu sáng (`data-bs-theme="light"`) để vẫn nổi trên ảnh tối như hang Sơn Đoòng](images/ex28-dark.jpg)
 
 ## Đã kiểm tra
 
