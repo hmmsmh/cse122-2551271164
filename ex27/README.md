@@ -25,6 +25,7 @@ ex27/
 ├── images/ (3 ảnh .jpg)
 ├── images/ex27-preview.jpg
 ├── images/ex27-state.jpg
+├── images/ex27-dark.jpg
 └── README.md
 ```
 
@@ -66,6 +67,10 @@ Mở `localhost:3000/ex27/` trên trình duyệt, hoặc mở `ex27/index.html` 
 Hộp thoại chi tiết đang mở:
 
 ![Hộp thoại chi tiết đang mở](images/ex27-state.jpg)
+
+Chế độ tối (theo cài đặt của máy): thẻ và hộp câu hỏi đổi sang nền tối, tiêu đề đỏ và nút Chi tiết giữ màu của đề:
+
+![Chế độ tối (theo cài đặt của máy): thẻ và hộp câu hỏi đổi sang nền tối, tiêu đề đỏ và nút Chi tiết giữ màu của đề](images/ex27-dark.jpg)
 
 ## Đã kiểm tra
 
