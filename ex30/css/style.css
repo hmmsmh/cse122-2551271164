@@ -12,6 +12,11 @@
     --bs-progress-height: 6px;
 }
 
+/* Hàng tiêu đề: khi tiêu đề xuống hai dòng trên điện thoại, nút "+ Thêm bài tập" vẫn cách chữ một khoảng */
+#assignments {
+    gap: 1rem;
+}
+
 /* Rê chuột hoặc dùng phím Tab tới một mục chưa chọn: chữ rõ lên và có nền mờ, báo rằng mục này bấm được */
 .sidebar .nav-link:not(.active):hover,
 .sidebar .nav-link:not(.active):focus-visible {
