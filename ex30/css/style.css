@@ -9,11 +9,24 @@
     --gap: 1rem;  /* khoảng cách tiêu đề - nút, và chừa phía trên khi nhảy tới một khối */
     --hover-tint: 10%;  /* độ đậm nền khi rê chuột / Tab vào mục thanh bên */
     --item-radius: 6px;
+    --sidebar-bg: var(--bs-gray-900);  /* nền thanh bên: đậm ở cả hai chế độ, đúng như bg-inverse lúc sáng */
+    --panel-bg: var(--bs-bg-body);  /* nền đầu thẻ: trắng khi sáng, tối khi máy bật chế độ tối */
 }
 
 /* Thanh bên rộng cố định 230px; cột main.col tự co giãn chiếm phần còn lại */
 .sidebar {
     width: var(--sidebar-width);
+}
+
+/* Chế độ tối theo cài đặt của máy (Bootstrap tự đổi màu nền trang và thẻ).
+   bg-inverse sẽ đảo thành nền sáng, chữ trắng của thanh bên mất đi, nên giữ nền đậm bằng biến;
+   bg-white ở đầu thẻ "Tiến độ" cũng đổi theo nền thẻ để chữ không bị trắng trên trắng */
+.sidebar.bg-inverse {
+    background-color: var(--sidebar-bg);
+}
+
+#progress .card-header.bg-white {
+    background-color: var(--panel-bg);
 }
 
 /* Thanh tiến độ trong thẻ chỉ số cao 6px: chỉ cần đổi biến của Bootstrap */

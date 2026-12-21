@@ -64,7 +64,7 @@ Màn hình 390px: thanh bên nằm trên, các thẻ chỉ số xếp một cộ
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
 - [x] Không tràn ngang từ 320px đến 1920px.
-- [x] Trang ghim giao diện sáng (`data-bs-theme="light"`) vì đề dùng các lớp màu cố định; dùng được bằng bàn phím.
+- [x] Theo chế độ sáng / tối của máy: thanh bên giữ nền đậm qua `--sidebar-bg`, đầu thẻ "Tiến độ" đổi nền qua `--panel-bg`; dùng được bằng bàn phím.
 - [x] Trang không báo lỗi trên console.
 - Thuộc tính `style="width: …%"` trên thanh tiến độ là yêu cầu của đề, vì vậy trang có 4 chỗ dùng style nội tuyến.
 - Nút **+ Thêm bài tập** chỉ minh hoạ giao diện: đề không giao chức năng cho nút này.
