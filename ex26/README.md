@@ -23,6 +23,7 @@ ex26/
 ├── js/script.js
 ├── images/ex26-preview.jpg
 ├── images/ex26-state.jpg
+├── images/ex26-dark.jpg
 └── README.md
 ```
 
@@ -60,6 +61,10 @@ Mở `localhost:3000/ex26/` trên trình duyệt, hoặc mở `ex26/index.html` 
 Sau khi gửi biểu mẫu hợp lệ:
 
 ![Sau khi gửi biểu mẫu hợp lệ](images/ex26-state.jpg)
+
+Chế độ tối (theo cài đặt của máy): Bootstrap tự đổi nền thẻ và ô nhập, dải tiêu đề xanh giữ nguyên:
+
+![Chế độ tối (theo cài đặt của máy): Bootstrap tự đổi nền thẻ và ô nhập, dải tiêu đề xanh giữ nguyên](images/ex26-dark.jpg)
 
 ## Đã kiểm tra
 
