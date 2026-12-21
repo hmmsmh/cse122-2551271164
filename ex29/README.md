@@ -11,6 +11,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex29/>
 - Huy hiệu `badge theme-success` (Đạt) và `badge theme-warning` (Thi lại); `badge-lg` cho huy hiệu học kỳ.
 - `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu, và ghi số trang lên thanh địa chỉ (`?page=2`) bằng `history.replaceState`. Bấm **Sau** tới trang cuối (hoặc **Trước** về trang đầu) thì tiêu điểm chuyển sang số trang đang xem, người dùng bàn phím không bị kẹt trên nút đã khoá; tắt JavaScript thì có dòng `<noscript>` nhắc.
 - Khi in ra giấy (`@media print`), thanh phân trang ẩn đi và bảng hiện đủ bề ngang.
+- Khung bảng là `<section class="card">` thay cho `<div>`.
 
 ## Cấu trúc thư mục
 
