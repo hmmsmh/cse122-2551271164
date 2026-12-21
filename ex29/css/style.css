@@ -3,6 +3,11 @@
    phần thư viện không có sẵn. CSS của Bootstrap 6 nằm trong @layer nên quy tắc dưới đây
    luôn thắng, không cần !important. */
 
+/* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
+:root {
+    --header-gap: 0.5rem 1rem;  /* khoảng cách dọc / ngang giữa tiêu đề bảng và huy hiệu */
+}
+
 /* Mã sinh viên và điểm dùng chữ số cùng bề rộng, nhờ vậy các hàng thẳng cột và dễ so sánh */
 .table td {
     font-variant-numeric: tabular-nums;
@@ -19,7 +24,7 @@
    thiếu chỗ thì huy hiệu xuống dòng thay vì ép tiêu đề */
 .card-body > .d-flex:first-child {
     flex-wrap: wrap;
-    gap: 0.5rem 1rem;
+    gap: var(--header-gap);
 }
 
 /* In bảng ra giấy: bỏ thanh phân trang và bóng đổ, bảng hiện đủ bề ngang thay vì cuộn */
