@@ -10,6 +10,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex25/>
 - Lưới `row g-7` + `md:col-4`; thẻ `card h-100` cao bằng nhau, ảnh cao 180px với `object-fit: cover`.
 - `js/script.js` đánh dấu mục menu vừa chọn (`.active`, `aria-current`) và đóng drawer sau khi chọn.
 - Rê chuột vào thẻ: thẻ nhấc lên và ảnh phóng nhẹ bằng `transform`, chỉ khi máy không bật giảm chuyển động.
+- Thẻ ngữ nghĩa: khối giới thiệu là `<section>`, mỗi thẻ địa danh là `<article>`; liên kết Wikipedia được mã hoá phần trăm (`V%E1%BB%8Bnh_H%E1%BA%A1_Long`).
 
 ## Cấu trúc thư mục
 
