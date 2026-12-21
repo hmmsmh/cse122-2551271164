@@ -25,6 +25,7 @@ ex30/
 ├── js/script.js
 ├── images/ex30-preview.jpg
 ├── images/ex30-state.jpg
+├── images/ex30-dark.jpg
 └── README.md
 ```
 
@@ -59,6 +60,10 @@ Mở `localhost:3000/ex30/` trên trình duyệt, hoặc mở `ex30/index.html` 
 Màn hình 390px: thanh bên nằm trên, các thẻ chỉ số xếp một cột:
 
 ![Màn hình 390px: thanh bên nằm trên, các thẻ chỉ số xếp một cột](images/ex30-state.jpg)
+
+Chế độ tối (theo cài đặt của máy): thanh bên giữ nền đậm, thẻ chỉ số và khối tiến độ đổi sang nền tối:
+
+![Chế độ tối (theo cài đặt của máy): thanh bên giữ nền đậm, thẻ chỉ số và khối tiến độ đổi sang nền tối](images/ex30-dark.jpg)
 
 ## Đã kiểm tra
 
