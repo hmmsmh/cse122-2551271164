@@ -63,7 +63,7 @@ Màn hình 390px: menu mở dạng drawer:
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
 - [x] Không tràn ngang từ 320px đến 1920px.
-- [x] Trang ghim giao diện sáng (`data-bs-theme="light"`) vì đề dùng các lớp màu cố định; dùng được bằng bàn phím.
+- [x] Theo chế độ sáng / tối của máy: nền Hero lấy từ biến `--hero-bg` nên không bị chữ trắng trên nền trắng; dùng được bằng bàn phím.
 - [x] Trang không báo lỗi trên console.
 
 ## Yêu cầu

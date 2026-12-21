@@ -9,9 +9,16 @@
     --photo-zoom: 1.04;
     --motion: 0.25s ease;
     --target-gap: 1rem;  /* khoảng chừa phía trên khi nhảy tới #destinations */
+    --hero-bg: var(--bs-bg-body);  /* nền khối Hero: trắng khi sáng, tối như các thẻ khi máy bật chế độ tối */
 }
 
 /* Ba ảnh thẻ luôn cao bằng nhau: ảnh được cắt vừa khung thay vì bị bóp méo */
+/* Chế độ tối theo cài đặt của máy: bg-white của Hero là trắng cố định, chữ của trang lại chuyển sang sáng
+   nên tiêu đề bị trắng trên trắng; dùng nền theo biến để Hero đổi màu cùng các thẻ */
+main > section.bg-white {
+    background-color: var(--hero-bg);
+}
+
 .card-img-top {
     height: var(--card-photo-height);
     object-fit: cover;
