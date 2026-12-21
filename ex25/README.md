@@ -11,6 +11,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex25/>
 - `js/script.js` đánh dấu mục menu vừa chọn (`.active`, `aria-current`) và đóng drawer sau khi chọn.
 - Rê chuột vào thẻ: thẻ nhấc lên và ảnh phóng nhẹ bằng `transform`, chỉ khi máy không bật giảm chuyển động.
 - Thẻ ngữ nghĩa: khối giới thiệu là `<section>`, mỗi thẻ địa danh là `<article>`; liên kết Wikipedia được mã hoá phần trăm (`V%E1%BB%8Bnh_H%E1%BA%A1_Long`).
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--card-photo-height`, `--card-lift`, `--photo-zoom`, `--motion`, `--target-gap`.
 
 ## Cấu trúc thư mục
 
