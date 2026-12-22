@@ -29,6 +29,8 @@ ex27/
 └── README.md
 ```
 
+`ex27/index.html` là `bai27.html` trong đề bản cũ. `js/script.js` không bắt buộc, tách riêng để điền hộp thoại.
+
 ## Cài đặt & Chạy thử
 
 ```bash
