@@ -29,6 +29,8 @@ ex28/
 └── README.md
 ```
 
+`ex28/index.html` là `bai28.html` trong đề bản cũ. `js/script.js` là phần làm thêm: thiếu nó, carousel và tab vẫn chạy.
+
 ## Cài đặt & Chạy thử
 
 ```bash
