@@ -24,6 +24,8 @@ ex19/
 └── README.md
 ```
 
+Đề bản cũ ghi `bai19.html`; theo quy chuẩn nộp bài, tệp chính là `ex19/index.html` và ảnh nằm trong `images/`. `js/script.js` là phần làm thêm: bấm vào ảnh để phóng to.
+
 ## Cài đặt & Chạy thử
 
 ```bash
