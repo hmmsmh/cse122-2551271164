@@ -18,8 +18,3 @@
     height: var(--slide-height);
     object-fit: cover;
 }
-
-/* Mỗi ảnh là một <figure>: bỏ lề dưới mặc định của figure để khung ảnh vẫn cao đúng --slide-height */
-.carousel-item {
-    margin: 0;
-}
