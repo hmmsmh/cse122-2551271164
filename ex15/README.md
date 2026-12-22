@@ -22,6 +22,8 @@ ex15/
 └── README.md
 ```
 
+Đề bản cũ ghi `bai15.html`; theo quy chuẩn nộp bài, tệp chính là `ex15/index.html`. Ba tệp bắt buộc là `index.html`, `css/style.css`, `js/script.js`; thư mục `images/` chỉ chứa ảnh chụp dùng trong README này.
+
 ## Cài đặt & Chạy thử
 
 ```bash
