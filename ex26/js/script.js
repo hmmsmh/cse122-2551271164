@@ -36,6 +36,9 @@ if (form && result) {
         // textContent coi mọi thứ người dùng gõ là chữ thường, không chạy như mã HTML
         result.textContent = `Đăng ký thành công: ${data.get('hoTen')} (${data.get('maSv')} - ${data.get('lop')}) | Kỹ năng: ${data.get('kn')}`;
         result.classList.remove('d-none');
+
+        // Trên điện thoại hộp kết quả nằm dưới mép màn hình: cuộn vừa đủ để thấy; đang thấy rồi thì không cuộn
+        result.scrollIntoView({ block: 'nearest' });
     });
 
     // Lời nhắc tiếng Việt cho từng ô, thay cho câu mặc định theo ngôn ngữ của trình duyệt

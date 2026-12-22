@@ -8,12 +8,12 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
 
 - Lưới biểu mẫu `row g-5` + `md:col-6`; mỗi ô là một `.form-field`, radio `.radio` và checkbox `.check` đặt thẳng trên `<input>`.
 - `data-bs-validate` chỉ tô đỏ ô bắt buộc sau khi người dùng đã tương tác.
-- `js/script.js`: `preventDefault()`, `checkValidity()`, ghi kết quả bằng `textContent` rồi bỏ lớp `d-none`.
+- `js/script.js`: `preventDefault()`, `checkValidity()`, ghi kết quả bằng `textContent` rồi bỏ lớp `d-none`; trên điện thoại trang tự cuộn để thấy hộp kết quả.
 - Chế độ tối: mũi tên của ô chọn **Lớp** đổi sang màu sáng (Bootstrap 6 alpha chỉ làm việc này khi có `data-bs-theme="dark"`).
 - Mã sinh viên phải gồm đúng 10 chữ số (`pattern="[0-9]{10}"`).
 - Lời nhắc lỗi tiếng Việt cho từng ô bằng `setCustomValidity()`, tự xoá khi người dùng sửa ô.
 - Khung biểu mẫu là `<section class="card …">`: đúng ngữ nghĩa một khối nội dung, giao diện không đổi.
-- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`, `--result-gap`.
 
 ## Cấu trúc thư mục
 

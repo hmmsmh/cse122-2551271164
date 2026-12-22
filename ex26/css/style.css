@@ -5,6 +5,7 @@
 /* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
 :root {
     --form-width: 720px;  /* bề ngang tối đa của khung biểu mẫu, theo đề */
+    --result-gap: 1rem;  /* khoảng chừa quanh hộp kết quả khi trang cuộn tới */
 }
 
 /* Thẻ biểu mẫu rộng tối đa 720px, lớp mx-auto của Bootstrap căn nó ra giữa trang */
@@ -17,6 +18,11 @@
 .club-card .card-header {
     margin-bottom: 0;
     line-height: inherit;
+}
+
+/* Khi trang cuộn tới hộp kết quả, chừa một khoảng để hộp không dính sát mép màn hình */
+#ketQua {
+    scroll-margin-block: var(--result-gap);
 }
 
 /* Ô "Mục tiêu tham gia" chỉ cho kéo giãn theo chiều dọc để không phá bề ngang của lưới */
