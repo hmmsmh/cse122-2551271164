@@ -3,6 +3,7 @@
 // Bấm trang 1, 2, 3 (hoặc "Trước", "Sau") thì lớp .active chuyển sang trang tương ứng.
 // Số trang đang xem được ghi lên thanh địa chỉ (?page=2), nhờ vậy tải lại hay gửi liên kết vẫn mở đúng trang.
 const pagination = document.querySelector('.pagination');
+const pageStatus = document.querySelector('[role="status"]');    // chỉ trình đọc màn hình đọc
 
 if (pagination) {
     const items = [...pagination.querySelectorAll('.page-item')];
@@ -55,6 +56,7 @@ if (pagination) {
         const target = step ? current + step : pages.indexOf(link.closest('.page-item'));
 
         showPage(target);
+        if (pageStatus && pages[target]) pageStatus.textContent = `Đang xem trang ${target + 1} trên ${pages.length}.`;
 
         // Nút vừa bấm bị khoá (ví dụ bấm "Sau" tới trang cuối): chuyển tiêu điểm sang trang đang xem,
         // để người dùng bàn phím không bị đứng trên một nút đã tắt

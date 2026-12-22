@@ -9,7 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex29/>
 - `table-responsive` > `table table-striped table-hover align-middle`; đầu bảng tối nhờ `<thead data-bs-theme="dark">`.
 - `<caption class="visually-hidden">` đặt tên và tóm tắt bảng cho trình đọc màn hình; tiêu đề cột có `scope="col"`; cột `#` được đọc là “Số thứ tự”.
 - Huy hiệu `badge theme-success` (Đạt) và `badge theme-warning` (Thi lại); `badge-lg` cho huy hiệu học kỳ.
-- `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu, và ghi số trang lên thanh địa chỉ (`?page=2`) bằng `history.replaceState`. Nút vừa bấm bị khoá thì tiêu điểm chuyển sang trang đang xem; có `<noscript>`.
+- `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu, và ghi số trang lên thanh địa chỉ (`?page=2`) bằng `history.replaceState`. Nút vừa bấm bị khoá thì tiêu điểm chuyển sang trang đang xem; có `<noscript>`; vùng `role="status"` báo “Đang xem trang 2 trên 3.”
 - Khi in ra giấy (`@media print`), thanh phân trang ẩn đi và bảng hiện đủ bề ngang.
 - Khung bảng là `<section class="card">`; khoảng cách thanh tiêu đề lấy từ biến `--header-gap` trong `:root`.
 
