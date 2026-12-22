@@ -9,7 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex19/>
 - Bố cục `grid-template-columns: 300px 1fr`.
 - Tiêu đề `#C9A227` cỡ 28px với `text-shadow` hai lớp.
 - Khung nội dung `2px dashed #E07B00`; từ khoá địa danh đặt trong `<strong>` màu `#C62828`.
-- JavaScript: bấm vào ảnh để xem ở kích thước gốc, bấm lần nữa để thu về.
+- JavaScript: bấm vào ảnh để xem ở kích thước gốc, bấm lần nữa để thu về; vùng `role="status"` báo “Ảnh đang phóng to.” cho trình đọc màn hình.
 
 ## Cấu trúc thư mục
 

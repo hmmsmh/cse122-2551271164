@@ -168,3 +168,15 @@ h1 {
     background-color: var(--color-red);
     color: var(--color-paper);
 }
+
+/* Ẩn khỏi màn hình nhưng trình đọc màn hình vẫn đọc được */
+.visually-hidden {
+    position: absolute;
+    top: 0;             /* neo ở đầu trang để không làm trang cao thêm */
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
