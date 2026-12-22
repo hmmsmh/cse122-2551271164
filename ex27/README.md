@@ -12,7 +12,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 - Accordion dựng trên `<details name="ac">`: mở mục này thì mục kia tự đóng, không cần JavaScript.
 - Rê chuột vào thẻ: thẻ nhấc lên bằng `transform: translateY(-4px)`.
 - Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
-- Mỗi thẻ địa danh là `<article class="card">`, phần câu hỏi thường gặp là `<section class="accordion">`.
+- Mỗi thẻ địa danh là `<article class="card">`, phần câu hỏi thường gặp là `div.accordion#ac` đúng như đề.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--card-photo-height`, `--card-lift`, `--motion`.
 
 ## Cấu trúc thư mục
