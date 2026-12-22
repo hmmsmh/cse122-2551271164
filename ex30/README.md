@@ -29,6 +29,8 @@ ex30/
 └── README.md
 ```
 
+Đề bản cũ ghi `bai30.html`; theo quy chuẩn nộp bài, tệp chính là `ex30/index.html`. `js/script.js` là phần làm thêm cho thanh bên; `images/` chỉ chứa ảnh chụp cho README.
+
 ## Cài đặt & Chạy thử
 
 ```bash
