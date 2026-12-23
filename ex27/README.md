@@ -12,7 +12,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 - Accordion dựng trên `<details name="ac">`: mở mục này thì mục kia tự đóng, không cần JavaScript.
 - Rê chuột vào thẻ: thẻ nhấc lên bằng `transform: translateY(-4px)`.
 - Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
-- Mỗi thẻ địa danh là `<article class="card">`, phần câu hỏi thường gặp là `div.accordion#ac` đúng như đề.
+- Mỗi thẻ địa danh là `<article class="card">`, phần câu hỏi thường gặp là `div.accordion#ac` của đề đặt trong một `<section>`.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--card-photo-height`, `--card-lift`, `--motion`.
 
 ## Cấu trúc thư mục
@@ -26,6 +26,7 @@ ex27/
 ├── images/ex27-preview.jpg
 ├── images/ex27-state.jpg
 ├── images/ex27-dark.jpg
+├── images/ex27-mobile.jpg
 └── README.md
 ```
 
@@ -73,6 +74,10 @@ Hộp thoại chi tiết đang mở:
 Chế độ tối (theo cài đặt của máy): thẻ và hộp câu hỏi đổi sang nền tối, tiêu đề đỏ và nút Chi tiết giữ màu của đề:
 
 ![Chế độ tối (theo cài đặt của máy): thẻ và hộp câu hỏi đổi sang nền tối, tiêu đề đỏ và nút Chi tiết giữ màu của đề](images/ex27-dark.jpg)
+
+Màn hình 390px: các thẻ xếp một cột:
+
+![Màn hình 390px: các thẻ xếp một cột](images/ex27-mobile.jpg)
 
 ## Đã kiểm tra
 
