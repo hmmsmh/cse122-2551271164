@@ -25,6 +25,7 @@ ex26/
 ├── images/ex26-preview.jpg
 ├── images/ex26-state.jpg
 ├── images/ex26-dark.jpg
+├── images/ex26-mobile.jpg
 └── README.md
 ```
 
@@ -68,6 +69,10 @@ Sau khi gửi biểu mẫu hợp lệ:
 Chế độ tối (theo cài đặt của máy): Bootstrap tự đổi nền thẻ và ô nhập, dải tiêu đề xanh giữ nguyên:
 
 ![Chế độ tối (theo cài đặt của máy): Bootstrap tự đổi nền thẻ và ô nhập, dải tiêu đề xanh giữ nguyên](images/ex26-dark.jpg)
+
+Màn hình 390px: sau khi bấm Đăng ký ngay, trang tự cuộn tới hộp kết quả:
+
+![Màn hình 390px: sau khi bấm Đăng ký ngay, trang tự cuộn tới hộp kết quả](images/ex26-mobile.jpg)
 
 ## Đã kiểm tra
 
