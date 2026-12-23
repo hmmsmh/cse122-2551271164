@@ -6,6 +6,14 @@
 /* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
 :root {
     --header-gap: 0.5rem 1rem;  /* khoảng cách dọc / ngang giữa tiêu đề bảng và huy hiệu */
+    --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
+}
+
+/* Màu nền theo đề nên chữ trắng trên nền xanh có độ tương phản thấp: giữ màu, thêm bóng mảnh cho nét chữ rõ hơn */
+.badge.theme-primary,
+.badge.theme-success,
+.page-item.active .page-link {
+    text-shadow: var(--text-edge);
 }
 
 /* Mã sinh viên và điểm dùng chữ số cùng bề rộng, nhờ vậy các hàng thẳng cột và dễ so sánh */

@@ -12,7 +12,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex29/>
 - `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu, và ghi số trang lên thanh địa chỉ (`?page=2`) bằng `history.replaceState`. Nút vừa bấm bị khoá thì tiêu điểm chuyển sang trang đang xem; có `<noscript>`; vùng `role="status"` báo “Đang xem trang 2 trên 3.”
 - Khi in ra giấy (`@media print`), thanh phân trang ẩn đi và bảng hiện đủ bề ngang.
 - Tiêu đề `h4` của đề có `aria-level="1"` vì là đề mục chính của trang.
-- Khung bảng là `<section class="card">`; khoảng cách thanh tiêu đề lấy từ biến `--header-gap` trong `:root`.
+- Khung bảng là `<section class="card">`; khoảng cách thanh tiêu đề lấy từ biến `--header-gap`, bóng chữ lấy từ `--text-edge` trong `:root`.
 
 ## Cấu trúc thư mục
 
