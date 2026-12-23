@@ -12,8 +12,9 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 - `js/script.js` dùng `Tab` của Bootstrap: địa chỉ có `#t2` hoặc `#t3` mở đúng tab; đổi tab thì `history.replaceState` ghi lại `#t…`; máy bật giảm chuyển động thì tạo `Carousel` với `autoplay: false`; mỗi ảnh được gắn nhãn “1 / 3: Vịnh Hạ Long”… theo mẫu carousel của WAI-ARIA.
 - Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
 - Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
+- Tab và nội dung tab nằm trong một `<section>` có nhãn riêng.
 - Hộp chú thích là `div.position-absolute…` đặt trong từng `.carousel-item`, đúng như đề (Bootstrap 6 đã bỏ `.carousel-caption`).
-- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`, `--caption-width`.
 
 ## Cấu trúc thư mục
 
@@ -26,6 +27,7 @@ ex28/
 ├── images/ex28-preview.jpg
 ├── images/ex28-state.jpg
 ├── images/ex28-dark.jpg
+├── images/ex28-mobile.jpg
 └── README.md
 ```
 
@@ -52,7 +54,7 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 
 ```css
 .carousel-item img {
-    height: 360px;
+    height: var(--slide-height);  /* 360px, khai báo trong :root */
     object-fit: cover;
 }
 ```
@@ -68,6 +70,10 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 Chế độ tối (theo cài đặt của máy): nền trang và khung tab đổi sang tối; nút ‹ › và chấm chỉ mục giữ kiểu sáng (`data-bs-theme="light"`) để vẫn nổi trên ảnh tối như hang Sơn Đoòng:
 
 ![Chế độ tối (theo cài đặt của máy): nền trang và khung tab đổi sang tối; nút ‹ › và chấm chỉ mục giữ kiểu sáng (`data-bs-theme="light"`) để vẫn nổi trên ảnh tối như hang Sơn Đoòng](images/ex28-dark.jpg)
+
+Màn hình 390px: chú thích nằm gọn trên một dòng:
+
+![Màn hình 390px: chú thích nằm gọn trên một dòng](images/ex28-mobile.jpg)
 
 ## Đã kiểm tra
 
