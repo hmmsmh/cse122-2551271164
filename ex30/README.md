@@ -14,7 +14,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 - Thanh tiến độ có `aria-valuetext` lấy từ con số trên thẻ (ví dụ “7.8 (78%)”), trình đọc màn hình không chỉ đọc phần trăm.
 - Dưới 768px thanh bên trải hết bề ngang và nội dung xuống dưới; hàng tiêu đề có `gap` nên nút **+ Thêm bài tập** luôn cách chữ 1rem khi tiêu đề xuống hai dòng.
 - 4 thẻ chỉ số là `<article class="card">`, khối tiến độ là `<section class="card">`. Thẻ tiêu đề giữ đúng như đề, cấp đề mục cho trình đọc màn hình khai báo bằng `aria-level`.
-- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--sidebar-width`, `--bar-height`, `--gap`, `--row-gap`, `--hover-tint`, `--item-radius`.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--sidebar-width`, `--bar-height`, `--gap`, `--row-gap`, `--hover-tint`, `--item-radius`, `--title-min`, `--sidebar-bg`, `--panel-bg`.
 
 ## Cấu trúc thư mục
 
@@ -74,7 +74,6 @@ Chế độ tối (theo cài đặt của máy): thanh bên giữ nền đậm, 
 - [x] Theo chế độ sáng / tối của máy: thanh bên giữ nền đậm qua `--sidebar-bg`, đầu thẻ "Tiến độ" đổi nền qua `--panel-bg`; dùng được bằng bàn phím.
 - [x] Trang không báo lỗi trên console.
 - Thuộc tính `style="width: …%"` trên thanh tiến độ là yêu cầu của đề, vì vậy trang có 4 chỗ dùng style nội tuyến.
-- Nút **+ Thêm bài tập** chỉ minh hoạ giao diện: đề không giao chức năng cho nút này.
 
 ## Yêu cầu
 
@@ -85,7 +84,7 @@ Chế độ tối (theo cài đặt của máy): thanh bên giữ nền đậm, 
 ## Xử lý sự cố
 
 - Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
-- Ảnh không hiện: mở trang từ đúng thư mục `ex30/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+- Bấm **+ Thêm bài tập** không có gì xảy ra: nút chỉ minh hoạ giao diện, đề không giao chức năng.
 - Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
 ## Tác giả
