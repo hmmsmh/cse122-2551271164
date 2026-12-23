@@ -29,6 +29,7 @@ body {
     align-items: start;
     align-content: start;
     max-width: 860px;
+    min-height: calc(100vh - 64px);     /* dự phòng cho trình duyệt chưa hỗ trợ dvh */
     min-height: calc(100dvh - 64px);
     margin: 0 auto;
     padding: 32px 16px;
