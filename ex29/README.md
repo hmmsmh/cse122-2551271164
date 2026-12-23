@@ -100,7 +100,7 @@ Chế độ tối theo cài đặt của máy:
 ## Xử lý sự cố
 
 - Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
-- Ảnh không hiện: mở trang từ đúng thư mục `ex29/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+- Bấm sang trang 2, 3 mà các dòng trong bảng không đổi: đúng thiết kế, đề chỉ có 5 sinh viên nên phân trang chỉ đổi trang đang chọn.
 - Mở tệp bằng cách bấm đúp (`file://`): trình duyệt chặn `script` dạng module nên phân trang không đổi trang đang chọn; hãy dùng `npm start` hoặc Live Server.
 - Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
