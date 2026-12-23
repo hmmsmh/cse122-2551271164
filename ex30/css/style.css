@@ -11,8 +11,17 @@
     --hover-tint: 10%;  /* độ đậm nền khi rê chuột / Tab vào mục thanh bên */
     --item-radius: 6px;
     --title-min: 7em;  /* bề ngang tối thiểu của tiêu đề trước khi nút xuống hàng */
+    --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
     --sidebar-bg: var(--bs-gray-900);  /* nền thanh bên: đậm ở cả hai chế độ, đúng như bg-inverse lúc sáng */
     --panel-bg: var(--bs-bg-body);  /* nền đầu thẻ: trắng khi sáng, tối khi máy bật chế độ tối */
+}
+
+/* Màu nền theo đề nên chữ trắng trên nền xanh có độ tương phản thấp: giữ màu, thêm bóng mảnh cho nét chữ rõ hơn */
+.sidebar .nav-link.active,
+.btn-solid.theme-primary,
+.badge.theme-primary,
+.badge.theme-success {
+    text-shadow: var(--text-edge);
 }
 
 /* Thanh bên rộng cố định 230px; cột main.col tự co giãn chiếm phần còn lại */
