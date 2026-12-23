@@ -27,6 +27,11 @@
     gap: var(--header-gap);
 }
 
+/* Người dùng phóng to chữ trên điện thoại: các nút phân trang xuống dòng thay vì làm trang tràn ngang */
+.pagination {
+    flex-wrap: wrap;
+}
+
 /* In bảng ra giấy: bỏ thanh phân trang và bóng đổ, bảng hiện đủ bề ngang thay vì cuộn */
 @media print {
     .pagination {
