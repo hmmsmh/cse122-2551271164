@@ -11,7 +11,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 - `js/script.js` nghe `show.bs.dialog`, đọc `data-title` / `data-info` của nút vừa bấm (`event.relatedTarget`); mỗi nút **Chi tiết** có nhãn kèm tên địa danh (ví dụ “Chi tiết Động Phong Nha”) để trình đọc màn hình phân biệt.
 - Accordion dựng trên `<details name="ac">`: mở mục này thì mục kia tự đóng, không cần JavaScript.
 - Rê chuột vào thẻ: thẻ nhấc lên bằng `transform: translateY(-4px)`.
-- Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
+- Ảnh JPEG nén ở chất lượng 82, kiểu progressive; tên tệp giữ đúng như đề.
 - Mỗi thẻ địa danh là `<article class="card">`, phần câu hỏi thường gặp là `div.accordion#ac` của đề đặt trong một `<section>`. Thẻ tiêu đề giữ đúng như đề, cấp đề mục cho trình đọc màn hình khai báo bằng `aria-level`.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--card-photo-height`, `--card-lift`, `--motion`.
 
@@ -96,7 +96,7 @@ Màn hình 390px: các thẻ xếp một cột:
 
 - Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
 - Ảnh không hiện: mở trang từ đúng thư mục `ex27/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
-- Mở tệp bằng cách bấm đúp (`file://`): trình duyệt chặn `script` dạng module nên hộp thoại không có thông tin địa danh; hãy dùng `npm start` hoặc Live Server.
+- Mở tệp bằng cách bấm đúp (`file://`): trình duyệt chặn `script` dạng module nên hộp thoại chỉ hiện lời nhắc thay cho thông tin địa danh; hãy dùng `npm start` hoặc Live Server.
 - Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
 ## Tác giả
