@@ -13,7 +13,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 - Rê chuột vào thẻ: thẻ nhấc lên bằng `transform: translateY(-4px)`.
 - Ảnh JPEG nén ở chất lượng 82, kiểu progressive; tên tệp giữ đúng như đề.
 - Mỗi thẻ địa danh là `<article class="card">`, phần câu hỏi thường gặp là `div.accordion#ac` của đề đặt trong một `<section>`. Thẻ tiêu đề giữ đúng như đề, cấp đề mục cho trình đọc màn hình khai báo bằng `aria-level`.
-- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--card-photo-height`, `--card-lift`, `--motion`.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--card-photo-height`, `--card-lift`, `--motion`, `--text-edge`.
 
 ## Cấu trúc thư mục
 

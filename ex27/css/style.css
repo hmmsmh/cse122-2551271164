@@ -7,6 +7,12 @@
     --card-photo-height: 175px;  /* chiều cao ảnh đầu thẻ, theo đề */
     --card-lift: -4px;
     --motion: 0.25s ease;
+    --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
+}
+
+/* Màu nền theo đề nên chữ trắng trên nền đỏ có độ tương phản thấp: giữ màu, thêm bóng mảnh cho nét chữ rõ hơn */
+.btn-solid.theme-danger {
+    text-shadow: var(--text-edge);
 }
 
 /* Ba ảnh thẻ cao bằng nhau dù ảnh gốc có ảnh dọc, ảnh ngang: ảnh được cắt vừa khung, không bị bóp méo */
