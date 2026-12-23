@@ -10,7 +10,6 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
 - `data-bs-validate` chỉ tô đỏ ô bắt buộc sau khi người dùng đã tương tác.
 - `js/script.js`: `preventDefault()`, `checkValidity()`, ghi kết quả bằng `textContent` rồi bỏ lớp `d-none`; trên điện thoại trang tự cuộn để thấy hộp kết quả.
 - Chế độ tối: mũi tên của ô chọn **Lớp** đổi sang màu sáng (Bootstrap 6 alpha chỉ làm việc này khi có `data-bs-theme="dark"`).
-- Mã sinh viên phải gồm đúng 10 chữ số (`pattern="[0-9]{10}"`).
 - Lời nhắc lỗi tiếng Việt cho từng ô bằng `setCustomValidity()`, tự xoá khi người dùng sửa ô.
 - Khung biểu mẫu là `<section class="card …">`: đúng ngữ nghĩa một khối nội dung, giao diện không đổi.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`, `--result-gap`.
@@ -45,7 +44,7 @@ Mở `localhost:3000/ex26/` trên trình duyệt, hoặc mở `ex26/index.html` 
 
 1. Điền Họ và tên, Mã sinh viên, Email, chọn Lớp và Kỹ năng rồi bấm **Đăng ký ngay**.
 2. Hộp xanh hiện: “Đăng ký thành công: Họ tên (Mã SV - Lớp) | Kỹ năng: …”.
-3. Bỏ trống ô bắt buộc hoặc gõ mã sinh viên, email sai dạng: trình duyệt chỉ ra ô cần sửa kèm lời nhắc tiếng Việt, ví dụ “Vui lòng nhập mã sinh viên.”
+3. Bỏ trống ô bắt buộc hoặc gõ email sai dạng: trình duyệt chỉ ra ô cần sửa kèm lời nhắc tiếng Việt, ví dụ “Vui lòng nhập mã sinh viên.”
 4. Bấm **Nhập lại**: biểu mẫu về ban đầu, hộp kết quả ẩn đi.
 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
