@@ -7,6 +7,7 @@
     --sidebar-width: 230px;  /* bề ngang thanh bên, theo đề */
     --bar-height: 6px;  /* độ dày thanh tiến độ */
     --gap: 1rem;  /* khoảng cách tiêu đề - nút, và chừa phía trên khi nhảy tới một khối */
+    --row-gap: 0.5rem;  /* khoảng cách tên chương - huy hiệu */
     --hover-tint: 10%;  /* độ đậm nền khi rê chuột / Tab vào mục thanh bên */
     --item-radius: 6px;
     --title-min: 7em;  /* bề ngang tối thiểu của tiêu đề trước khi nút xuống hàng */
@@ -48,7 +49,7 @@
 
 /* Dòng tiến độ: huy hiệu không dính sát tên chương */
 #progress .list-group-item {
-    gap: 0.5rem;
+    gap: var(--row-gap);
 }
 
 /* Phóng to chữ hoặc trang (18em đo theo cỡ chữ của người dùng): huy hiệu xuống dòng, trang không tràn ngang */
