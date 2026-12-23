@@ -6,6 +6,13 @@
 :root {
     --form-width: 720px;  /* bề ngang tối đa của khung biểu mẫu, theo đề */
     --result-gap: 1rem;  /* khoảng chừa quanh hộp kết quả khi trang cuộn tới */
+    --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
+}
+
+/* Màu nền theo đề nên chữ trắng trên nền xanh lá có độ tương phản thấp: giữ màu, thêm bóng mảnh cho nét chữ rõ hơn */
+.bg-success.fg-contrast-success,
+.btn-solid.theme-success {
+    text-shadow: var(--text-edge);
 }
 
 /* Thẻ biểu mẫu rộng tối đa 720px, lớp mx-auto của Bootstrap căn nó ra giữa trang */
