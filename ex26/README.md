@@ -11,7 +11,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
 - `js/script.js`: `preventDefault()`, `checkValidity()`, ghi kết quả bằng `textContent` rồi bỏ lớp `d-none`; trên điện thoại trang tự cuộn để thấy hộp kết quả.
 - Chế độ tối: mũi tên của ô chọn **Lớp** đổi sang màu sáng (Bootstrap 6 alpha chỉ làm việc này khi có `data-bs-theme="dark"`).
 - Lời nhắc lỗi tiếng Việt cho từng ô bằng `setCustomValidity()`, tự xoá khi người dùng sửa ô.
-- Khung biểu mẫu là `<section class="card …">`: đúng ngữ nghĩa một khối nội dung, giao diện không đổi.
+- Khung biểu mẫu là `<section class="card …">`.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`, `--result-gap`.
 
 ## Cấu trúc thư mục
@@ -89,7 +89,7 @@ Màn hình 390px: sau khi bấm Đăng ký ngay, trang tự cuộn tới hộp k
 ## Xử lý sự cố
 
 - Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
-- Ảnh không hiện: mở trang từ đúng thư mục `ex26/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+- Bấm **Đăng ký ngay** mà hộp kết quả chưa hiện: còn ô bắt buộc bỏ trống hoặc email sai dạng, xem lời nhắc ngay tại ô đó.
 - Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
 ## Tác giả
