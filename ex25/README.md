@@ -46,7 +46,7 @@ Mở `localhost:3000/ex25/` trên trình duyệt, hoặc mở `ex25/index.html` 
 
 ```css
 .card-img-top {
-    height: 180px;
+    height: var(--card-photo-height);  /* 180px, khai báo trong :root */
     object-fit: cover;
 }
 ```
