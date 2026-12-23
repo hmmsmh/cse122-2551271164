@@ -9,6 +9,7 @@
     --gap: 1rem;  /* khoảng cách tiêu đề - nút, và chừa phía trên khi nhảy tới một khối */
     --hover-tint: 10%;  /* độ đậm nền khi rê chuột / Tab vào mục thanh bên */
     --item-radius: 6px;
+    --title-min: 7em;  /* bề ngang tối thiểu của tiêu đề trước khi nút xuống hàng */
     --sidebar-bg: var(--bs-gray-900);  /* nền thanh bên: đậm ở cả hai chế độ, đúng như bg-inverse lúc sáng */
     --panel-bg: var(--bs-bg-body);  /* nền đầu thẻ: trắng khi sáng, tối khi máy bật chế độ tối */
 }
@@ -36,7 +37,25 @@
 
 /* Hàng tiêu đề: khi tiêu đề xuống hai dòng trên điện thoại, nút "+ Thêm bài tập" vẫn cách chữ một khoảng */
 #assignments {
+    flex-wrap: wrap;
     gap: var(--gap);
+}
+
+/* Tiêu đề co lại trước; chỉ khi không còn đủ 7 chữ (người dùng phóng to chữ) thì nút mới xuống hàng dưới */
+#assignments h3 {
+    flex: 1 1 var(--title-min);
+}
+
+/* Dòng tiến độ: huy hiệu không dính sát tên chương */
+#progress .list-group-item {
+    gap: 0.5rem;
+}
+
+/* Phóng to chữ hoặc trang (18em đo theo cỡ chữ của người dùng): huy hiệu xuống dòng, trang không tràn ngang */
+@media (max-width: 18em) {
+    #progress .list-group-item {
+        flex-wrap: wrap;
+    }
 }
 
 /* Rê chuột hoặc dùng phím Tab tới một mục chưa chọn: chữ rõ lên và có nền mờ, báo rằng mục này bấm được */

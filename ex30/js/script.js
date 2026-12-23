@@ -1,4 +1,5 @@
 /* Bài 30 - Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) */
+'use strict';
 
 // Bấm một mục trong thanh bên: trang cuộn tới khối tương ứng và mục đó được tô sáng.
 const sidebar = document.querySelector('.sidebar');
