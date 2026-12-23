@@ -9,7 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 - Khung `container-fluid px-0` > `row g-0 min-vh-100`: thanh bên 230px, `main.col` chiếm phần còn lại.
 - 4 thẻ chỉ số trên lưới `row g-5` + `md:col-3`; thanh tiến độ cao 6px nhờ biến `--bs-progress-height`.
 - Cùng một lớp `theme-*` tô màu cho nút, huy hiệu và thanh tiến độ; `list-group-flush` khớp khít trong thẻ.
-- `js/script.js` tô sáng mục vừa bấm trong thanh bên (đổi các lớp `active bg-primary rounded` và `fg-opacity-50`).
+- `js/script.js` tô sáng mục vừa bấm trong thanh bên (đổi các lớp `active bg-primary rounded` và `fg-opacity-50`); bấm Back / Forward của trình duyệt thì mục được tô đổi theo.
 - Rê chuột hoặc dùng phím Tab tới một mục chưa chọn: mục đó sáng lên giống nhau (`:hover` và `:focus-visible` dùng chung một quy tắc).
 - Thanh tiến độ có `aria-valuetext` lấy từ con số trên thẻ (ví dụ “7.8 (78%)”), trình đọc màn hình không chỉ đọc phần trăm.
 - Dưới 768px thanh bên trải hết bề ngang và nội dung xuống dưới; hàng tiêu đề có `gap` nên nút **+ Thêm bài tập** luôn cách chữ 1rem khi tiêu đề xuống hai dòng.

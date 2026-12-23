@@ -32,9 +32,15 @@ if (sidebar) {
         if (link) markCurrent(link);
     });
 
-    // Mở trang bằng địa chỉ có sẵn #stats, #assignments hoặc #progress: tô sáng đúng mục đó
-    const opened = links.find((link) => link.hash && link.hash === location.hash);
-    if (opened) markCurrent(opened);
+    // Tô sáng mục khớp với #stats, #assignments hoặc #progress trên địa chỉ; không có # thì là "Tổng quan"
+    const markFromAddress = () => {
+        const target = links.find((link) => link.hash === location.hash);
+        if (target) markCurrent(target);
+    };
+
+    // Lúc mở trang, và khi dùng nút Back / Forward của trình duyệt
+    markFromAddress();
+    window.addEventListener('hashchange', markFromAddress);
 }
 
 // Thanh tiến độ của 4 thẻ chỉ số: trình đọc màn hình đọc cả con số trên thẻ chứ không chỉ phần trăm,
