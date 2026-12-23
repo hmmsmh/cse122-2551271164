@@ -11,10 +11,9 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 - `nav nav-pills` + `tab-content`, chuyển tab bằng `data-bs-toggle="tab"`.
 - `js/script.js` dùng `Tab` của Bootstrap: địa chỉ có `#t2` hoặc `#t3` mở đúng tab; đổi tab thì `history.replaceState` ghi lại `#t…`; máy bật giảm chuyển động thì tạo `Carousel` với `autoplay: false`; mỗi ảnh được gắn nhãn “1 / 3: Vịnh Hạ Long”… theo mẫu carousel của WAI-ARIA.
 - Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
-- Ảnh JPEG được nén lại (chất lượng 82, progressive, giữ hồ sơ màu): nhẹ hơn khoảng 40% mà giữ nguyên tên tệp và kích thước điểm ảnh.
+- Ảnh JPEG nén ở chất lượng 82, kiểu progressive; tên tệp giữ đúng như đề.
 - Tab và nội dung tab nằm trong một `<section>` có nhãn riêng; dải ảnh chọn được bằng phím Tab, đổi ảnh bằng phím ← →.
-- Hộp chú thích là `div.position-absolute…` đặt trong từng `.carousel-item`, đúng như đề (Bootstrap 6 đã bỏ `.carousel-caption`).
-- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`, `--caption-width`.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`, `--caption-width`, `--focus-ring`.
 
 ## Cấu trúc thư mục
 
