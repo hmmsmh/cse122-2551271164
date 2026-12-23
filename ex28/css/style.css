@@ -6,6 +6,7 @@
 :root {
     --page-width: 900px;  /* bề ngang tối đa của nội dung, theo đề */
     --slide-height: 360px;  /* chiều cao khung ảnh trình chiếu, theo đề */
+    --focus-ring: 3px solid var(--bs-primary-base, #0d6efd);  /* viền khi chọn bằng bàn phím */
     --caption-width: 90%;  /* bề ngang tối đa của hộp chú thích */
 }
 
@@ -25,4 +26,10 @@
 .carousel-item img {
     height: var(--slide-height);
     object-fit: cover;
+}
+
+/* Dải ảnh đang được chọn bằng phím Tab: viền vẽ ngoài khung, vì bên trong bị overflow-hidden cắt mất */
+.carousel:has(.carousel-inner:focus-visible) {
+    outline: var(--focus-ring);
+    outline-offset: 3px;
 }
