@@ -86,6 +86,7 @@ Chế độ tối (theo cài đặt của máy): nền trang và khung tab đổ
 
 - Trang mất kiểu dáng, chỉ còn chữ thô: máy không tải được Bootstrap từ CDN, hãy kiểm tra kết nối mạng.
 - Ảnh không hiện: mở trang từ đúng thư mục `ex28/` và giữ nguyên tên tệp trong `images/` (phân biệt chữ hoa và chữ thường).
+- Mở tệp bằng cách bấm đúp (`file://`): trình duyệt chặn `script` dạng module nên link `#t2`, `#t3` không mở đúng tab; hãy dùng `npm start` hoặc Live Server.
 - Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
 ## Tác giả

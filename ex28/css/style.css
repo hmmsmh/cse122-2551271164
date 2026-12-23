@@ -6,11 +6,19 @@
 :root {
     --page-width: 900px;  /* bề ngang tối đa của nội dung, theo đề */
     --slide-height: 360px;  /* chiều cao khung ảnh trình chiếu, theo đề */
+    --caption-width: 90%;  /* bề ngang tối đa của hộp chú thích */
 }
 
 /* Nội dung gọn trong một cột rộng tối đa 900px, nằm giữa trang */
 .container {
     max-width: var(--page-width);
+}
+
+/* Hộp chú thích rộng vừa chữ, tối đa 90% khung ảnh. Nếu không đặt, start-50 chỉ chừa cho hộp nửa khung,
+   nên trên điện thoại chữ bị bẻ thành nhiều dòng */
+.carousel-item > .position-absolute {
+    width: max-content;
+    max-width: var(--caption-width);
 }
 
 /* Ba ảnh trình chiếu cao 360px: ảnh dọc hay ảnh ngang đều được cắt vừa khung, không bị bóp méo */
