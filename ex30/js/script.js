@@ -28,6 +28,9 @@ function markCurrent(current) {
 if (sidebar) {
     // Một trình nghe trên cả thanh bên xử lý mọi lần bấm vào các mục
     sidebar.addEventListener('click', (event) => {
+        // Ctrl / Cmd / Shift + bấm mở tab hoặc cửa sổ mới, trang này không đổi vị trí nên không tô mục khác
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+
         const link = event.target.closest('.nav-link');
         if (link) markCurrent(link);
     });
