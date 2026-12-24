@@ -34,3 +34,16 @@
         transform: translateY(var(--card-lift));
     }
 }
+
+/* In ra giấy: nút "Chi tiết" không bấm được nên ẩn đi, mục câu hỏi đang đóng cũng hiện nội dung */
+@media print {
+    .card .btn-solid {
+        display: none;
+    }
+
+    .accordion-item::details-content {
+        content-visibility: visible;
+        block-size: auto;
+        opacity: 1;
+    }
+}
