@@ -5,6 +5,7 @@
 
 /* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
 :root {
+    color-scheme: light dark;  /* trang có cả giao diện sáng và tối, tự đổi theo cài đặt của máy */
     --header-gap: 0.5rem 1rem;  /* khoảng cách dọc / ngang giữa tiêu đề bảng và huy hiệu */
     --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
 }
