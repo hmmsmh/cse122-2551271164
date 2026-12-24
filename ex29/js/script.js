@@ -52,6 +52,9 @@ if (pagination) {
         const link = event.target.closest('.page-link');
         if (!link) return;
 
+        // Ctrl / Cmd / Shift + bấm: để trình duyệt mở trang đó ở tab hoặc cửa sổ mới
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+
         event.preventDefault();     // không tải lại trang
 
         const current = pages.findIndex((item) => item.classList.contains('active'));
