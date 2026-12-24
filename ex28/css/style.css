@@ -4,6 +4,7 @@
 
 /* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
 :root {
+    color-scheme: light dark;  /* trang có cả giao diện sáng và tối, tự đổi theo cài đặt của máy */
     --page-width: 900px;  /* bề ngang tối đa của nội dung, theo đề */
     --slide-height: 360px;  /* chiều cao khung ảnh trình chiếu, theo đề */
     --focus-ring: 3px solid var(--bs-primary-base, #0d6efd);  /* viền khi chọn bằng bàn phím */
