@@ -28,6 +28,13 @@
     object-fit: cover;
 }
 
+/* Hàng 3 tab nằm giữa trang; phóng to chữ thì các tab vẫn thẳng hàng với nhau */
+.tab-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 /* Dải ảnh đang được chọn bằng phím Tab: viền vẽ ngoài khung, vì bên trong bị overflow-hidden cắt mất */
 .carousel:has(.carousel-inner:focus-visible) {
     outline: var(--focus-ring);
