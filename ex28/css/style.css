@@ -55,3 +55,20 @@
         background-color: ButtonText;
     }
 }
+
+/* In ra giấy: ẩn nút ‹ ›, chấm và hàng tab không bấm được; hiện nội dung của cả 3 tab, chú thích ảnh giữ nền */
+@media print {
+    .carousel-overlay-controls,
+    .tab-row {
+        display: none;
+    }
+
+    .caption {
+        print-color-adjust: exact;
+    }
+
+    .tab-content > .tab-pane {
+        display: block;
+        opacity: 1;
+    }
+}
