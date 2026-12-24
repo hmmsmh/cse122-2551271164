@@ -77,7 +77,8 @@ Màn hình 390px: sau khi bấm Đăng ký ngay, trang tự cuộn tới hộp k
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
 - [x] Không tràn ngang từ 320px đến 1920px.
-- [x] Giao diện sáng và tối do Bootstrap tự đổi theo cài đặt của máy; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] Sáng / tối tự đổi theo cài đặt của máy (`color-scheme: light dark` trong `:root`); dùng được bằng bàn phím.
+- [x] Giảm chuyển động: trang cuộn thẳng tới hộp kết quả, không có hiệu ứng trượt.
 - [x] Trang không báo lỗi trên console.
 
 ## Yêu cầu
