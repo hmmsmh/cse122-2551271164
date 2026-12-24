@@ -4,6 +4,7 @@
 
 /* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
 :root {
+    color-scheme: light dark;  /* trang có cả giao diện sáng và tối, tự đổi theo cài đặt của máy */
     --card-photo-height: 175px;  /* chiều cao ảnh đầu thẻ, theo đề */
     --card-lift: -4px;
     --motion: 0.25s ease;
