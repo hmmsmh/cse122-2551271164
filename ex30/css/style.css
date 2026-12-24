@@ -59,8 +59,11 @@
     flex: 1 1 var(--title-min);
 }
 
-/* Dòng tiến độ: huy hiệu không dính sát tên chương */
+/* Dòng tiến độ: tên chương bên trái, huy hiệu bên phải và không dính sát nhau */
 #progress .list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     gap: var(--row-gap);
 }
 
