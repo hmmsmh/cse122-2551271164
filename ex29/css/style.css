@@ -52,6 +52,7 @@
 
     .card {
         box-shadow: none;
+        print-color-adjust: exact;  /* giữ nền huy hiệu và đầu bảng, nếu không chữ trắng biến mất */
     }
 
     .table-responsive {
