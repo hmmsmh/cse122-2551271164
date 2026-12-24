@@ -16,6 +16,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 - 4 thẻ chỉ số là `<article class="card">`, khối tiến độ là `<section class="card">`. Thẻ tiêu đề giữ đúng như đề, cấp đề mục cho trình đọc màn hình khai báo bằng `aria-level`.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--sidebar-width`, `--bar-height`, `--gap`, `--row-gap`, `--hover-tint`, `--item-radius`, `--title-min`, `--text-edge`, `--sidebar-bg`, `--panel-bg`.
 - `@media (forced-colors: active)`: chế độ tương phản cao của Windows vẫn thấy rõ mục menu đang chọn.
+- Khi in (`@media print`), menu và nút ẩn đi, thanh tiến độ và huy hiệu giữ màu.
 
 ## Cấu trúc thư mục
 

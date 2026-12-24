@@ -104,3 +104,15 @@
         text-shadow: none;
     }
 }
+
+/* In ra giấy: bỏ menu và nút không bấm được, thanh tiến độ và huy hiệu giữ màu nền */
+@media print {
+    .sidebar,
+    #assignments button {
+        display: none;
+    }
+
+    main {
+        print-color-adjust: exact;
+    }
+}
