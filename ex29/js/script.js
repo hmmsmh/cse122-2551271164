@@ -36,6 +36,9 @@ if (pagination) {
         setDisabled(previous, index === 0);
         setDisabled(next, index === pages.length - 1);
 
+        // Câu này có sẵn trong HTML cho trang 1, ở đây đổi theo trang đang xem
+        if (pageStatus) pageStatus.textContent = `Đang xem trang ${index + 1} trên ${pages.length}.`;
+
         // Ghi số trang lên thanh địa chỉ mà không tải lại và không thêm bước vào lịch sử duyệt
         if (remember) {
             const url = new URL(location.href);
@@ -56,7 +59,6 @@ if (pagination) {
         const target = step ? current + step : pages.indexOf(link.closest('.page-item'));
 
         showPage(target);
-        if (pageStatus && pages[target]) pageStatus.textContent = `Đang xem trang ${target + 1} trên ${pages.length}.`;
 
         // Nút vừa bấm bị khoá (ví dụ bấm "Sau" tới trang cuối): chuyển tiêu điểm sang trang đang xem,
         // để người dùng bàn phím không bị đứng trên một nút đã tắt

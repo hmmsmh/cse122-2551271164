@@ -60,17 +60,6 @@ Mở `localhost:3000/ex29/` trên trình duyệt, hoặc mở `ex29/index.html` 
             if (i === index) link?.setAttribute('aria-current', 'page');
             else link?.removeAttribute('aria-current');
         });
-
-        setDisabled(previous, index === 0);
-        setDisabled(next, index === pages.length - 1);
-
-        // Ghi số trang lên thanh địa chỉ mà không tải lại và không thêm bước vào lịch sử duyệt
-        if (remember) {
-            const url = new URL(location.href);
-            url.searchParams.set('page', index + 1);
-            history.replaceState(null, '', url);
-        }
-    };
 ```
 
 ## Ảnh chụp giao diện
