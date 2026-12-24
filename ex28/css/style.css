@@ -33,3 +33,17 @@
     outline: var(--focus-ring);
     outline-offset: 3px;
 }
+
+/* Chế độ tương phản cao của Windows xoá mọi màu nền: tự tô tab đang chọn và mũi tên ‹ › để vẫn nhận ra */
+@media (forced-colors: active) {
+    .nav-pills .nav-link.active {
+        forced-color-adjust: none;
+        background-color: Highlight;
+        color: HighlightText;
+    }
+
+    .carousel-overlay-controls [class^="carousel-icon"] {
+        forced-color-adjust: none;
+        background-color: ButtonText;
+    }
+}
