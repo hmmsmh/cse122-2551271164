@@ -10,6 +10,27 @@ if (slider && matchMedia('(prefers-reduced-motion: reduce)').matches) {
     Carousel.getOrCreateInstance(slider, { autoplay: false });
 }
 
+// Phím Tab đi vào bộ trình chiếu: tạm dừng để ảnh không đổi giữa chừng, đi ra thì chạy tiếp.
+// Đã tự đổi ảnh (bấm nút, phím ← →) thì Bootstrap dừng hẳn, ở đây không bật lại
+if (slider) {
+    let resume = false;
+
+    slider.addEventListener('focusin', (event) => {
+        if (!event.target.matches(':focus-visible') || !slider.classList.contains('carousel-playing')) return;
+        resume = true;
+        Carousel.getOrCreateInstance(slider).pause();
+    });
+    slider.addEventListener('click', () => { resume = false; });
+    slider.addEventListener('keydown', (event) => {
+        if (event.key.startsWith('Arrow')) resume = false;
+    });
+    slider.addEventListener('focusout', (event) => {
+        if (!resume || slider.contains(event.relatedTarget)) return;
+        resume = false;
+        Carousel.getOrCreateInstance(slider).cycle();
+    });
+}
+
 // Cho trình đọc màn hình biết đây là bộ trình chiếu và đang ở ảnh thứ mấy, tên gì
 if (slider) {
     slider.setAttribute('aria-roledescription', 'carousel');

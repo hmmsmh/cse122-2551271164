@@ -46,7 +46,7 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 
 ## Cách sử dụng
 
-1. Mở trang: ảnh tự chuyển; rê chuột vào ảnh thì tạm dừng. Máy bật chế độ giảm chuyển động thì ảnh đứng yên, chỉ đổi khi bấm.
+1. Mở trang: ảnh tự chuyển; rê chuột hoặc dùng phím Tab vào ảnh thì tạm dừng. Máy bật chế độ giảm chuyển động thì ảnh đứng yên, chỉ đổi khi bấm.
 2. Bấm nút ‹ › hoặc 3 chấm chỉ mục để chuyển ảnh.
 3. Bấm **Lịch trình** hoặc **Chi phí** để đổi nội dung khung bên dưới; dùng được phím mũi tên trái, phải.
 4. Mở `ex28/#t3`: trang hiện sẵn tab **Chi phí**; chép địa chỉ sau khi đổi tab là mở lại đúng tab đó.
