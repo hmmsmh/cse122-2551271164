@@ -72,7 +72,8 @@ Chế độ tối (theo cài đặt của máy): thanh bên giữ nền đậm, 
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
 - [x] Không tràn ngang từ 320px đến 1920px, kể cả khi phóng to chữ 200%; mở bằng cách bấm đúp vào tệp vẫn chạy.
-- [x] Theo chế độ sáng / tối của máy: thanh bên giữ nền đậm qua `--sidebar-bg`, đầu thẻ "Tiến độ" đổi nền qua `--panel-bg`; dùng được bằng bàn phím.
+- [x] Giảm chuyển động: trang không tự thêm hiệu ứng nào, hiệu ứng của Bootstrap tự tắt theo cài đặt của máy.
+- [x] Sáng / tối theo cài đặt của máy (`color-scheme: light dark` trong `:root`): thanh bên giữ nền đậm qua `--sidebar-bg`, đầu thẻ "Tiến độ" đổi nền qua `--panel-bg`; dùng được bằng bàn phím.
 - [x] Trang không báo lỗi trên console.
 - Thuộc tính `style="width: …%"` trên thanh tiến độ là yêu cầu của đề, vì vậy trang có 4 chỗ dùng style nội tuyến.
 
