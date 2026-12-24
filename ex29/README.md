@@ -12,7 +12,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex29/>
 - `js/script.js` chuyển lớp `.active` và `aria-current="page"` sang trang vừa bấm, khoá nút **Trước** / **Sau** ở hai đầu, và ghi số trang lên thanh địa chỉ (`?page=2`) bằng `history.replaceState`. Nút vừa bấm bị khoá thì tiêu điểm chuyển sang trang đang xem; có `<noscript>`; vùng `role="status"` báo “Đang xem trang 2 trên 3.”
 - Khi in ra giấy (`@media print`), thanh phân trang ẩn đi và bảng hiện đủ bề ngang.
 - Tiêu đề `h4` của đề có `aria-level="1"` vì là đề mục chính của trang.
-- Khung bảng là `<section class="card">`; khoảng cách thanh tiêu đề lấy từ biến `--header-gap`, bóng chữ lấy từ `--text-edge` trong `:root`.
+- Khung bảng là `<section class="card">`; thanh tiêu đề có lớp riêng `.table-header` (flexbox), khoảng cách lấy từ biến `--header-gap`, bóng chữ lấy từ `--text-edge` trong `:root`.
 - `@media (forced-colors: active)`: chế độ tương phản cao của Windows vẫn thấy rõ số trang đang xem.
 
 ## Cấu trúc thư mục
@@ -78,7 +78,8 @@ Chế độ tối theo cài đặt của máy:
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
 - [x] Không tràn ngang từ 320px đến 1920px.
-- [x] Giao diện sáng và tối do Bootstrap tự đổi theo cài đặt của máy; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] Sáng / tối tự đổi theo cài đặt của máy (`color-scheme: light dark` trong `:root`); dùng được bằng bàn phím.
+- [x] Giảm chuyển động: trang không tự thêm hiệu ứng nào, hiệu ứng của Bootstrap tự tắt theo cài đặt của máy.
 - [x] Trang không báo lỗi trên console.
 
 ## Yêu cầu
