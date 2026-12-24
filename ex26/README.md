@@ -13,6 +13,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
 - Lời nhắc lỗi tiếng Việt cho từng ô bằng `setCustomValidity()`, tự xoá khi người dùng sửa ô.
 - Khung biểu mẫu là `<section class="card …">`.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`, `--result-gap`, `--text-edge`.
+- Khi in (`@media print`), dải tiêu đề, nút và ô đã chọn giữ màu nền nên vẫn đọc được.
 
 ## Cấu trúc thư mục
 

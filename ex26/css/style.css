@@ -46,3 +46,10 @@
         background-image: var(--bs-control-select-bg-dark);
     }
 }
+
+/* In ra giấy: trình duyệt mặc định bỏ màu nền, khiến tiêu đề chữ trắng và lựa chọn đã đánh dấu biến mất */
+@media print {
+    .club-card {
+        print-color-adjust: exact;
+    }
+}
