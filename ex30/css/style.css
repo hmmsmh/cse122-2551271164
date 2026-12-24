@@ -47,6 +47,9 @@
 
 /* Hàng tiêu đề: khi tiêu đề xuống hai dòng trên điện thoại, nút "+ Thêm bài tập" vẫn cách chữ một khoảng */
 #assignments {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
     gap: var(--gap);
 }
