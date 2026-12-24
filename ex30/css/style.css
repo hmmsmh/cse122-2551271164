@@ -4,6 +4,7 @@
 
 /* Giá trị dùng chung của trang: sửa một chỗ ở đây là đổi cả trang */
 :root {
+    color-scheme: light dark;  /* trang có cả giao diện sáng và tối, tự đổi theo cài đặt của máy */
     --sidebar-width: 230px;  /* bề ngang thanh bên, theo đề */
     --bar-height: 6px;  /* độ dày thanh tiến độ */
     --gap: 1rem;  /* khoảng cách tiêu đề - nút, và chừa phía trên khi nhảy tới một khối */
