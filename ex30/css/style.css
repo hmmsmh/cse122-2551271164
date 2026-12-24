@@ -87,3 +87,13 @@
         width: 100%;
     }
 }
+
+/* Chế độ tương phản cao của Windows xoá mọi màu nền: tự tô mục menu đang chọn để vẫn nhận ra */
+@media (forced-colors: active) {
+    .sidebar .nav-link.active {
+        forced-color-adjust: none;
+        background-color: Highlight;
+        color: HighlightText;
+        text-shadow: none;
+    }
+}

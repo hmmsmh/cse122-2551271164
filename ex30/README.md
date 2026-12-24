@@ -15,6 +15,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex30/>
 - Dưới 768px thanh bên trải hết bề ngang và nội dung xuống dưới; hàng tiêu đề có `gap` nên nút **+ Thêm bài tập** luôn cách chữ 1rem khi tiêu đề xuống hai dòng.
 - 4 thẻ chỉ số là `<article class="card">`, khối tiến độ là `<section class="card">`. Thẻ tiêu đề giữ đúng như đề, cấp đề mục cho trình đọc màn hình khai báo bằng `aria-level`.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--sidebar-width`, `--bar-height`, `--gap`, `--row-gap`, `--hover-tint`, `--item-radius`, `--title-min`, `--text-edge`, `--sidebar-bg`, `--panel-bg`.
+- `@media (forced-colors: active)`: chế độ tương phản cao của Windows vẫn thấy rõ mục menu đang chọn.
 
 ## Cấu trúc thư mục
 
