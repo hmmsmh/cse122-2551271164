@@ -30,7 +30,10 @@
 
 /* Thanh tiêu đề: trên điện thoại tiêu đề và huy hiệu học kỳ không dính sát vào nhau;
    thiếu chỗ thì huy hiệu xuống dòng thay vì ép tiêu đề */
-.card-body > .d-flex:first-child {
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
     gap: var(--header-gap);
 }
