@@ -12,6 +12,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 - `js/script.js` dùng `Tab` của Bootstrap: địa chỉ có `#t2` hoặc `#t3` mở đúng tab; đổi tab thì `history.replaceState` ghi lại `#t…`; máy bật giảm chuyển động thì tạo `Carousel` với `autoplay: false`; mỗi ảnh được gắn nhãn “1 / 3: Vịnh Hạ Long”… theo mẫu carousel của WAI-ARIA.
 - Trong `css/style.css`: `.container` rộng tối đa 900px, ảnh cao 360px với `object-fit: cover`.
 - Ảnh JPEG nén ở chất lượng 82, kiểu progressive; tên tệp giữ đúng như đề.
+- Thẻ `h5` của chú thích giữ đúng như đề; `aria-level="2"` khai báo cấp đề mục cho trình đọc màn hình.
 - Tab và nội dung tab nằm trong một `<section>` có nhãn riêng; dải ảnh chọn được bằng phím Tab, đổi ảnh bằng phím ← →.
 - Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`, `--caption-width`, `--focus-ring`.
 - `@media (forced-colors: active)`: chế độ tương phản cao của Windows vẫn thấy rõ tab đang chọn và mũi tên.
@@ -79,7 +80,8 @@ Màn hình 390px: chú thích nằm gọn trên một dòng:
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
 - [x] Không tràn ngang từ 320px đến 1920px.
-- [x] Giao diện sáng và tối do Bootstrap tự đổi theo cài đặt của máy; tôn trọng cài đặt giảm chuyển động, dùng được bằng bàn phím.
+- [x] Sáng / tối tự đổi theo cài đặt của máy (`color-scheme: light dark` trong `:root`); dùng được bằng bàn phím.
+- [x] Giảm chuyển động: máy bật chế độ này thì `js/script.js` tắt tự chạy, Bootstrap đổi ảnh không trượt.
 - [x] Trang không báo lỗi trên console.
 
 ## Yêu cầu
