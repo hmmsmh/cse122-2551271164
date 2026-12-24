@@ -17,7 +17,7 @@
 
 /* Hộp chú thích rộng vừa chữ, tối đa 90% khung ảnh. Nếu không đặt, start-50 chỉ chừa cho hộp nửa khung,
    nên trên điện thoại chữ bị bẻ thành nhiều dòng */
-.carousel-item > .position-absolute {
+.caption {
     width: max-content;
     max-width: var(--caption-width);
 }
