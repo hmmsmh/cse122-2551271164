@@ -13,6 +13,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex29/>
 - Khi in ra giấy (`@media print`), thanh phân trang ẩn đi và bảng hiện đủ bề ngang.
 - Tiêu đề `h4` của đề có `aria-level="1"` vì là đề mục chính của trang.
 - Khung bảng là `<section class="card">`; khoảng cách thanh tiêu đề lấy từ biến `--header-gap`, bóng chữ lấy từ `--text-edge` trong `:root`.
+- `@media (forced-colors: active)`: chế độ tương phản cao của Windows vẫn thấy rõ số trang đang xem.
 
 ## Cấu trúc thư mục
 
@@ -49,7 +50,7 @@ Mở `localhost:3000/ex29/` trên trình duyệt, hoặc mở `ex29/index.html` 
 
 ```js
     const showPage = (index, remember = true) => {
-        if (!(index >= 0 && index < pages.length)) return;  // ngoài khoảng 1..3 hoặc không phải số: bỏ qua
+        if (!pages[index]) return;  // ngoài khoảng 1..3, số lẻ như 2.5 hoặc không phải số: bỏ qua
 
         pages.forEach((item, i) => {
             const link = item.querySelector('.page-link');

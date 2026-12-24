@@ -22,7 +22,7 @@ if (pagination) {
 
     // Chuyển sang trang có chỉ số index (0 là trang 1)
     const showPage = (index, remember = true) => {
-        if (!(index >= 0 && index < pages.length)) return;  // ngoài khoảng 1..3 hoặc không phải số: bỏ qua
+        if (!pages[index]) return;  // ngoài khoảng 1..3, số lẻ như 2.5 hoặc không phải số: bỏ qua
 
         pages.forEach((item, i) => {
             const link = item.querySelector('.page-link');

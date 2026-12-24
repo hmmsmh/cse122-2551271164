@@ -54,3 +54,13 @@
         overflow: visible;
     }
 }
+
+/* Chế độ tương phản cao của Windows xoá mọi màu nền: tự tô số trang đang xem để vẫn nhận ra */
+@media (forced-colors: active) {
+    .page-item.active .page-link {
+        forced-color-adjust: none;
+        background-color: Highlight;
+        color: HighlightText;
+        text-shadow: none;
+    }
+}
