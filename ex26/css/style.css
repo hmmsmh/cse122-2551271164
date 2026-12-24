@@ -30,6 +30,7 @@
 /* Khi trang cuộn tới hộp kết quả, chừa một khoảng để hộp không dính sát mép màn hình */
 #ketQua {
     scroll-margin-block: var(--result-gap);
+    overflow-wrap: anywhere;    /* tên hoặc mã rất dài thì bẻ dòng, không làm trang tràn ngang */
 }
 
 /* Ô "Mục tiêu tham gia" chỉ cho kéo giãn theo chiều dọc để không phá bề ngang của lưới */
