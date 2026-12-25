@@ -7,6 +7,7 @@
     color-scheme: light dark;  /* trang có cả giao diện sáng và tối, tự đổi theo cài đặt của máy */
     --form-width: 720px;  /* bề ngang tối đa của khung biểu mẫu, theo đề */
     --result-gap: 1rem;  /* khoảng chừa quanh hộp kết quả khi trang cuộn tới */
+    --button-gap: 0.75rem;  /* khoảng cách hai nút khi chúng xuống hàng */
     --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
 }
 
@@ -32,6 +33,18 @@
 #ketQua {
     scroll-margin-block: var(--result-gap);
     overflow-wrap: anywhere;    /* tên hoặc mã rất dài thì bẻ dòng, không làm trang tràn ngang */
+}
+
+/* Người dùng phóng to chữ: hai nút xuống hàng vẫn cách nhau, chữ dài trong nút được phép xuống dòng */
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--button-gap) 0.28em;  /* 0.28em: bằng một dấu cách, như khi hai nút nằm cạnh nhau trong dòng chữ */
+}
+
+.form-actions .btn-solid {
+    white-space: normal;
 }
 
 /* Ô "Mục tiêu tham gia" chỉ cho kéo giãn theo chiều dọc để không phá bề ngang của lưới */

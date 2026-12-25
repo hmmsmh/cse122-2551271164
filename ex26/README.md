@@ -12,7 +12,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
 - Chế độ tối: mũi tên của ô chọn **Lớp** đổi sang màu sáng (Bootstrap 6 alpha chỉ làm việc này khi có `data-bs-theme="dark"`).
 - Lời nhắc lỗi tiếng Việt cho từng ô bằng `setCustomValidity()`, tự xoá khi người dùng sửa ô.
 - Khung biểu mẫu là `<section class="card …">`.
-- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`, `--result-gap`, `--text-edge`.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--form-width`, `--result-gap`, `--button-gap`, `--text-edge`.
 - Khi in (`@media print`), dải tiêu đề, nút và ô đã chọn giữ màu nền nên vẫn đọc được.
 
 ## Cấu trúc thư mục
@@ -77,7 +77,7 @@ Màn hình 390px: sau khi bấm Đăng ký ngay, trang tự cuộn tới hộp k
 ## Đã kiểm tra
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
-- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Không tràn ngang từ 320px đến 1920px, kể cả khi trình duyệt đặt cỡ chữ gấp đôi.
 - [x] Sáng / tối tự đổi theo cài đặt của máy (`color-scheme: light dark` trong `:root`); dùng được bằng bàn phím.
 - [x] Giảm chuyển động: trang cuộn thẳng tới hộp kết quả, không có hiệu ứng trượt.
 - [x] Trang không báo lỗi trên console.
