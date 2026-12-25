@@ -11,6 +11,7 @@
     --row-gap: 0.5rem;  /* khoảng cách tên chương - huy hiệu */
     --hover-tint: 10%;  /* độ đậm nền khi rê chuột / Tab vào mục thanh bên */
     --item-radius: 6px;
+    --stat-min: 6.5em;  /* bề ngang tối thiểu của một thẻ chỉ số */
     --title-min: 7em;  /* bề ngang tối thiểu của tiêu đề trước khi nút xuống hàng */
     --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
     --sidebar-bg: var(--bs-gray-900);  /* nền thanh bên: đậm ở cả hai chế độ, đúng như bg-inverse lúc sáng */
@@ -40,6 +41,12 @@
 
 #progress .card-header.bg-white {
     background-color: var(--panel-bg);
+}
+
+/* Thẻ chỉ số có bề ngang tối thiểu: phóng to chữ thì 4 thẻ tự chia hai hàng, số như "128" không bị bẻ đôi */
+#stats > * {
+    flex-grow: 1;
+    min-width: var(--stat-min);
 }
 
 /* Thanh tiến độ trong thẻ chỉ số cao 6px: chỉ cần đổi biến của Bootstrap */
@@ -73,6 +80,10 @@
 @media (max-width: 18em) {
     #progress .list-group-item {
         flex-wrap: wrap;
+    }
+
+    #progress .badge {
+        white-space: normal;
     }
 }
 
