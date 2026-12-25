@@ -25,9 +25,10 @@
     text-shadow: var(--text-edge);
 }
 
-/* Thanh bên rộng cố định 230px; cột main.col tự co giãn chiếm phần còn lại */
+/* Thanh bên rộng 230px, main.col chiếm phần còn lại; phóng to chữ thì nới ra để mục menu không tràn khỏi nền */
 .sidebar {
     width: var(--sidebar-width);
+    min-width: min-content;
 }
 
 /* Chế độ tối theo cài đặt của máy (Bootstrap tự đổi màu nền trang và thẻ).
@@ -88,8 +89,9 @@
     scroll-margin-top: var(--gap);
 }
 
-/* Điện thoại: 230px chiếm gần hết bề ngang, nên thanh bên trải hết hàng và nội dung xuống dưới */
-@media (max-width: 767.98px) {
+/* Điện thoại: 230px chiếm gần hết bề ngang, nên thanh bên trải hết hàng và nội dung xuống dưới.
+   40em đo theo cỡ chữ của người dùng: chữ to gấp đôi thì máy tính bảng cũng xếp như vậy */
+@media (max-width: 767.98px), (max-width: 40em) {
     .sidebar {
         width: 100%;
     }
