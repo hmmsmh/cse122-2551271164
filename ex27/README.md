@@ -83,7 +83,7 @@ Màn hình 390px: các thẻ xếp một cột:
 ## Đã kiểm tra
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
-- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Không tràn ngang từ 320px đến 1920px, kể cả khi trình duyệt đặt cỡ chữ gấp đôi.
 - [x] Sáng / tối tự đổi theo cài đặt của máy (`color-scheme: light dark` trong `:root`); dùng được bằng bàn phím.
 - [x] Giảm chuyển động: thẻ chỉ nhấc lên khi máy không bật chế độ này (`prefers-reduced-motion`).
 - [x] Trang không báo lỗi trên console.

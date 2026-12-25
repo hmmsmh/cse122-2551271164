@@ -36,6 +36,12 @@
     }
 }
 
+/* Phóng to chữ trên màn hình hẹp: giá vé như "5.500.000đ/người" được bẻ dòng, không tràn ra ngoài khung */
+.dialog-body,
+.accordion-body {
+    overflow-wrap: anywhere;
+}
+
 /* In ra giấy: nút "Chi tiết" không bấm được nên ẩn đi, mục câu hỏi đang đóng cũng hiện nội dung */
 @media print {
     .card .btn-solid {
