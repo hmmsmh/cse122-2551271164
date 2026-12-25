@@ -44,9 +44,10 @@ if (slider) {
 
 const tabs = [...document.querySelectorAll('[data-bs-toggle="tab"]')];
 
-// Địa chỉ có sẵn #t1, #t2 hoặc #t3 (ví dụ gửi link "ex28/#t3"): mở đúng tab đó
+// Địa chỉ có sẵn #t1, #t2 hoặc #t3 (ví dụ gửi link "ex28/#t3"): mở đúng tab đó.
+// Không có #… (ví dụ bấm Back về địa chỉ ban đầu) thì là tab đầu tiên
 function openFromHash() {
-    const tab = tabs.find((button) => button.dataset.bsTarget === location.hash);
+    const tab = location.hash ? tabs.find((button) => button.dataset.bsTarget === location.hash) : tabs[0];
     if (tab) Tab.getOrCreateInstance(tab).show();
 }
 
