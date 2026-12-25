@@ -23,14 +23,15 @@
 }
 
 /* Rê chuột hoặc Tab vào nút "Chi tiết": thẻ nhấc nhẹ lên.
-   Chỉ bật khi người dùng không chọn "giảm chuyển động" trong hệ điều hành */
+   Chỉ bật khi người dùng không chọn "giảm chuyển động" trong hệ điều hành.
+   Dùng :focus-visible để thẻ hạ xuống ngay sau khi đóng hộp thoại bằng chuột (lúc đó nút vẫn giữ tiêu điểm) */
 @media (prefers-reduced-motion: no-preference) {
     .card {
         transition: transform var(--motion);
     }
 
     .card:hover,
-    .card:focus-within {
+    .card:has(:focus-visible) {
         transform: translateY(var(--card-lift));
     }
 }
