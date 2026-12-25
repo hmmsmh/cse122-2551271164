@@ -36,6 +36,15 @@
     align-items: center;
 }
 
+/* Phóng to chữ trên điện thoại: tab xuống hàng vẫn nằm giữa, các chấm chỉ mục co lại để nút › không bị cắt mất */
+.tab-row .nav-pills {
+    justify-content: center;
+}
+
+.carousel-indicators {
+    min-width: 0;
+}
+
 /* Dải ảnh đang được chọn bằng phím Tab: viền vẽ ngoài khung, vì bên trong bị overflow-hidden cắt mất */
 .carousel:has(.carousel-inner:focus-visible) {
     outline: var(--focus-ring);

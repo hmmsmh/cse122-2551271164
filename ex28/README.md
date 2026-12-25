@@ -79,7 +79,7 @@ Màn hình 390px: chú thích nằm gọn trên một dòng:
 ## Đã kiểm tra
 
 - [x] Lớp, thuộc tính và nội dung theo đúng đặc tả của đề (Bootstrap 6.0.0-alpha.2).
-- [x] Không tràn ngang từ 320px đến 1920px.
+- [x] Không tràn ngang từ 320px đến 1920px, kể cả khi trình duyệt đặt cỡ chữ gấp đôi.
 - [x] Sáng / tối tự đổi theo cài đặt của máy (`color-scheme: light dark` trong `:root`); dùng được bằng bàn phím.
 - [x] Giảm chuyển động: máy bật chế độ này thì `js/script.js` tắt tự chạy, Bootstrap đổi ảnh không trượt.
 - [x] Trang không báo lỗi trên console.
