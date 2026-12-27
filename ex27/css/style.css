@@ -23,6 +23,12 @@
     object-fit: cover;
 }
 
+/* Cỡ mũi tên lấy theo Bootstrap; không tải được thư viện thì là 1rem, thay vì phình to bằng cả trang */
+.accordion-icon {
+    width: var(--bs-accordion-btn-icon-width, 1rem);
+    height: var(--bs-accordion-btn-icon-width, 1rem);
+}
+
 /* Rê chuột hoặc Tab vào nút "Chi tiết": thẻ nhấc nhẹ lên.
    Chỉ bật khi người dùng không chọn "giảm chuyển động" trong hệ điều hành.
    Dùng :focus-visible để thẻ hạ xuống ngay sau khi đóng hộp thoại bằng chuột (lúc đó nút vẫn giữ tiêu điểm) */
