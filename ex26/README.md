@@ -95,6 +95,10 @@ Màn hình 390px: sau khi bấm Đăng ký ngay, trang tự cuộn tới hộp k
 - Bấm **Đăng ký ngay** mà hộp kết quả chưa hiện: còn ô bắt buộc bỏ trống hoặc email sai dạng, xem lời nhắc ngay tại ô đó.
 - Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
+## Giấy phép
+
+Mã nguồn chỉ dùng cho mục đích học tập môn CSE122.
+
 ## Tác giả
 
 - **Họ và tên:** Vũ Gia Huy
