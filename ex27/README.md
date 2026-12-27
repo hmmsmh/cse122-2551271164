@@ -18,6 +18,8 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 
 ## Cấu trúc thư mục
 
+`js/script.js` là phần làm thêm để điền hộp thoại, nạp bằng `type="module"` nên tự chạy sau khi HTML đọc xong như `defer`.
+
 ```text
 ex27/
 ├── index.html
@@ -31,7 +33,7 @@ ex27/
 └── README.md
 ```
 
-`ex27/index.html` là `bai27.html` trong đề bản cũ. `js/script.js` không bắt buộc, tách riêng để điền hộp thoại.
+`ex27/index.html` là `bai27.html` trong đề bản cũ.
 
 ## Cài đặt & Chạy thử
 
@@ -74,7 +76,7 @@ Hộp thoại chi tiết đang mở:
 
 Chế độ tối (theo cài đặt của máy): thẻ và hộp câu hỏi đổi sang nền tối, tiêu đề đỏ và nút Chi tiết giữ màu của đề:
 
-![Chế độ tối (theo cài đặt của máy): thẻ và hộp câu hỏi đổi sang nền tối, tiêu đề đỏ và nút Chi tiết giữ màu của đề](images/ex27-dark.jpg)
+![Giao diện tối của Bài 27](images/ex27-dark.jpg)
 
 Màn hình 390px: các thẻ xếp một cột:
 
