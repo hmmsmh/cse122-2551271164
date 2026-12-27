@@ -22,7 +22,7 @@ ex26/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
-├── images/ex26-preview.jpg
+├── images/ex26-preview.jpg  (images/: phần làm thêm)
 ├── images/ex26-state.jpg
 ├── images/ex26-dark.jpg
 ├── images/ex26-mobile.jpg
