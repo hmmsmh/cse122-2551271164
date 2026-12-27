@@ -65,6 +65,14 @@
     }
 }
 
+/* Điện thoại nhỏ và chữ phóng to gấp đôi: thu lề để chú thích không bị cắt mất phần trên */
+@media (max-width: 12em) {
+    .caption {
+        padding: 0.25rem 0.5rem;
+        line-height: 1.25;
+    }
+}
+
 /* In ra giấy: ẩn nút ‹ ›, chấm và hàng tab không bấm được; hiện nội dung của cả 3 tab, chú thích ảnh giữ nền */
 @media print {
     .carousel-overlay-controls,
