@@ -25,6 +25,7 @@
 
 /* Ba ảnh trình chiếu cao 360px: ảnh dọc hay ảnh ngang đều được cắt vừa khung, không bị bóp méo */
 .carousel-item img {
+    max-width: 100%;  /* thiếu Bootstrap, ảnh vẫn không tràn trang */
     height: var(--slide-height);
     object-fit: cover;
 }

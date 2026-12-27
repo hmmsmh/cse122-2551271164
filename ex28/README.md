@@ -55,6 +55,7 @@ Mở `localhost:3000/ex28/` trên trình duyệt, hoặc mở `ex28/index.html` 
 
 ```css
 .carousel-item img {
+    max-width: 100%;  /* thiếu Bootstrap, ảnh vẫn không tràn trang */
     height: var(--slide-height);  /* 360px, khai báo trong :root */
     object-fit: cover;
 }
