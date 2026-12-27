@@ -23,9 +23,9 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 ex28/
 ├── index.html
 ├── css/style.css
-├── js/script.js
+├── js/script.js            (phần làm thêm)
 ├── images/ (3 ảnh .jpg)
-├── images/ex28-preview.jpg
+├── images/ex28-preview.jpg (4 ảnh chụp: phần làm thêm)
 ├── images/ex28-state.jpg
 ├── images/ex28-dark.jpg
 ├── images/ex28-mobile.jpg
