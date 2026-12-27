@@ -18,6 +18,7 @@
 
 /* Ba ảnh thẻ cao bằng nhau dù ảnh gốc có ảnh dọc, ảnh ngang: ảnh được cắt vừa khung, không bị bóp méo */
 .card-img-top {
+    max-width: 100%;  /* không tải được Bootstrap thì ảnh vẫn không tràn khỏi trang */
     height: var(--card-photo-height);
     object-fit: cover;
 }
