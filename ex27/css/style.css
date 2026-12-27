@@ -8,6 +8,7 @@
     --card-photo-height: 175px;  /* chiều cao ảnh đầu thẻ, theo đề */
     --card-lift: -4px;
     --motion: 0.25s ease;
+    --open-text: #0055a5;  /* chữ của mục câu hỏi đang mở ở chế độ sáng */
     --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
 }
 
@@ -27,6 +28,13 @@
 .accordion-icon {
     width: var(--bs-accordion-btn-icon-width, 1rem);
     height: var(--bs-accordion-btn-icon-width, 1rem);
+}
+
+/* Chế độ sáng: chữ xanh của mục đang mở trên nền xanh nhạt chỉ đạt tương phản 4.3, dùng xanh đậm hơn để đạt trên 4.5 */
+@media (prefers-color-scheme: light) {
+    .accordion-item[open] > .accordion-header {
+        color: var(--open-text);
+    }
 }
 
 /* Rê chuột hoặc Tab vào nút "Chi tiết": thẻ nhấc nhẹ lên.
