@@ -8,6 +8,7 @@
     --page-width: 900px;  /* bề ngang tối đa của nội dung, theo đề */
     --slide-height: 360px;  /* chiều cao khung ảnh trình chiếu, theo đề */
     --focus-ring: 3px solid var(--bs-primary-base, #0d6efd);  /* viền khi chọn bằng bàn phím */
+    --dot-gap: 12px;  /* khoảng cách các chấm chỉ mục trên màn hình cảm ứng */
     --caption-width: 90%;  /* bề ngang tối đa của hộp chú thích */
 }
 
@@ -44,6 +45,23 @@
 
 .carousel-indicators {
     min-width: 0;
+}
+
+/* Màn hình cảm ứng: chấm chỉ mục chỉ to 12px, khó chạm trúng. Giữ nguyên hình, nới vùng bấm quanh mỗi chấm */
+@media (pointer: coarse) {
+    .carousel-indicators {
+        gap: var(--dot-gap);
+    }
+
+    .carousel-indicators [data-bs-target]:not(.active) {
+        position: relative;
+    }
+
+    .carousel-indicators [data-bs-target]:not(.active)::before {
+        content: "";
+        position: absolute;
+        inset: calc(var(--dot-gap) * -1) calc(var(--dot-gap) / -2);
+    }
 }
 
 /* Dải ảnh đang được chọn bằng phím Tab: viền vẽ ngoài khung, vì bên trong bị overflow-hidden cắt mất */

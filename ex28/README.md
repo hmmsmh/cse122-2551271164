@@ -14,7 +14,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex28/>
 - Ảnh JPEG nén ở chất lượng 82, kiểu progressive; tên tệp giữ đúng như đề.
 - Thẻ `h5` của chú thích giữ đúng như đề; `aria-level="2"` khai báo cấp đề mục cho trình đọc màn hình.
 - Tab và nội dung tab nằm trong một `<section>` có nhãn riêng; dải ảnh chọn được bằng phím Tab, đổi ảnh bằng phím ← →.
-- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`, `--caption-width`, `--focus-ring`.
+- Giá trị dùng chung khai báo một lần trong `:root` của `css/style.css`: `--page-width`, `--slide-height`, `--caption-width`, `--dot-gap`, `--focus-ring`.
 - `@media (forced-colors: active)`: chế độ tương phản cao của Windows vẫn thấy rõ tab đang chọn và mũi tên.
 
 ## Cấu trúc thư mục
