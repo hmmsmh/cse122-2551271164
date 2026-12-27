@@ -103,6 +103,10 @@ Màn hình 390px: các thẻ xếp một cột:
 - Mở tệp bằng cách bấm đúp (`file://`): trình duyệt chặn `script` dạng module nên hộp thoại chỉ hiện lời nhắc thay cho thông tin địa danh; hãy dùng `npm start` hoặc Live Server.
 - Nút bấm không phản hồi: kiểm tra trình duyệt có đang tắt JavaScript hay không.
 
+## Giấy phép
+
+Mã nguồn chỉ dùng cho mục đích học tập môn CSE122.
+
 ## Tác giả
 
 - **Họ và tên:** Vũ Gia Huy
