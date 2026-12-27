@@ -22,9 +22,9 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex27/>
 ex27/
 ├── index.html
 ├── css/style.css
-├── js/script.js
+├── js/script.js            (phần làm thêm)
 ├── images/ (3 ảnh .jpg)
-├── images/ex27-preview.jpg
+├── images/ex27-preview.jpg (4 ảnh chụp: phần làm thêm)
 ├── images/ex27-state.jpg
 ├── images/ex27-dark.jpg
 ├── images/ex27-mobile.jpg
