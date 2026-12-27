@@ -9,6 +9,7 @@ Bản chạy trực tuyến: <https://hmmsmh.github.io/cse122-2551271164/ex26/>
 - Lưới biểu mẫu `row g-5` + `md:col-6`; mỗi ô là một `.form-field`, radio `.radio` và checkbox `.check` đặt thẳng trên `<input>`.
 - `data-bs-validate` chỉ tô đỏ ô bắt buộc sau khi người dùng đã tương tác.
 - `js/script.js`: `preventDefault()`, `checkValidity()`, ghi kết quả bằng `textContent` rồi bỏ lớp `d-none`; trên điện thoại trang tự cuộn để thấy hộp kết quả.
+- `js/script.js` nạp bằng thẻ `<script>` thường ở cuối `<body>` như đề, lúc đó biểu mẫu đã có sẵn nên không cần `defer`.
 - Chế độ tối: mũi tên của ô chọn **Lớp** đổi sang màu sáng (Bootstrap 6 alpha chỉ làm việc này khi có `data-bs-theme="dark"`).
 - Lời nhắc lỗi tiếng Việt cho từng ô bằng `setCustomValidity()`, tự xoá khi người dùng sửa ô.
 - Khung biểu mẫu là `<section class="card …">`.
