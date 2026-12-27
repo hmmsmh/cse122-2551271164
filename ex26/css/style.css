@@ -8,6 +8,7 @@
     --form-width: 720px;  /* bề ngang tối đa của khung biểu mẫu, theo đề */
     --result-gap: 1rem;  /* khoảng chừa quanh hộp kết quả khi trang cuộn tới */
     --button-gap: 0.75rem;  /* khoảng cách hai nút khi chúng xuống hàng */
+    --result-text: #00602f;  /* chữ trong hộp kết quả ở chế độ sáng */
     --text-edge: 0 0 1px rgb(0 0 0 / 0.55), 0 1px 2px rgb(0 0 0 / 0.35);  /* viền bóng mảnh quanh chữ trắng */
 }
 
@@ -33,6 +34,13 @@
 #ketQua {
     scroll-margin-block: var(--result-gap);
     overflow-wrap: anywhere;    /* tên hoặc mã rất dài thì bẻ dòng, không làm trang tràn ngang */
+}
+
+/* Chế độ sáng: chữ xanh của Bootstrap trên nền xanh nhạt chỉ đạt tương phản 3.6, dùng xanh đậm hơn để đạt trên 4.5 */
+@media (prefers-color-scheme: light) {
+    #ketQua {
+        color: var(--result-text);
+    }
 }
 
 /* Người dùng phóng to chữ: hai nút xuống hàng vẫn cách nhau, chữ dài trong nút được phép xuống dòng */
