@@ -74,6 +74,11 @@
         print-color-adjust: exact;
     }
 
+    /* Trên giấy không bấm được nút */
+    .form-actions {
+        display: none;
+    }
+
     /* Chữ mẫu trong ô trống không in ra, nếu không trông như đã có người điền */
     .club-card ::placeholder {
         color: transparent;
