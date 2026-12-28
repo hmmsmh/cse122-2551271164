@@ -15,10 +15,10 @@ if (form && result) {
     form.addEventListener('submit', (event) => {
         event.preventDefault();     // chặn tải lại trang
 
-        // Cắt khoảng trắng thừa ở hai đầu: ô chỉ gõ dấu cách được coi là bỏ trống
+        // Cắt khoảng trắng thừa ở hai đầu và gộp dấu cách liền nhau: ô chỉ gõ dấu cách được coi là bỏ trống
         for (const id of ['hoTen', 'maSv', 'email']) {
             const field = form.elements[id];
-            if (field) field.value = field.value.trim();
+            if (field) field.value = field.value.trim().replace(/\s+/g, ' ');
         }
 
         // Bỏ lời nhắc cũ trước khi kiểm tra lại, nếu không ô đã sửa vẫn bị coi là sai
