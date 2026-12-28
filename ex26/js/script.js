@@ -61,10 +61,13 @@ if (form && result) {
         }
     }, true);
 
-    // Người dùng sửa ô: xoá lời nhắc riêng để trình duyệt kiểm tra lại giá trị mới
-    const clearMessage = (event) => event.target.setCustomValidity?.('');
-    form.addEventListener('input', clearMessage);
-    form.addEventListener('change', clearMessage);
+    // Người dùng sửa ô: xoá lời nhắc riêng để trình duyệt kiểm tra lại giá trị mới,
+    // và ẩn hộp kết quả vì nó không còn khớp với thông tin trên biểu mẫu
+    const handleEdit = (event) => {
+        event.target.setCustomValidity?.('');
+        hideResult();
+    };
+    form.addEventListener('input', handleEdit);
 
     // Bấm "Nhập lại": trình duyệt tự đưa các ô về giá trị ban đầu, ở đây ẩn thông báo và lời nhắc
     form.addEventListener('reset', () => {

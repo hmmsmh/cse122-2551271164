@@ -47,7 +47,8 @@ Mở `localhost:3000/ex26/` trên trình duyệt, hoặc mở `ex26/index.html` 
 1. Điền Họ và tên, Mã sinh viên, Email, chọn Lớp và Kỹ năng rồi bấm **Đăng ký ngay**.
 2. Hộp xanh hiện: “Đăng ký thành công: Họ tên (Mã SV - Lớp) | Kỹ năng: …”.
 3. Bỏ trống ô bắt buộc hoặc gõ email sai dạng: trình duyệt chỉ ra ô cần sửa kèm lời nhắc tiếng Việt, ví dụ “Vui lòng nhập mã sinh viên.”
-4. Bấm **Nhập lại**: biểu mẫu về ban đầu, hộp kết quả ẩn đi.
+4. Sửa thông tin sau khi gửi: hộp kết quả cũ ẩn đi, bấm **Đăng ký ngay** để gửi lại.
+5. Bấm **Nhập lại**: biểu mẫu về ban đầu, hộp kết quả ẩn đi.
 
 Đoạn mã tiêu biểu, trích từ `js/script.js`:
 
